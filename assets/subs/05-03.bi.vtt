@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+免疫病理的第三讲，讲移植排斥反应。
+The third lecture in immunopathology covers transplant rejection.
+
+00:00:05.000 --> 00:00:10.000
+这一次，免疫系统面对的是外来的器官。
+Here the immune system faces an organ that came from someone else.
+
+00:00:10.000 --> 00:00:15.000
+为什么有的排斥在一小时内发生，有的拖两年。
+Why does one rejection happen within an hour and another after two years.
+
+00:00:15.000 --> 00:00:20.000
+为什么骨髓移植会出现移植物攻击宿主。
+And why does bone marrow transplant attack the host instead.
+
+00:00:20.000 --> 00:00:25.000
+这一讲把排斥的时相和形态一一对上。
+This lecture matches each rejection timing to its morphology.
+
+00:00:25.000 --> 00:00:30.000
+最后看 GVHD 为什么是致命的并发症。
+Finally, why graft versus host disease is so often fatal.
+
+00:00:30.000 --> 00:00:35.000
+第五章第三节，这一讲讲移植排斥反应。
+Chapter Five, Section Three: transplant rejection.
+
+00:00:35.000 --> 00:00:40.000
+课程定位是免疫病理的临床应用。
+Its place is the clinical application of immunopathology.
+
+00:00:40.000 --> 00:00:45.000
+它连接免疫学与外科学、器官移植。
+It connects immunology with surgery and organ transplantation.
+
+00:00:45.000 --> 00:00:50.000
+前修课程是医学免疫学和本章前两节。
+Prerequisites are medical immunology and the two earlier sections.
+
+00:00:50.000 --> 00:00:55.000
+掌握层面第一块，是移植的概念与分类。
+At mastery level, the first item is the concept and classification of transplantation.
+
+00:00:55.000 --> 00:01:00.000
+第二块是排斥反应的机制，两条理论。
+Second, the mechanisms of rejection, set out in two theories.
+
+00:01:00.000 --> 00:01:05.000
+单向理论和双向理论，各有适用范围。
+The one way and two way theories each have their own scope.
+
+00:01:05.000 --> 00:01:10.000
+第三块是实体器官排斥的三型。
+Third, the three types of solid organ rejection.
+
+00:01:10.000 --> 00:01:15.000
+超急性、急性、慢性，时间和形态都不同。
+Hyperacute, acute and chronic differ in both timing and morphology.
+
+00:01:15.000 --> 00:01:20.000
+第四块是移植物抗宿主病的概念、分型和病变。
+Fourth, the concept, classification and lesions of graft versus host disease.
+
+00:01:20.000 --> 00:01:25.000
+熟悉层面是宿主抗移植物与移植物抗宿主的区别。
+At familiar level, distinguish host versus graft from graft versus host.
+
+00:01:25.000 --> 00:01:30.000
+还要熟悉骨髓移植面临的两大问题。
+You should also know the two major problems of bone marrow transplant.
+
+00:01:30.000 --> 00:01:35.000
+了解层面是微嵌合现象和免疫抑制剂的影响。
+At awareness level: microchimerism and the effect of immunosuppressants.
+
+00:01:35.000 --> 00:01:40.000
+难点首先在单向与双向理论的差别。
+The first difficulty is the difference between the one way and two way theories.
+
+00:01:40.000 --> 00:01:45.000
+其次，为什么肝移植罕见超急性排斥，肾脏却强烈。
+Second, why liver rarely shows hyperacute rejection while kidney does.
+
+00:01:45.000 --> 00:01:50.000
+还有微嵌合现象与移植免疫耐受的关系。
+And how microchimerism relates to transplant tolerance.
+
+00:01:50.000 --> 00:01:55.000
+这些都要在机制上想通，不能只背结论。
+These must be understood mechanistically, not merely memorised.
+
+00:01:55.000 --> 00:02:00.000
+下面从一台换肾手术说起。
+We begin with one kidney transplant operation.
+
+00:02:00.000 --> 00:02:05.000
+一位尿毒症患者，接受了亲属供肾移植。
+A patient with uraemia receives a kidney from a living relative.
+
+00:02:05.000 --> 00:02:10.000
+术后一小时，尿量突然减少。
+One hour after surgery, urine output suddenly falls.
+
+00:02:10.000 --> 00:02:15.000
+移植肾区胀痛，皮肤出现花斑。
+The graft area is painful and the skin looks mottled.
+
+00:02:15.000 --> 00:02:20.000
+这是超急性排斥，来得非常快。
+This is hyperacute rejection, and it arrives very fast.
+
+00:02:20.000 --> 00:02:25.000
+另一位患者，术后半年肾功能良好。
+Another patient does well for six months after transplant.
+
+00:02:25.000 --> 00:02:30.000
+两年之后，肌酐开始缓慢升高。
+Two years later, creatinine begins to rise slowly.
+
+00:02:30.000 --> 00:02:35.000
+这是慢性排斥，来得非常慢。
+This is chronic rejection, and it arrives very slowly.
+
+00:02:35.000 --> 00:02:40.000
+同样是移植，为什么时间和形态差这么远。
+Same operation, so why such different timing and morphology.
+
+00:02:40.000 --> 00:02:45.000
+第一个问题，指向受者体内已有的抗体。
+The first question points to antibodies already present in the recipient.
+
+00:02:45.000 --> 00:02:50.000
+术前已有供体特异性 HLA 抗体，就会速发。
+Pre-existing donor specific HLA antibodies produce immediate rejection.
+
+00:02:50.000 --> 00:02:55.000
+第二个问题，指向细胞免疫的累积损伤。
+The second question points to cumulative cellular immune injury.
+
+00:02:55.000 --> 00:03:00.000
+急性与慢性，更多是 T 细胞和抗体长期作用的结果。
+Acute and chronic rejection reflect prolonged T cell and antibody action.
+
+00:03:00.000 --> 00:03:05.000
+还有第三个问题：骨髓移植为什么反向攻击。
+A third question: why does bone marrow attack in the reverse direction.
+
+00:03:05.000 --> 00:03:10.000
+因为骨髓里带有大量供者的免疫活性细胞。
+Because marrow carries large numbers of donor immune cells.
+
+00:03:10.000 --> 00:03:15.000
+宿主又被预处理打得免疫低下，无力反击。
+The host is also immunosuppressed by conditioning and cannot fight back.
+
+00:03:15.000 --> 00:03:20.000
+于是移植物反过来攻击宿主，这就是 GVHD。
+So the graft attacks the host, and that is graft versus host disease.
+
+00:03:20.000 --> 00:03:25.000
+三个问题，正好对应本讲的三个板块。
+Three questions, matching the three blocks of this lecture.
+
+00:03:25.000 --> 00:03:30.000
+下面先看移植的基本概念。
+Let us begin with the basic concepts of transplantation.
+
+00:03:30.000 --> 00:03:35.000
+移植，是把健康的细胞、组织或器官植入机体。
+Transplantation means implanting healthy cells, tissue or an organ.
+
+00:03:35.000 --> 00:03:40.000
+前提是原有器官发生了不可复性的结构和功能损害。
+It is used when the native organ has irreversible structural and functional damage.
+
+00:03:40.000 --> 00:03:45.000
+按供体来源，移植分三种。
+By donor source, transplants fall into three types.
+
+00:03:45.000 --> 00:03:50.000
+自体移植，供受者是同一个体，不发生排斥。
+An autograft comes from the same individual and is not rejected.
+
+00:03:50.000 --> 00:03:55.000
+同种异体移植，同种不同个体之间。
+An allograft is between different individuals of the same species.
+
+00:03:55.000 --> 00:04:00.000
+这是临床最常见的一种，需要 HLA 配型。
+That is the commonest clinical situation and requires HLA matching.
+
+00:04:00.000 --> 00:04:05.000
+异种移植，不同种属之间，排斥强烈。
+A xenograft crosses species boundaries and is strongly rejected.
+
+00:04:05.000 --> 00:04:10.000
+目前还在研究阶段，尚未常规应用。
+It remains experimental and is not yet routine.
+
+00:04:10.000 --> 00:04:15.000
+按免疫活性细胞的攻击方向，反应分两种。
+By the direction of immune attack, reactions fall into two types.
+
+00:04:15.000 --> 00:04:20.000
+第一种是宿主抗移植物反应。
+The first is the host versus graft reaction.
+
+00:04:20.000 --> 00:04:25.000
+宿主的免疫系统攻击移植物。
+The host immune system attacks the graft.
+
+00:04:25.000 --> 00:04:30.000
+这就是传统意义上说的移植排斥反应。
+This is what we traditionally call transplant rejection.
+
+00:04:30.000 --> 00:04:35.000
+第二种是移植物抗宿主反应。
+The second is the graft versus host reaction.
+
+00:04:35.000 --> 00:04:40.000
+移植物里的免疫活性细胞攻击宿主组织。
+Immune cells within the graft attack host tissue.
+
+00:04:40.000 --> 00:04:45.000
+它主要见于骨髓移植，实体器官少见。
+It is seen mainly in bone marrow transplant, rarely with solid organs.
+
+00:04:45.000 --> 00:04:50.000
+两种方向的根本原因只有一个。
+Both directions share a single root cause.
+
+00:04:50.000 --> 00:04:55.000
+就是供者与受者的 HLA 不同。
+That cause is a difference in HLA between donor and recipient.
+
+00:04:55.000 --> 00:05:00.000
+差异程度越大，排斥就越重。
+The greater the difference, the more severe the rejection.
+
+00:05:00.000 --> 00:05:05.000
+这一页搭三层框架，把全讲串起来。
+This page builds three layers of framework for the lecture.
+
+00:05:05.000 --> 00:05:10.000
+第一层是移植的三种来源。
+The first layer is the three donor sources.
+
+00:05:10.000 --> 00:05:15.000
+自体、同种异体、异种，排斥强度依次升高。
+Autograft, allograft and xenograft, with rejection increasing in that order.
+
+00:05:15.000 --> 00:05:20.000
+自体移植不发生排斥，是天然的对照。
+An autograft is not rejected and serves as a natural control.
+
+00:05:20.000 --> 00:05:25.000
+第二层是免疫反应的两个方向。
+The second layer is the two directions of immune response.
+
+00:05:25.000 --> 00:05:30.000
+宿主抗移植物，是我们最熟悉的那个方向。
+Host versus graft is the direction we know best.
+
+00:05:30.000 --> 00:05:35.000
+移植物抗宿主，主要出现在骨髓移植。
+Graft versus host appears mainly in bone marrow transplant.
+
+00:05:35.000 --> 00:05:40.000
+在免疫抑制下，两个方向可以同时存在。
+Under immunosuppression the two directions can coexist.
+
+00:05:40.000 --> 00:05:45.000
+这就是双向移植排斥理论的核心。
+That is the core of the two way rejection theory.
+
+00:05:45.000 --> 00:05:50.000
+第三层是实体器官排斥的三个类型。
+The third layer is the three types of solid organ rejection.
+
+00:05:50.000 --> 00:05:55.000
+超急性看抗体，急性看细胞与血管。
+Hyperacute depends on antibody; acute on cells and vessels.
+
+00:05:55.000 --> 00:06:00.000
+慢性看血管内膜纤维化。
+Chronic depends on intimal fibrosis of the graft vasculature.
+
+00:06:00.000 --> 00:06:05.000
+三层之间还有一条暗线，就是微嵌合。
+A hidden thread runs through all three layers: microchimerism.
+
+00:06:05.000 --> 00:06:10.000
+持续免疫抑制下，供受者白细胞共存。
+Under sustained immunosuppression, donor and host leukocytes coexist.
+
+00:06:10.000 --> 00:06:15.000
+相互应答逐渐减弱，最终达到无反应状态。
+Mutual responses fade until a state of non reactivity is reached.
+
+00:06:15.000 --> 00:06:20.000
+这被认为是诱导和维持移植免疫耐受的机制之一。
+This is thought to induce and maintain transplant tolerance.
+
+00:06:20.000 --> 00:06:25.000
+所以三层不是并列的，而是一条递进的逻辑。
+So the three layers are not parallel but sequential.
+
+00:06:25.000 --> 00:06:30.000
+记住这条逻辑，三型排斥就不会孤立地背。
+Hold that logic and the three types need not be memorised in isolation.
+
+00:06:30.000 --> 00:06:35.000
+这张图画的是从致敏到移植物毁损。
+This diagram runs from sensitisation to destruction of the graft.
+
+00:06:35.000 --> 00:06:40.000
+起点是供者与受者 HLA 不同。
+It starts with a difference in HLA between donor and recipient.
+
+00:06:40.000 --> 00:06:45.000
+移植物里带着供者的过路白细胞。
+The graft carries donor passenger leukocytes with it.
+
+00:06:45.000 --> 00:06:50.000
+主要是树突状细胞和淋巴细胞。
+These are mainly dendritic cells and lymphocytes.
+
+00:06:50.000 --> 00:06:55.000
+它们有丰富的 HLA 一、二类分子。
+They express abundant HLA class one and class two molecules.
+
+00:06:55.000 --> 00:07:00.000
+所以是诱发排斥的主要致敏原。
+So they are the main sensitising antigens for rejection.
+
+00:07:00.000 --> 00:07:05.000
+宿主免疫细胞识别之后，分成两条路。
+Once host immune cells recognise them, two pathways open.
+
+00:07:05.000 --> 00:07:10.000
+第一条是细胞通路，CD8 阳性 T 细胞。
+The first is cellular, led by CD8 positive T cells.
+
+00:07:10.000 --> 00:07:15.000
+它分化为成熟细胞毒性 T 细胞，直接破坏移植物。
+They mature into cytotoxic T cells and destroy graft cells directly.
+
+00:07:15.000 --> 00:07:20.000
+CD4 阳性 T 细胞活化后，启动迟发型超敏反应。
+Activated CD4 positive T cells initiate delayed hypersensitivity.
+
+00:07:20.000 --> 00:07:25.000
+伴随微血管损害、组织缺血和巨噬细胞破坏。
+Microvascular damage, ischaemia and macrophage destruction follow.
+
+00:07:25.000 --> 00:07:30.000
+这条通路在急性排斥中作用最重要。
+This pathway matters most in acute rejection.
+
+00:07:30.000 --> 00:07:35.000
+第二条是体液通路，抗体结合血管内皮。
+The second is humoral, with antibody binding to graft endothelium.
+
+00:07:35.000 --> 00:07:40.000
+诱发Ⅱ型超敏反应，内皮受损。
+Type II hypersensitivity damages the endothelium.
+
+00:07:40.000 --> 00:07:45.000
+接着出现血管壁炎症、血栓形成和组织坏死。
+Vascular inflammation, thrombosis and tissue necrosis follow.
+
+00:07:45.000 --> 00:07:50.000
+超急性排斥走的就是这条快路。
+Hyperacute rejection takes exactly this fast route.
+
+00:07:50.000 --> 00:07:55.000
+红色虚线是 GVHD 的另一方向。
+The red dashed line marks the other direction, graft versus host disease.
+
+00:07:55.000 --> 00:08:00.000
+宿主免疫缺陷时，供者 T 细胞反过来攻击宿主。
+When the host is immunodeficient, donor T cells attack the host.
+
+00:08:00.000 --> 00:08:05.000
+这一页把三型排斥摆在一起对照。
+This page compares the three types of rejection side by side.
+
+00:08:05.000 --> 00:08:10.000
+先看时间轴，这是最快的鉴别线索。
+Start with the time axis, the fastest diagnostic clue.
+
+00:08:10.000 --> 00:08:15.000
+超急性在数分钟到数小时。
+Hyperacute rejection occurs within minutes to hours.
+
+00:08:15.000 --> 00:08:20.000
+急性在数天，免疫抑制后可延到数月数年。
+Acute rejection occurs in days, or months to years under immunosuppression.
+
+00:08:20.000 --> 00:08:25.000
+慢性在术后几个月到一年以后。
+Chronic rejection occurs months to more than a year after surgery.
+
+00:08:25.000 --> 00:08:30.000
+超急性的机制是受者已有循环 HLA 抗体。
+Hyperacute rejection arises from pre-existing circulating HLA antibodies.
+
+00:08:30.000 --> 00:08:35.000
+或供受者 ABO 血型不符。
+Alternatively, from ABO blood group incompatibility.
+
+00:08:35.000 --> 00:08:40.000
+本质属Ⅲ型超敏反应。
+Its nature is type III hypersensitivity.
+
+00:08:40.000 --> 00:08:45.000
+大体上移植肾由粉红转暗红，出现花斑状外观。
+Grossly the graft turns from pink to dark red with a mottled look.
+
+00:08:45.000 --> 00:08:50.000
+镜下是广泛急性小动脉炎伴血栓和缺血性坏死。
+Microscopically there is acute arteriolitis with thrombosis and ischaemic necrosis.
+
+00:08:50.000 --> 00:08:55.000
+急性排斥分细胞型和血管型。
+Acute rejection divides into cellular and vascular types.
+
+00:08:55.000 --> 00:09:00.000
+细胞型看间质水肿和单个核细胞浸润。
+The cellular type shows interstitial oedema and mononuclear infiltration.
+
+00:09:00.000 --> 00:09:05.000
+单个核细胞侵袭肾小管壁，就是肾小管炎。
+Mononuclear cells invade tubular walls, producing tubulitis.
+
+00:09:05.000 --> 00:09:10.000
+血管型看亚急性血管炎。
+The vascular type shows subacute vasculitis.
+
+00:09:10.000 --> 00:09:15.000
+成纤维细胞、平滑肌细胞和泡沫状巨噬细胞增生。
+Fibroblasts, smooth muscle cells and foamy macrophages proliferate.
+
+00:09:15.000 --> 00:09:20.000
+内膜增厚，管腔狭窄或闭塞。
+The intima thickens and the lumen narrows or occludes.
+
+00:09:20.000 --> 00:09:25.000
+慢性排斥的突出病变，是血管内膜纤维化。
+The outstanding lesion of chronic rejection is intimal fibrosis.
+
+00:09:25.000 --> 00:09:30.000
+管腔严重狭窄，最终导致移植物功能衰竭。
+Severe luminal narrowing eventually causes graft failure.
+
+00:09:30.000 --> 00:09:35.000
+GVHD 是骨髓移植的致命并发症。
+Graft versus host disease is the lethal complication of bone marrow transplant.
+
+00:09:35.000 --> 00:09:40.000
+发生条件有两个，缺一不可。
+Two conditions are needed, and both must be present.
+
+00:09:40.000 --> 00:09:45.000
+宿主免疫功能缺陷，比如放疗预处理之后。
+The host must be immunodeficient, for example after radiation conditioning.
+
+00:09:45.000 --> 00:09:50.000
+移植物里又含有大量免疫活性细胞。
+The graft must contain large numbers of immune cells.
+
+00:09:50.000 --> 00:09:55.000
+宿主无力排斥移植物，供者细胞却被宿主 HLA 活化。
+The host cannot reject the graft, but donor cells are activated by host HLA.
+
+00:09:55.000 --> 00:10:00.000
+活化的 CD4 和 CD8 阳性 T 细胞攻击受者组织。
+Activated CD4 and CD8 positive T cells then attack host tissue.
+
+00:10:00.000 --> 00:10:05.000
+急性 GVHD 一般在移植后三个月内发生。
+Acute disease usually appears within three months of transplant.
+
+00:10:05.000 --> 00:10:10.000
+它有三大靶器官，皮肤、肠道和肝脏。
+It has three target organs: skin, gut and liver.
+
+00:10:10.000 --> 00:10:15.000
+皮肤出现最早也最常见，是局部或全身性斑丘疹。
+Skin involvement is earliest and commonest, as a maculopapular rash.
+
+00:10:15.000 --> 00:10:20.000
+肠道黏膜溃疡，导致血性腹泻。
+Mucosal ulceration in the gut causes bloody diarrhoea.
+
+00:10:20.000 --> 00:10:25.000
+肝脏肝功能异常，小胆管破坏导致黄疸。
+Liver involvement gives abnormal function tests and jaundice from bile duct damage.
+
+00:10:25.000 --> 00:10:30.000
+慢性 GVHD 发生在三个月之后。
+Chronic disease appears after three months.
+
+00:10:30.000 --> 00:10:35.000
+也可由急性 GVHD 延续而来。
+It may also continue on from acute disease.
+
+00:10:35.000 --> 00:10:40.000
+它累及器官更多，皮肤、口腔、眼、关节、胃肠道。
+More organs are involved: skin, mouth, eyes, joints and gut.
+
+00:10:40.000 --> 00:10:45.000
+还有生殖器、肝脏和肺脏。
+Also the genitalia, liver and lungs.
+
+00:10:45.000 --> 00:10:50.000
+皮肤表现为苔藓样皮疹、硬皮病样皮疹。
+Skin shows lichenoid and scleroderma like rashes.
+
+00:10:50.000 --> 00:10:55.000
+移植前 HLA 配型可降低强度，但不能根除。
+HLA matching before transplant reduces severity but cannot eliminate it.
+
+00:10:55.000 --> 00:11:00.000
+这就是为什么 GVHD 至今仍难完全避免。
+That is why the disease cannot yet be fully avoided.
+
+00:11:00.000 --> 00:11:05.000
+这一页把移植排斥的识别做成一条流程。
+This page turns rejection recognition into a clinical pathway.
+
+00:11:05.000 --> 00:11:10.000
+第一步在移植前，做 HLA 配型。
+Step one comes before transplant: HLA matching.
+
+00:11:10.000 --> 00:11:15.000
+配型越接近，排斥风险越低。
+The closer the match, the lower the risk of rejection.
+
+00:11:15.000 --> 00:11:20.000
+同时做组织交叉配型和 ABO 血型核查。
+Tissue cross matching and ABO blood group checks are done at the same time.
+
+00:11:20.000 --> 00:11:25.000
+还要筛查受者体内有没有循环 HLA 抗体。
+The recipient is also screened for circulating HLA antibodies.
+
+00:11:25.000 --> 00:11:30.000
+这一步决定超急性排斥的风险。
+That step defines the risk of hyperacute rejection.
+
+00:11:30.000 --> 00:11:35.000
+第二步在术后即刻，看尿量和局部症状。
+Step two is immediately after surgery: urine output and local signs.
+
+00:11:35.000 --> 00:11:40.000
+尿量骤减、移植肾区胀痛、皮肤花斑。
+Falling urine output, graft pain and a mottled skin appearance.
+
+00:11:40.000 --> 00:11:45.000
+数分钟到数小时内出现，就是超急性排斥。
+If this appears within minutes to hours, it is hyperacute rejection.
+
+00:11:45.000 --> 00:11:50.000
+第三步在术后数天，警惕急性排斥。
+Step three covers the first days, watching for acute rejection.
+
+00:11:50.000 --> 00:11:55.000
+细胞型看间质水肿和单个核细胞浸润。
+The cellular type shows interstitial oedema and mononuclear infiltration.
+
+00:11:55.000 --> 00:12:00.000
+肾小管炎是它的形态标志。
+Tubulitis is its morphologic marker.
+
+00:12:00.000 --> 00:12:05.000
+血管型看亚急性血管炎和内膜增厚。
+The vascular type shows subacute vasculitis and intimal thickening.
+
+00:12:05.000 --> 00:12:10.000
+第四步是长期随访，识别慢性排斥。
+Step four is long term follow up, to detect chronic rejection.
+
+00:12:10.000 --> 00:12:15.000
+突出病变是血管内膜纤维化、管腔狭窄。
+Its outstanding lesion is intimal fibrosis with luminal narrowing.
+
+00:12:15.000 --> 00:12:20.000
+第五步，骨髓移植要同时监测两个方向。
+Step five applies to bone marrow transplant, monitoring both directions.
+
+00:12:20.000 --> 00:12:25.000
+一个是 GVHD，看皮肤、肠道和肝脏。
+One is graft versus host disease, in skin, gut and liver.
+
+00:12:25.000 --> 00:12:30.000
+另一个是宿主抗移植物，由 T 细胞和 NK 细胞介导。
+The other is host versus graft, mediated by T cells and NK cells.
+
+00:12:30.000 --> 00:12:35.000
+这一页列八个易错点。
+Eight pitfalls on this page.
+
+00:12:35.000 --> 00:12:40.000
+第一，超急性排斥的机制不是细胞免疫。
+First, hyperacute rejection is not mediated by cellular immunity.
+
+00:12:40.000 --> 00:12:45.000
+它本质是Ⅲ型超敏反应，由既有循环抗体介导。
+It is type III hypersensitivity, driven by pre-existing circulating antibody.
+
+00:12:45.000 --> 00:12:50.000
+第二，超急性和急性的时间不能记反。
+Second, do not reverse the timing of hyperacute and acute rejection.
+
+00:12:50.000 --> 00:12:55.000
+超急性在数分钟到数小时，急性在数天以后。
+Hyperacute is minutes to hours; acute is days or later.
+
+00:12:55.000 --> 00:13:00.000
+第三，细胞型和血管型别混。
+Third, do not confuse the cellular and vascular types.
+
+00:13:00.000 --> 00:13:05.000
+细胞型看间质浸润和肾小管炎。
+The cellular type shows interstitial infiltration and tubulitis.
+
+00:13:05.000 --> 00:13:10.000
+血管型看亚急性血管炎和内膜增厚。
+The vascular type shows subacute vasculitis and intimal thickening.
+
+00:13:10.000 --> 00:13:15.000
+第四，不是所有器官对超急性排斥一样敏感。
+Fourth, not every organ is equally sensitive to hyperacute rejection.
+
+00:13:15.000 --> 00:13:20.000
+肾和心脏强烈，肝移植罕见。
+Kidney and heart react strongly, while liver rarely does.
+
+00:13:20.000 --> 00:13:25.000
+第五，慢性排斥的突出病变不是间质纤维化。
+Fifth, the outstanding lesion of chronic rejection is not interstitial fibrosis.
+
+00:13:25.000 --> 00:13:30.000
+突出病变是血管内膜纤维化、管腔狭窄。
+It is intimal fibrosis with severe luminal narrowing.
+
+00:13:30.000 --> 00:13:35.000
+第六，HVGR 和 GVHR 的方向不能反。
+Sixth, do not reverse the directions of HVGR and GVHR.
+
+00:13:35.000 --> 00:13:40.000
+前者宿主攻击移植物，后者移植物攻击宿主。
+The first is host against graft; the second is graft against host.
+
+00:13:40.000 --> 00:13:45.000
+第七，去除供者 T 细胞不是只有好处。
+Seventh, removing donor T cells is not purely beneficial.
+
+00:13:45.000 --> 00:13:50.000
+它能降低 GVHD，却增加移植失败和白血病复发。
+It lowers graft versus host disease but raises graft failure and leukaemic relapse.
+
+00:13:50.000 --> 00:13:55.000
+第八，别忘了微嵌合与免疫耐受的关系。
+Eighth, do not forget how microchimerism relates to tolerance.
+
+00:13:55.000 --> 00:14:00.000
+把这八条记牢，三型排斥就不会混。
+Hold these eight and the three types will not be confused.
+
+00:14:00.000 --> 00:14:05.000
+最后收四条结论。
+Four conclusions to close this lecture.
+
+00:14:05.000 --> 00:14:10.000
+第一条，排斥的根本原因是 HLA 不同。
+First, the root cause of rejection is HLA difference.
+
+00:14:10.000 --> 00:14:15.000
+差异程度决定排斥的轻重。
+The degree of difference determines severity.
+
+00:14:15.000 --> 00:14:20.000
+第二条，单向理论讲自然状态。
+Second, the one way theory describes the natural state.
+
+00:14:20.000 --> 00:14:25.000
+过路白细胞致敏宿主 T 细胞，是核心环节。
+Passenger leukocytes sensitising host T cells is the central step.
+
+00:14:25.000 --> 00:14:30.000
+双向理论讲免疫抑制下的状态。
+The two way theory describes the immunosuppressed state.
+
+00:14:30.000 --> 00:14:35.000
+两个方向可以并存，最终形成微嵌合。
+Both directions can coexist and eventually produce microchimerism.
+
+00:14:35.000 --> 00:14:40.000
+第三条，三型排斥按时间和形态区分。
+Third, the three types are separated by timing and morphology.
+
+00:14:40.000 --> 00:14:45.000
+超急性看花斑和小动脉炎。
+Hyperacute shows mottling and arteriolitis.
+
+00:14:45.000 --> 00:14:50.000
+急性看肾小管炎和亚急性血管炎。
+Acute shows tubulitis and subacute vasculitis.
+
+00:14:50.000 --> 00:14:55.000
+慢性看内膜纤维化与管腔狭窄。
+Chronic shows intimal fibrosis and luminal narrowing.
+
+00:14:55.000 --> 00:15:00.000
+第四条，GVHD 是骨髓移植的致命并发症。
+Fourth, graft versus host disease is the lethal complication of marrow transplant.
+
+00:15:00.000 --> 00:15:05.000
+急性三大靶器官是皮肤、肠道和肝脏。
+Its three acute targets are skin, gut and liver.
+
+00:15:05.000 --> 00:15:10.000
+局限也要说清楚：慢性排斥的机制尚不清楚。
+The limits deserve stating: the mechanism of chronic rejection remains unclear.
+
+00:15:10.000 --> 00:15:15.000
+药物治疗效果不佳，是长期存活的主要障碍。
+Drug treatment works poorly, and it is the main barrier to long term survival.
+
+00:15:15.000 --> 00:15:20.000
+本讲的定位，是免疫病理的临床应用。
+This lecture is the clinical application of immunopathology.
+
+00:15:20.000 --> 00:15:25.000
+下一步进入肿瘤总论，换一条形态学主线。
+Next we move to general oncology, and a new morphologic thread.
+
+00:15:25.000 --> 00:15:30.000
+这一讲就到这里，谢谢大家。
+That is all for this lecture; thank you.
+
+00:15:30.000 --> 00:15:35.000
+回顾一下，排斥的根源是 HLA 差异。
+To review, the root of rejection is HLA difference.
+
+00:15:35.000 --> 00:15:40.000
+宿主抗移植物和移植物抗宿主，方向相反。
+Host versus graft and graft versus host run in opposite directions.
+
+00:15:40.000 --> 00:15:45.000
+三型排斥按时间与形态一一对应。
+The three types match timing to morphology one to one.
+
+00:15:45.000 --> 00:15:50.000
+花斑、肾小管炎、内膜纤维化，是三个抓手。
+Mottling, tubulitis and intimal fibrosis are the three handles.
+
+00:15:50.000 --> 00:15:55.000
+GVHD 的三大靶器官是皮肤、肠道和肝脏。
+The three targets of acute graft versus host disease are skin, gut and liver.
+
+00:15:55.000 --> 00:15:59.000
+下一讲进入肿瘤总论，从命名与分类开始。
+Next, general oncology, beginning with nomenclature and classification.

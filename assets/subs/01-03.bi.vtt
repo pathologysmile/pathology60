@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+各位好，这一讲是总论里分值最高的一节，细胞死亡。
+Hello everyone, this lecture covers cell death, one of the highest-yield topics.
+
+00:00:05.000 --> 00:00:10.000
+先从四个标本说起，它们都死了，但死法完全不同。
+We start with four specimens; all are dead, but they died very differently.
+
+00:00:10.000 --> 00:00:15.000
+一只是动脉闭塞后发黑、干燥、皱缩的脚趾。
+One is a blackened, dry, shrunken toe after arterial occlusion.
+
+00:00:15.000 --> 00:00:20.000
+一块是急性胰腺炎时脂肪组织里的灰白色皂化斑。
+One is a gray-white saponification patch in fat during acute pancreatitis.
+
+00:00:20.000 --> 00:00:25.000
+一处是肾结核切面上淡黄色、质软的干酪样物质。
+One is yellowish, soft, cheese-like material on a kidney section in tuberculosis.
+
+00:00:25.000 --> 00:00:30.000
+还有一张肝活检片子里，一个孤零零皱缩的肝细胞。
+And one is a single shrunken hepatocyte alone on a liver biopsy slide.
+
+00:00:30.000 --> 00:00:35.000
+这一讲讲的是细胞不可逆性损伤，也就是死亡。
+This lecture is about irreversible cell injury, that is, death.
+
+00:00:35.000 --> 00:00:40.000
+对应教材第一章第四节，两个学时。
+It covers Chapter One, Section Four, two credit hours.
+
+00:00:40.000 --> 00:00:45.000
+课程定位很直接：总论里分值最高的一节。
+Its position is simple: the highest-yield section in general pathology.
+
+00:00:45.000 --> 00:00:50.000
+封面这句话点题：坏死与凋亡的分野。
+The cover line names the theme: where necrosis and apoptosis part.
+
+00:00:50.000 --> 00:00:55.000
+学习目标还是三层次。
+Learning objectives again come in three tiers.
+
+00:00:55.000 --> 00:01:00.000
+掌握第一项，坏死的基本病变，三种核变化。
+Master first: the basic lesions of necrosis, the three nuclear changes.
+
+00:01:00.000 --> 00:01:05.000
+掌握第二项，坏死的六种类型和各自的形态。
+Master second: the six types of necrosis and their morphology.
+
+00:01:05.000 --> 00:01:10.000
+掌握第三项，坏死的四种结局怎么走。
+Master third: the four outcomes of necrosis.
+
+00:01:10.000 --> 00:01:15.000
+掌握第四项，凋亡的形态学与生化特征。
+Master fourth: the morphologic and biochemical features of apoptosis.
+
+00:01:15.000 --> 00:01:20.000
+以及凋亡与坏死的鉴别表，这张表必须背下来。
+And the apoptosis versus necrosis table, which must be memorized.
+
+00:01:20.000 --> 00:01:25.000
+熟悉层面是坏死对机体的影响，四个决定因素。
+At the familiarity level: how necrosis affects the body, four determinants.
+
+00:01:25.000 --> 00:01:30.000
+以及凋亡的两条通路和外源性、内源性机制。
+Plus the extrinsic and intrinsic pathways of apoptosis.
+
+00:01:30.000 --> 00:01:35.000
+还有相关基因：促凋亡、抑凋亡和双向调节。
+And the related genes: pro-apoptotic, anti-apoptotic and dual regulators.
+
+00:01:35.000 --> 00:01:40.000
+了解层面是细胞死亡的现代分类。
+At the awareness level: the modern classification of cell death.
+
+00:01:40.000 --> 00:01:45.000
+意外性细胞死亡与调节性细胞死亡的分野。
+Accidental cell death and regulated cell death as two branches.
+
+00:01:45.000 --> 00:01:50.000
+重点落在三张表：核变化、坏死类型、凋亡对坏死。
+The key points sit in three tables: nuclei, types, apoptosis versus necrosis.
+
+00:01:50.000 --> 00:01:55.000
+难点是纤维素样坏死为何属于结缔组织与小血管壁的坏死。
+The difficulty is why fibrinoid necrosis belongs to connective tissue and small vessels.
+
+00:01:55.000 --> 00:02:00.000
+以及坏死性凋亡、焦亡、铁死亡三者的分子抓手。
+And the molecular handles of necroptosis, pyroptosis and ferroptosis.
+
+00:02:00.000 --> 00:02:05.000
+先看四个标本，都来自真实的病人。
+Look first at four specimens, each from a real patient.
+
+00:02:05.000 --> 00:02:10.000
+第一位，小腿远端动脉闭塞。
+The first has distal arterial occlusion of the lower leg.
+
+00:02:10.000 --> 00:02:15.000
+脚趾发黑、干燥、皱缩，边界很清楚。
+The toes are blackened, dry, shrunken, with a clear border.
+
+00:02:15.000 --> 00:02:20.000
+诊断是干性坏疽。
+The diagnosis is dry gangrene.
+
+00:02:20.000 --> 00:02:25.000
+第二位，急性胰腺炎，脂肪组织出现灰白色皂化斑。
+The second has acute pancreatitis with gray-white saponification in fat.
+
+00:02:25.000 --> 00:02:30.000
+这是脂肪坏死，脂肪酸和钙结合成了钙皂。
+That is fat necrosis; fatty acids combine with calcium to form soaps.
+
+00:02:30.000 --> 00:02:35.000
+第三位，肾结核，切面淡黄色、质软、像干酪。
+The third has renal tuberculosis with a yellowish, soft, cheese-like cut surface.
+
+00:02:35.000 --> 00:02:40.000
+这是干酪样坏死，结核病的典型改变。
+That is caseous necrosis, typical of tuberculosis.
+
+00:02:40.000 --> 00:02:45.000
+第四位，病毒性肝炎，肝活检里一个孤立的肝细胞。
+The fourth has viral hepatitis, and one isolated hepatocyte on biopsy.
+
+00:02:45.000 --> 00:02:50.000
+它固缩、胞质嗜酸性增强，与周围细胞分离。
+It is shrunken, intensely eosinophilic and separated from neighbors.
+
+00:02:50.000 --> 00:02:55.000
+这叫嗜酸性小体，本质是肝细胞的凋亡。
+This is the acidophilic body, essentially hepatocyte apoptosis.
+
+00:02:55.000 --> 00:03:00.000
+四个标本，四种死法，都属于细胞死亡。
+Four specimens, four ways of dying, all cell death.
+
+00:03:00.000 --> 00:03:05.000
+但机制完全不同：有的是被杀，有的是自杀。
+But the mechanisms differ: some are killed, some commit suicide.
+
+00:03:05.000 --> 00:03:10.000
+所以现代分类把它们分成两大类。
+Modern classification therefore divides death into two branches.
+
+00:03:10.000 --> 00:03:15.000
+意外性细胞死亡，质膜瞬间破裂，不可控，多是坏死。
+Accidental death: instant membrane rupture, uncontrolled, mostly necrosis.
+
+00:03:15.000 --> 00:03:20.000
+调节性细胞死亡，受精细调控，可加速也可延缓。
+Regulated death: finely tuned, can be accelerated or delayed.
+
+00:03:20.000 --> 00:03:25.000
+凋亡、坏死性凋亡、焦亡、铁死亡、自噬都属于后者。
+Apoptosis, necroptosis, pyroptosis, ferroptosis and autophagy belong there.
+
+00:03:25.000 --> 00:03:30.000
+这个二分法，是理解后面所有内容的地图。
+This dichotomy is the map for everything that follows.
+
+00:03:30.000 --> 00:03:35.000
+坏死的基本表现是三件事：细胞肿胀、细胞器崩解、蛋白变性。
+The basic changes of necrosis are cell swelling, organelle breakdown and protein denaturation.
+
+00:03:35.000 --> 00:03:40.000
+但真正用来判定的，是细胞核的变化。
+But what we actually read is the nucleus.
+
+00:03:40.000 --> 00:03:45.000
+核的变化有三种形式，第一种叫核固缩。
+There are three nuclear patterns; the first is pyknosis.
+
+00:03:45.000 --> 00:03:50.000
+染色质 DNA 浓聚、皱缩，核体积减小，嗜碱性增强。
+Chromatin DNA condenses and shrinks, the nucleus gets smaller and more basophilic.
+
+00:03:50.000 --> 00:03:55.000
+它提示 DNA 的转录合成已经停止。
+It signals that DNA transcription has stopped.
+
+00:03:55.000 --> 00:04:00.000
+第二种叫核碎裂。
+The second is karyorrhexis.
+
+00:04:00.000 --> 00:04:05.000
+染色质崩解、核膜破裂，核物质分散到胞质里。
+Chromatin disintegrates, the nuclear membrane ruptures, and material scatters into cytoplasm.
+
+00:04:05.000 --> 00:04:10.000
+它可以由核固缩裂解成碎片而来。
+It may follow fragmentation of a pyknotic nucleus.
+
+00:04:10.000 --> 00:04:15.000
+第三种叫核溶解。
+The third is karyolysis.
+
+00:04:15.000 --> 00:04:20.000
+非特异性 DNA 酶和蛋白酶被激活，分解核 DNA 和核蛋白。
+Nonspecific DNases and proteases activate and break down nuclear DNA and nucleoproteins.
+
+00:04:20.000 --> 00:04:25.000
+核染色质嗜碱性下降，一到两天内完全消失。
+Nuclear basophilia falls, and the nucleus disappears within one to two days.
+
+00:04:25.000 --> 00:04:30.000
+要注意，这三种变化不一定循序渐进。
+Note that the three need not occur in sequence.
+
+00:04:30.000 --> 00:04:35.000
+不同病变、不同细胞类型，核的表现可以不一样。
+Different lesions and cell types show different nuclear patterns.
+
+00:04:35.000 --> 00:04:40.000
+再看胞质：核糖体减少，蛋白质增多，糖原减少。
+In the cytoplasm, ribosomes decrease, protein increases and glycogen falls.
+
+00:04:40.000 --> 00:04:45.000
+结果是胞质嗜酸性增强，HE 下更红。
+The result is stronger eosinophilia, appearing redder on HE.
+
+00:04:45.000 --> 00:04:50.000
+线粒体和内质网肿胀成空泡，溶酶体释放水解酶。
+Mitochondria and endoplasmic reticulum swell into vacuoles, and lysosomes release hydrolases.
+
+00:04:50.000 --> 00:04:55.000
+间质细胞对损伤的耐受性大于实质细胞，所以间质改变来得更迟。
+Interstitial cells tolerate injury better than parenchymal cells, so stromal change comes later.
+
+00:04:55.000 --> 00:05:00.000
+这一点很实用：看到间质还没坏，说明坏死还早。
+That is practical: an intact stroma means the necrosis is still early.
+
+00:05:00.000 --> 00:05:05.000
+现在把两条死亡路线摆在一起。
+Now place the two routes of death side by side.
+
+00:05:05.000 --> 00:05:10.000
+第一条是意外性细胞死亡。
+The first is accidental cell death.
+
+00:05:10.000 --> 00:05:15.000
+外环境的极端损伤，让质膜瞬间破裂。
+Catastrophic external injury ruptures the plasma membrane instantly.
+
+00:05:15.000 --> 00:05:20.000
+这个过程不可控，也来不及调控。
+The process is uncontrolled, with no time for regulation.
+
+00:05:20.000 --> 00:05:25.000
+它大多表现为坏死，常同时累及多个细胞。
+It mostly appears as necrosis and usually involves many cells at once.
+
+00:05:25.000 --> 00:05:30.000
+为什么是多个？因为坏死细胞和中性粒细胞会释放溶酶体酶。
+Why many? Because necrotic cells and neutrophils release lysosomal enzymes.
+
+00:05:30.000 --> 00:05:35.000
+酶一释放，周围的细胞也被拖下水。
+Once released, the enzymes drag neighboring cells down as well.
+
+00:05:35.000 --> 00:05:40.000
+第二条是调节性细胞死亡。
+The second route is regulated cell death.
+
+00:05:40.000 --> 00:05:45.000
+它受精细的机制调控，有明确的信号通路。
+It is finely controlled, with defined signaling pathways.
+
+00:05:45.000 --> 00:05:50.000
+通过基因操作或药物干预，可以加速，也可以延缓。
+Genetic manipulation or drugs can speed it up or slow it down.
+
+00:05:50.000 --> 00:05:55.000
+凋亡、坏死性凋亡、焦亡、铁死亡、自噬都属于这一类。
+Apoptosis, necroptosis, pyroptosis, ferroptosis and autophagy all belong here.
+
+00:05:55.000 --> 00:06:00.000
+所以「程序性死亡」不等于「凋亡」。
+So programmed death is not the same as apoptosis.
+
+00:06:00.000 --> 00:06:05.000
+凋亡只是程序性死亡里最有名的那一个。
+Apoptosis is only the most famous member of the family.
+
+00:06:05.000 --> 00:06:10.000
+两条路线在形态上也有分野。
+The two routes also differ in morphology.
+
+00:06:10.000 --> 00:06:15.000
+坏死是肿胀、崩解、膜破裂；凋亡是皱缩、凝聚、膜完整。
+Necrosis swells, disintegrates and ruptures; apoptosis shrinks, condenses and stays intact.
+
+00:06:15.000 --> 00:06:20.000
+在后果上分野更明显。
+The difference in consequences is even clearer.
+
+00:06:20.000 --> 00:06:25.000
+坏死引起周围炎症反应和修复再生。
+Necrosis provokes surrounding inflammation and repair.
+
+00:06:25.000 --> 00:06:30.000
+凋亡因为质膜完整，既不引起炎症，也不诱发增生。
+Apoptosis keeps its membrane intact, so it causes neither inflammation nor proliferation.
+
+00:06:30.000 --> 00:06:35.000
+这一页把坏死的发生过程串成一条链。
+This page links the development of necrosis into a chain.
+
+00:06:35.000 --> 00:06:40.000
+起点是致死性的代谢、结构或功能障碍。
+It starts with lethal metabolic, structural or functional disturbance.
+
+00:06:40.000 --> 00:06:45.000
+第一站是膜与线粒体的崩解。
+The first stop is breakdown of membrane and mitochondria.
+
+00:06:45.000 --> 00:06:50.000
+膜一破，ATP 生成断掉，离子梯度消失。
+Once the membrane breaks, ATP fails and ion gradients collapse.
+
+00:06:50.000 --> 00:06:55.000
+第二站是溶酶体酶释放。
+The second stop is release of lysosomal enzymes.
+
+00:06:55.000 --> 00:07:00.000
+酸性水解酶一出来，细胞成分开始被消化。
+Acid hydrolases escape and begin digesting cell components.
+
+00:07:00.000 --> 00:07:05.000
+第三站是蛋白质变性。
+The third stop is protein denaturation.
+
+00:07:05.000 --> 00:07:10.000
+结构蛋白和酶蛋白变性，胞质嗜酸性增强。
+Structural and enzyme proteins denature, and cytoplasm becomes more eosinophilic.
+
+00:07:10.000 --> 00:07:15.000
+第四站是核的变化。
+The fourth stop is nuclear change.
+
+00:07:15.000 --> 00:07:20.000
+核固缩、核碎裂、核溶解，最后核完全消失。
+Pyknosis, karyorrhexis and karyolysis end with the nucleus gone.
+
+00:07:20.000 --> 00:07:25.000
+第五站是间质崩解，融合成片状无结构物质。
+The fifth stop is stromal breakdown into sheet-like structureless material.
+
+00:07:25.000 --> 00:07:30.000
+注意红色这条回路。
+Notice the red return loop.
+
+00:07:30.000 --> 00:07:35.000
+酶性溶解不只消化自己，还会波及周围细胞。
+Enzymatic digestion does not stop at one cell; it reaches neighbors.
+
+00:07:35.000 --> 00:07:40.000
+所以坏死灶往往比最初的损伤范围更大。
+So the necrotic focus is often larger than the original injury.
+
+00:07:40.000 --> 00:07:45.000
+还有一个时间差：血清酶在坏死初发时就能检出。
+There is also a time lag: serum enzymes become detectable as necrosis begins.
+
+00:07:45.000 --> 00:07:50.000
+它早于超微结构改变至少几个小时。
+That is at least several hours before ultrastructural change.
+
+00:07:50.000 --> 00:07:55.000
+这就是临床上查肌钙蛋白、转氨酶、淀粉酶的理由。
+This is why we measure troponin, transaminases and amylase.
+
+00:07:55.000 --> 00:08:00.000
+形态还没出来，酶已经先说话了。
+Before morphology speaks, the enzymes already have.
+
+00:08:00.000 --> 00:08:05.000
+这一页是坏死类型的对照表，六种类型加三型坏疽。
+This page compares the types: six forms plus three kinds of gangrene.
+
+00:08:05.000 --> 00:08:10.000
+第一型凝固性坏死，最常见。
+First, coagulative necrosis, the commonest.
+
+00:08:10.000 --> 00:08:15.000
+多见于心、肝、肾、脾，由缺血缺氧、细菌毒素或化学腐蚀剂引起。
+It favors heart, liver, kidney and spleen, from ischemia, bacterial toxins or corrosives.
+
+00:08:15.000 --> 00:08:20.000
+镜下特点很关键：细胞微细结构消失，但组织轮廓还能保留一段时间。
+The microscopic key: fine structure is lost but tissue outlines persist for a while.
+
+00:08:20.000 --> 00:08:25.000
+第二型液化性坏死，见于脓肿和脑软化。
+Second, liquefactive necrosis, seen in abscess and cerebral softening.
+
+00:08:25.000 --> 00:08:30.000
+坏死组织可凝固蛋白少，或水解酶多，或富含水分和磷脂。
+There is little coagulable protein, or many hydrolases, or abundant water and phospholipid.
+
+00:08:30.000 --> 00:08:35.000
+镜下死亡细胞被完全消化，组织快速溶解。
+Dead cells are fully digested and the tissue dissolves rapidly.
+
+00:08:35.000 --> 00:08:40.000
+第三型纤维素样坏死，在结缔组织和小血管壁。
+Third, fibrinoid necrosis, in connective tissue and small-vessel walls.
+
+00:08:40.000 --> 00:08:45.000
+见于风湿病、结节性多动脉炎、新月体性肾小球肾炎。
+It appears in rheumatic disease, polyarteritis nodosa and crescentic glomerulonephritis.
+
+00:08:45.000 --> 00:08:50.000
+也见于急进型高血压和胃溃疡底部的小血管。
+Also in malignant hypertension and small vessels at the base of gastric ulcers.
+
+00:08:50.000 --> 00:08:55.000
+第四型干酪样坏死，结核病的典型。
+Fourth, caseous necrosis, typical of tuberculosis.
+
+00:08:55.000 --> 00:09:00.000
+镜下是无结构颗粒状红染物，连组织结构残影和核碎屑都看不到。
+Microscopically it is structureless granular eosinophilic material, with no ghost and no nuclear debris.
+
+00:09:00.000 --> 00:09:05.000
+所以它是更彻底的特殊类型凝固性坏死。
+So it is a more complete, special form of coagulative necrosis.
+
+00:09:05.000 --> 00:09:10.000
+第五型脂肪坏死，分酶解性和创伤性，属液化性坏死范畴。
+Fifth, fat necrosis, enzymatic or traumatic, within the liquefactive category.
+
+00:09:10.000 --> 00:09:15.000
+第六型坏疽，局部大块坏死继发腐败菌感染。
+Sixth, gangrene: massive local necrosis with secondary putrefactive infection.
+
+00:09:15.000 --> 00:09:20.000
+干性在四肢末端，湿性在与外界相通的内脏，气性在深部肌肉创伤。
+Dry in the limb tip, moist in hollow viscera, gas in deep muscle wounds.
+
+00:09:20.000 --> 00:09:25.000
+坏疽的共同点是坏死组织继发腐败菌感染，只是部位与条件不同。
+What gangrene shares is secondary putrefactive infection; only site and conditions differ.
+
+00:09:25.000 --> 00:09:30.000
+六型加三型，记法只有一句：看他死在哪、怎么死的。
+Six types plus three: just ask where it died and how.
+
+00:09:30.000 --> 00:09:35.000
+坏死在临床上有三重回声。
+Necrosis has three clinical echoes.
+
+00:09:35.000 --> 00:09:40.000
+第一重是血清酶。
+The first is serum enzymes.
+
+00:09:40.000 --> 00:09:45.000
+膜通透性一增加，组织特异性酶就漏进血里。
+Once membrane permeability rises, tissue-specific enzymes leak into blood.
+
+00:09:45.000 --> 00:09:50.000
+LDH、CK、AST、ALT、淀粉酶，各有各的归属器官。
+LDH, CK, AST, ALT and amylase each point to particular organs.
+
+00:09:50.000 --> 00:09:55.000
+它们的升高早于超微结构改变至少几小时。
+Their rise precedes ultrastructural change by at least several hours.
+
+00:09:55.000 --> 00:10:00.000
+所以是早期诊断的重要参考。
+So they serve as an important early diagnostic reference.
+
+00:10:00.000 --> 00:10:05.000
+第二重是坏疽的三种表现。
+The second is the three faces of gangrene.
+
+00:10:05.000 --> 00:10:10.000
+干性坏疽在四肢末端，动脉堵了但静脉还通。
+Dry gangrene affects limb tips, where arteries are blocked but veins still drain.
+
+00:10:10.000 --> 00:10:15.000
+水分散失多，坏死区干燥皱缩呈黑色，界限清楚。
+Water is lost, so the area is dry, shrunken and black, with a clear border.
+
+00:10:15.000 --> 00:10:20.000
+湿性坏疽在与外界相通的内脏，或动静脉都受阻的肢体。
+Moist gangrene affects hollow viscera, or limbs with both arterial and venous block.
+
+00:10:20.000 --> 00:10:25.000
+水分多，腐败菌易繁殖，肿胀呈蓝绿色，界限不清。
+Water is abundant, bacteria thrive, the area is swollen and blue-green, borders unclear.
+
+00:10:25.000 --> 00:10:30.000
+气性坏疽在深达肌肉的开放性创伤，合并厌氧菌感染。
+Gas gangrene follows deep open muscle wounds with anaerobic infection.
+
+00:10:30.000 --> 00:10:35.000
+坏死区有捻发感，全身中毒明显。
+The area crackles on palpation, with marked systemic toxicity.
+
+00:10:35.000 --> 00:10:40.000
+第三重是结局。
+The third is outcome.
+
+00:10:40.000 --> 00:10:45.000
+溶解吸收、分离排出、机化与包裹、钙化。
+Dissolution and absorption, separation and discharge, organization and encapsulation, calcification.
+
+00:10:45.000 --> 00:10:50.000
+分离排出又分出五个名词：糜烂、溃疡、窦道、瘘管、空洞。
+Separation yields five terms: erosion, ulcer, sinus, fistula and cavity.
+
+00:10:50.000 --> 00:10:55.000
+临床上还要认得失活组织。
+Clinically we must also recognize dead tissue.
+
+00:10:55.000 --> 00:11:00.000
+颜色苍白、失去弹性、无搏动、切开无新鲜血，就该切除。
+Pale, inelastic, pulseless, and no fresh blood on cutting: it should be excised.
+
+00:11:00.000 --> 00:11:05.000
+病理上怎么判读一例细胞死亡？给一条五步路径。
+How do we read a case of cell death? Here is a five-step path.
+
+00:11:05.000 --> 00:11:10.000
+第一步看核。
+Step one, look at the nucleus.
+
+00:11:10.000 --> 00:11:15.000
+核固缩、核碎裂、核溶解，是坏死的形态学标志。
+Pyknosis, karyorrhexis and karyolysis mark necrosis.
+
+00:11:15.000 --> 00:11:20.000
+如果核染色质边集、胞膜完整，先想凋亡。
+If chromatin marginates and the membrane stays intact, think apoptosis first.
+
+00:11:20.000 --> 00:11:25.000
+第二步看胞质与间质。
+Step two, look at cytoplasm and stroma.
+
+00:11:25.000 --> 00:11:30.000
+胞质嗜酸性增强、结构轮廓保留，倾向凝固性坏死。
+Eosinophilic cytoplasm with preserved outlines favors coagulative necrosis.
+
+00:11:30.000 --> 00:11:35.000
+组织完全溶解、只剩一片无结构物质，倾向液化性坏死。
+Fully dissolved tissue leaving structureless material favors liquefactive necrosis.
+
+00:11:35.000 --> 00:11:40.000
+第三步定类型。
+Step three, assign the type.
+
+00:11:40.000 --> 00:11:45.000
+看部位、质地、边界，以及有没有腐败菌感染。
+Consider site, consistency, border, and whether putrefactive infection is present.
+
+00:11:45.000 --> 00:11:50.000
+第四步判结局。
+Step four, judge the outcome.
+
+00:11:50.000 --> 00:11:55.000
+是溶解吸收，还是分离排出，还是机化包裹，还是钙化。
+Absorption, discharge, organization with encapsulation, or calcification.
+
+00:11:55.000 --> 00:12:00.000
+第五步写报告，把类型、范围、切缘和推断病因一起写清。
+Step five, write the report with type, extent, margins and inferred cause.
+
+00:12:00.000 --> 00:12:05.000
+凋亡还有四个形态特征要记住。
+Apoptosis has four morphologic features to remember.
+
+00:12:05.000 --> 00:12:10.000
+细胞皱缩、染色质凝聚、凋亡小体形成、质膜完整。
+Cell shrinkage, chromatin condensation, apoptotic bodies, intact plasma membrane.
+
+00:12:10.000 --> 00:12:15.000
+生化上靠 caspase 活化和一百八到二百碱基对的梯状带。
+Biochemically it shows caspase activation and a ladder of 180 to 200 base pairs.
+
+00:12:15.000 --> 00:12:20.000
+碰到不典型的病例，还有红色这条回路。
+For atypical cases there is the red loop.
+
+00:12:20.000 --> 00:12:25.000
+结合血清酶、影像与临床病程，再回看形态。
+Bring in serum enzymes, imaging and clinical course, then look again.
+
+00:12:25.000 --> 00:12:30.000
+形态、酶学、临床三条线对上，结论才站得住。
+When morphology, enzymology and clinic agree, the conclusion holds.
+
+00:12:30.000 --> 00:12:35.000
+八个高频混淆点，一条一条过。
+Eight high-frequency confusions, one at a time.
+
+00:12:35.000 --> 00:12:40.000
+第一，三种核变化不一定循序渐进。
+First, the three nuclear changes need not be sequential.
+
+00:12:40.000 --> 00:12:45.000
+不同病变、不同细胞，核的表现可以不一样。
+Different lesions and cell types show different nuclear patterns.
+
+00:12:45.000 --> 00:12:50.000
+第二，干酪样坏死不是独立的基本类型。
+Second, caseous necrosis is not a separate basic type.
+
+00:12:50.000 --> 00:12:55.000
+它是更彻底的特殊类型凝固性坏死。
+It is a more complete special form of coagulative necrosis.
+
+00:12:55.000 --> 00:13:00.000
+第三，纤维素样坏死不是单纯的纤维蛋白渗出。
+Third, fibrinoid necrosis is not simple fibrin exudation.
+
+00:13:00.000 --> 00:13:05.000
+它本质是结缔组织和小血管壁的坏死形式。
+It is essentially necrosis of connective tissue and small-vessel walls.
+
+00:13:05.000 --> 00:13:10.000
+第四，坏疽不是一种独立的坏死类型。
+Fourth, gangrene is not an independent type of necrosis.
+
+00:13:10.000 --> 00:13:15.000
+它是大块坏死继发腐败菌感染。
+It is massive necrosis with secondary putrefactive infection.
+
+00:13:15.000 --> 00:13:20.000
+第五，凋亡小体不是次要表现。
+Fifth, the apoptotic body is not a minor detail.
+
+00:13:20.000 --> 00:13:25.000
+它是凋亡的重要形态学标志。
+It is a key morphologic marker of apoptosis.
+
+00:13:25.000 --> 00:13:30.000
+第六，凋亡不引起炎症。
+Sixth, apoptosis does not cause inflammation.
+
+00:13:30.000 --> 00:13:35.000
+质膜完整，内容物不外溢，所以没有炎症和修复。
+The membrane stays intact, contents do not spill, so no inflammation or repair.
+
+00:13:35.000 --> 00:13:40.000
+第七，嗜酸性小体归属要清楚。
+Seventh, know where the acidophilic body belongs.
+
+00:13:40.000 --> 00:13:45.000
+病毒性肝炎里的嗜酸性小体，是肝细胞凋亡。
+In viral hepatitis the acidophilic body represents hepatocyte apoptosis.
+
+00:13:45.000 --> 00:13:50.000
+第八，坏死性凋亡不等于凋亡。
+Eighth, necroptosis is not apoptosis.
+
+00:13:50.000 --> 00:13:55.000
+它有坏死形态，不激活 caspase，但能被 Nec-1 抑制。
+It looks necrotic, does not activate caspase, yet is blocked by Nec-1.
+
+00:13:55.000 --> 00:14:00.000
+这八条几乎年年考。
+These eight appear almost every year.
+
+00:14:00.000 --> 00:14:05.000
+收成四句话。
+Let us compress this into four statements.
+
+00:14:05.000 --> 00:14:10.000
+第一，坏死是群体的死。
+First, necrosis is death in groups.
+
+00:14:10.000 --> 00:14:15.000
+它以酶溶性变化为特点，常同时累及多个细胞。
+It is characterized by enzymatic digestion and usually involves many cells.
+
+00:14:15.000 --> 00:14:20.000
+核固缩、核碎裂、核溶解，是它的形态学标志。
+Pyknosis, karyorrhexis and karyolysis are its morphologic markers.
+
+00:14:20.000 --> 00:14:25.000
+第二，凋亡是单个细胞的死。
+Second, apoptosis is death of a single cell.
+
+00:14:25.000 --> 00:14:30.000
+程序性、主动性、质膜完整，不引起炎症和修复。
+Programmed, active, membrane-intact, causing no inflammation or repair.
+
+00:14:30.000 --> 00:14:35.000
+凋亡小体是它的形态学标志。
+The apoptotic body is its morphologic marker.
+
+00:14:35.000 --> 00:14:40.000
+第三，坏死有六种类型，加三型坏疽。
+Third, necrosis has six types plus three kinds of gangrene.
+
+00:14:40.000 --> 00:14:45.000
+凝固性最常见，液化性在脓肿和脑软化，干酪样在结核。
+Coagulative is commonest, liquefactive in abscess and brain, caseous in tuberculosis.
+
+00:14:45.000 --> 00:14:50.000
+第四，坏死的结局有四条。
+Fourth, necrosis has four outcomes.
+
+00:14:50.000 --> 00:14:55.000
+溶解吸收、分离排出、机化包裹、钙化。
+Absorption, discharge, organization with encapsulation, and calcification.
+
+00:14:55.000 --> 00:15:00.000
+这里必须承认局限。
+Here we must admit a limit.
+
+00:15:00.000 --> 00:15:05.000
+形态改变滞后于血清酶，早期判断不能只靠切片。
+Morphology lags behind serum enzymes, so early judgment cannot rely on slides alone.
+
+00:15:05.000 --> 00:15:10.000
+坏死性凋亡、焦亡、铁死亡这些新类型，认识还在推进。
+Newer modes such as necroptosis, pyroptosis and ferroptosis are still being defined.
+
+00:15:10.000 --> 00:15:15.000
+而且很多分类的边界，本身就在移动。
+And many boundaries in the classification are themselves moving.
+
+00:15:15.000 --> 00:15:20.000
+下一步进入修复。
+Next we move to repair.
+
+00:15:20.000 --> 00:15:25.000
+先讲再生，再讲纤维性修复与创伤愈合。
+First regeneration, then fibrous repair and wound healing.
+
+00:15:25.000 --> 00:15:30.000
+死亡之后，机体要想办法把缺口补上。
+After death, the body must find a way to fill the gap.
+
+00:15:30.000 --> 00:15:35.000
+这一讲的核心，是两种死法的分野。
+The core of this lecture is the divide between two ways of dying.
+
+00:15:35.000 --> 00:15:40.000
+坏死是被杀，常成群；凋亡是自杀，多单个。
+Necrosis is being killed, often in groups; apoptosis is suicide, usually single.
+
+00:15:40.000 --> 00:15:45.000
+核的三种变化，是坏死最硬的形态证据。
+The three nuclear changes are the hardest morphologic evidence of necrosis.
+
+00:15:45.000 --> 00:15:50.000
+凋亡小体与质膜完整，是凋亡的两张名片。
+Apoptotic bodies and an intact membrane are the two calling cards of apoptosis.
+
+00:15:50.000 --> 00:15:55.000
+下一讲，我们看机体怎么把缺口补上。
+Next time we see how the body fills the gap.
+
+00:15:55.000 --> 00:15:59.000
+谢谢大家。
+Thank you.

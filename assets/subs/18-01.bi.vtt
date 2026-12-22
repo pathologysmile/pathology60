@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+各位好，这一讲我们换一个角度。
+Hello everyone, this lecture takes a different angle.
+
+00:00:05.000 --> 00:00:10.000
+不讲病变本身，讲看清病变所用的技术。
+Not the lesions themselves, but the techniques that let us see them.
+
+00:00:10.000 --> 00:00:15.000
+从大体标本、组织切片到细胞学涂片。
+From gross specimens and tissue sections to cytology smears.
+
+00:00:15.000 --> 00:00:20.000
+再到组织化学与免疫组织化学。
+Then histochemistry and immunohistochemistry.
+
+00:00:20.000 --> 00:00:25.000
+四层技术，串成一条证据链。
+Four layers of technique forming one chain of evidence.
+
+00:00:25.000 --> 00:00:30.000
+技术听起来枯燥，其实全是判断依据。
+Technique sounds dry, yet it is the basis of every judgement.
+
+00:00:30.000 --> 00:00:35.000
+这一讲换个角度，讲病理科怎么做出来的。
+This lecture takes a different angle: how the pathology lab actually works.
+
+00:00:35.000 --> 00:00:40.000
+不讲课内的病变，讲看病变的技术。
+Not the lesions themselves, but the techniques that reveal them.
+
+00:00:40.000 --> 00:00:45.000
+从大体标本、组织切片到细胞学涂片。
+From gross specimens and tissue sections to cytology smears.
+
+00:00:45.000 --> 00:00:50.000
+再到组织化学和免疫组织化学。
+Then histochemistry and immunohistochemistry.
+
+00:00:50.000 --> 00:00:55.000
+四层技术，一条证据链。
+Four layers of technique, one chain of evidence.
+
+00:00:55.000 --> 00:01:00.000
+本讲对应教材第十九章第一、二节。
+The lecture covers Chapter Nineteen, sections one and two.
+
+00:01:00.000 --> 00:01:05.000
+掌握活检流程、固定原则、石蜡切片。
+Master the biopsy workflow, fixation and paraffin sectioning.
+
+00:01:05.000 --> 00:01:10.000
+还有冰冻切片、HE 染色和三种特殊染色。
+Also frozen sections, HE staining and three special stains.
+
+00:01:10.000 --> 00:01:15.000
+以及免疫组化的原理和应用。
+And the principle and application of immunohistochemistry.
+
+00:01:15.000 --> 00:01:20.000
+技术听起来枯燥，其实全是判断依据。
+Technique sounds dry, yet it underpins every judgement.
+
+00:01:20.000 --> 00:01:25.000
+固定差一点，切片就废一半。
+Poor fixation wastes half of the section.
+
+00:01:25.000 --> 00:01:30.000
+染色错一步，阳性就成假阳性。
+One wrong staining step turns a positive into a false positive.
+
+00:01:30.000 --> 00:01:35.000
+所以病理科的第一课，往往是纪律。
+So the first lesson in pathology is often discipline.
+
+00:01:35.000 --> 00:01:40.000
+后面每讲技术，我都会强调这一点。
+I will stress this point in every technique lecture.
+
+00:01:40.000 --> 00:01:45.000
+先从一个真实场景开始。
+Let us begin with a real scene.
+
+00:01:45.000 --> 00:01:50.000
+手术台上，护士把标本递过来。
+On the operating table, the nurse hands over the specimen.
+
+00:01:50.000 --> 00:01:55.000
+三十分钟以后，电话响了。
+Thirty minutes later the telephone rings.
+
+00:01:55.000 --> 00:02:00.000
+电话那头的一句话，改变了手术范围。
+One sentence on the phone changes the extent of surgery.
+
+00:02:00.000 --> 00:02:05.000
+外科医生正在切除一个乳腺肿块。
+A surgeon is removing a breast mass.
+
+00:02:05.000 --> 00:02:10.000
+标本装进袋子，送到病理科。
+The specimen goes into a bag and reaches the pathology lab.
+
+00:02:10.000 --> 00:02:15.000
+三十分钟后，手术室接到电话。
+Thirty minutes later the operating room receives a call.
+
+00:02:15.000 --> 00:02:20.000
+冰冻切片：乳腺浸润性导管癌，建议根治术。
+Frozen section: invasive ductal carcinoma, proceed to mastectomy.
+
+00:02:20.000 --> 00:02:25.000
+一句话，决定了手术范围。
+One sentence fixes the extent of the operation.
+
+00:02:25.000 --> 00:02:30.000
+为什么三十分钟就能出结果。
+Why can a result arrive within thirty minutes?
+
+00:02:30.000 --> 00:02:35.000
+这是第一个问题。
+That is the first question.
+
+00:02:35.000 --> 00:02:40.000
+第二个问题，它的准确性到底如何。
+The second: how accurate is it really?
+
+00:02:40.000 --> 00:02:45.000
+第三个问题，为什么术后还要等石蜡切片。
+The third: why wait for paraffin sections afterwards?
+
+00:02:45.000 --> 00:02:50.000
+第四个问题，报告上那串指标是什么意思。
+The fourth: what do those markers on the report mean?
+
+00:02:50.000 --> 00:02:55.000
+ER、PR、HER2、Ki-67，四个名字。
+ER, PR, HER2 and Ki-67, four names.
+
+00:02:55.000 --> 00:03:00.000
+它们不是装饰，是治疗依据。
+They are not decoration but the basis of treatment.
+
+00:03:00.000 --> 00:03:05.000
+ER、PR 阳性，可以内分泌治疗。
+ER and PR positivity allows endocrine therapy.
+
+00:03:05.000 --> 00:03:10.000
+HER2 阳性，可以用曲妥珠单抗。
+HER2 positivity allows trastuzumab.
+
+00:03:10.000 --> 00:03:15.000
+Ki-67 高，说明细胞增殖活跃。
+A high Ki-67 indicates brisk proliferation.
+
+00:03:15.000 --> 00:03:20.000
+所以病理报告不只是诊断书。
+So a pathology report is more than a diagnosis.
+
+00:03:20.000 --> 00:03:25.000
+它还是一张治疗路线图。
+It is also a treatment roadmap.
+
+00:03:25.000 --> 00:03:30.000
+这一讲就把这张图拆开。
+This lecture unpacks that roadmap.
+
+00:03:30.000 --> 00:03:35.000
+整条流程里，固定是唯一不可逆的一步。
+In the whole workflow, fixation is the only irreversible step.
+
+00:03:35.000 --> 00:03:40.000
+固定做坏了，后面再精细也救不回来。
+Spoil fixation and no later refinement can rescue it.
+
+00:03:40.000 --> 00:03:45.000
+它的第一重意义，是保持形态接近生活状态。
+Its first purpose is to preserve morphology close to the living state.
+
+00:03:45.000 --> 00:03:50.000
+第二重，防止组织自溶和腐败。
+The second is to prevent autolysis and putrefaction.
+
+00:03:50.000 --> 00:03:55.000
+第三重，让组织硬化，便于切片。
+The third is to harden tissue for sectioning.
+
+00:03:55.000 --> 00:04:00.000
+第四重，保存抗原性和化学物质。
+The fourth is to preserve antigenicity and chemical constituents.
+
+00:04:00.000 --> 00:04:05.000
+第四点最容易被忽略，却最关键。
+The fourth is most often forgotten and most critical.
+
+00:04:05.000 --> 00:04:10.000
+因为后面还要做免疫组化。
+Because immunohistochemistry comes later.
+
+00:04:10.000 --> 00:04:15.000
+最常用的固定液是百分之十中性缓冲福尔马林。
+The commonest fixative is ten percent neutral buffered formalin.
+
+00:04:15.000 --> 00:04:20.000
+由百分之四十甲醛稀释十倍而成。
+Made by diluting forty percent formaldehyde one in ten.
+
+00:04:20.000 --> 00:04:25.000
+pH 值控制在七点二到七点四。
+The pH is held at seven point two to seven point four.
+
+00:04:25.000 --> 00:04:30.000
+固定时间一般十二到二十四小时。
+Fixation usually lasts twelve to twenty-four hours.
+
+00:04:30.000 --> 00:04:35.000
+三个要求：及时、足量、切开。
+Three requirements: prompt, adequate, and sliced.
+
+00:04:35.000 --> 00:04:40.000
+离体后尽快入液，越早越好。
+Place tissue in fixative as soon as it is removed.
+
+00:04:40.000 --> 00:04:45.000
+固定液要是组织体积的十到二十倍。
+Use ten to twenty times the tissue volume.
+
+00:04:45.000 --> 00:04:50.000
+大块标本必须切开，让液体渗进去。
+Slice large specimens so the fluid can penetrate.
+
+00:04:50.000 --> 00:04:55.000
+一句话：固定是给组织按下暂停键。
+In one line: fixation pauses the tissue in time.
+
+00:04:55.000 --> 00:05:00.000
+按晚了，画面就糊了。
+Press the button late and the picture blurs.
+
+00:05:00.000 --> 00:05:05.000
+这一讲的技术，可以排成三个层面。
+The techniques in this lecture line up in three layers.
+
+00:05:05.000 --> 00:05:10.000
+第一层是结构层：大体、组织、细胞。
+The first is structural: gross, histological, cytological.
+
+00:05:10.000 --> 00:05:15.000
+大体看形状颜色质地，是宏观。
+Gross examination reads shape, colour and consistency.
+
+00:05:15.000 --> 00:05:20.000
+组织切片看结构关系，是微米级。
+Sections reveal architectural relationships at micron scale.
+
+00:05:20.000 --> 00:05:25.000
+细胞学看单个细胞的形态，用于筛查。
+Cytology reads single cells and serves screening.
+
+00:05:25.000 --> 00:05:30.000
+第二层是化学层：特殊染色。
+The second layer is chemical: special stains.
+
+00:05:30.000 --> 00:05:35.000
+用化学反应显示糖原、纤维、淀粉样物质。
+Chemical reactions display glycogen, fibres and amyloid.
+
+00:05:35.000 --> 00:05:40.000
+第三层是分子层：免疫组化。
+The third layer is molecular: immunohistochemistry.
+
+00:05:40.000 --> 00:05:45.000
+用抗原抗体反应显示特定蛋白质。
+Antigen-antibody reactions display specific proteins.
+
+00:05:45.000 --> 00:05:50.000
+三层不是替代关系，是叠加关系。
+The layers add to each other rather than replace each other.
+
+00:05:50.000 --> 00:05:55.000
+结构定方向，化学定成分，分子定身份。
+Structure gives direction, chemistry gives composition, molecules give identity.
+
+00:05:55.000 --> 00:06:00.000
+比如一个未分化恶性肿瘤。
+Take an undifferentiated malignant tumour.
+
+00:06:00.000 --> 00:06:05.000
+HE 只能告诉你它很恶。
+HE only tells you it is malignant.
+
+00:06:05.000 --> 00:06:10.000
+PAS 和银染能提示基质情况。
+PAS and silver stain hint at the stroma.
+
+00:06:10.000 --> 00:06:15.000
+免疫组化才能说出它从哪来。
+Only immunohistochemistry can say where it came from.
+
+00:06:15.000 --> 00:06:20.000
+CK 阳性是癌，Vimentin 阳性是肉瘤。
+CK positivity means carcinoma; vimentin positivity means sarcoma.
+
+00:06:20.000 --> 00:06:25.000
+一句话：层数越多，结论越硬。
+In one line: more layers, harder conclusions.
+
+00:06:25.000 --> 00:06:30.000
+这就是技术进步的实质。
+That is what technical progress really means.
+
+00:06:30.000 --> 00:06:35.000
+这一页把制片画成两条路径。
+This slide draws section preparation as two paths.
+
+00:06:35.000 --> 00:06:40.000
+上面一条是石蜡，常规路径。
+The upper path is paraffin, the routine route.
+
+00:06:40.000 --> 00:06:45.000
+第一步取材，取病变、交界和正常组织。
+Step one is sampling: lesion, junction and normal tissue.
+
+00:06:45.000 --> 00:06:50.000
+第二步固定，百分之十中性福尔马林。
+Step two is fixation in ten percent neutral formalin.
+
+00:06:50.000 --> 00:06:55.000
+第三步脱水和透明，梯度乙醇加二甲苯。
+Step three is dehydration and clearing with ethanol and xylene.
+
+00:06:55.000 --> 00:07:00.000
+第四步浸蜡包埋，做成蜡块。
+Step four is paraffin infiltration and embedding.
+
+00:07:00.000 --> 00:07:05.000
+第五步切片，厚度四到五微米。
+Step five is sectioning at four to five microns.
+
+00:07:05.000 --> 00:07:10.000
+第六步 HE 染色，封片后镜检。
+Step six is HE staining, mounting and microscopy.
+
+00:07:10.000 --> 00:07:15.000
+全程十二到二十四小时以上。
+The whole run takes twelve to twenty-four hours or more.
+
+00:07:15.000 --> 00:07:20.000
+但切片薄、收缩小、能长期保存。
+But sections are thin, shrinkage is minimal and storage is long.
+
+00:07:20.000 --> 00:07:25.000
+下面这条红虚线是冰冻路径。
+The red dashed line below is the frozen path.
+
+00:07:25.000 --> 00:07:30.000
+它跳过固定、脱水、包埋三个步骤。
+It skips fixation, dehydration and embedding entirely.
+
+00:07:30.000 --> 00:07:35.000
+直接冷冻到零下二十度左右。
+Tissue is frozen directly to about minus twenty degrees.
+
+00:07:35.000 --> 00:07:40.000
+切片五到八微米，立刻染色。
+Sections of five to eight microns are stained at once.
+
+00:07:40.000 --> 00:07:45.000
+十五到三十分钟就能出结果。
+A result arrives in fifteen to thirty minutes.
+
+00:07:45.000 --> 00:07:50.000
+代价是切片厚、有冰晶、形态略糊。
+The price is thicker sections, ice crystals and blurred detail.
+
+00:07:50.000 --> 00:07:55.000
+所以它只能回答急的问题。
+So it answers only urgent questions.
+
+00:07:55.000 --> 00:08:00.000
+最终诊断仍然要回到石蜡。
+The final diagnosis still returns to paraffin.
+
+00:08:00.000 --> 00:08:05.000
+这张表列五种染色，逐个对照。
+This table lists five stains for direct comparison.
+
+00:08:05.000 --> 00:08:10.000
+四列：染色、原理、显示物、应用。
+Four columns: stain, principle, target, application.
+
+00:08:10.000 --> 00:08:15.000
+HE 是常规，苏木精染核，伊红染胞质。
+HE is routine: haematoxylin for nuclei, eosin for cytoplasm.
+
+00:08:15.000 --> 00:08:20.000
+核呈蓝紫，胞质和基质呈粉红。
+Nuclei turn blue-purple, cytoplasm and matrix pink.
+
+00:08:20.000 --> 00:08:25.000
+PAS 靠过碘酸氧化，再结合 Schiff 试剂。
+PAS relies on periodic acid oxidation followed by Schiff reagent.
+
+00:08:25.000 --> 00:08:30.000
+呈紫红色，显示糖原、基膜和真菌。
+It gives magenta colour for glycogen, basement membrane and fungi.
+
+00:08:30.000 --> 00:08:35.000
+网状纤维染色靠银盐还原成黑色。
+Reticulin stain reduces silver salts to black metallic silver.
+
+00:08:35.000 --> 00:08:40.000
+用来看网状支架，帮助鉴别良恶性。
+It shows the reticulin scaffold and helps separate benign from malignant.
+
+00:08:40.000 --> 00:08:45.000
+刚果红与淀粉样物质特异结合。
+Congo red binds specifically to amyloid.
+
+00:08:45.000 --> 00:08:50.000
+偏光镜下呈苹果绿色双折射。
+Under polarized light it shows apple-green birefringence.
+
+00:08:50.000 --> 00:08:55.000
+这是淀粉样变诊断的金标准。
+That is the gold standard for amyloidosis.
+
+00:08:55.000 --> 00:09:00.000
+抗酸染色针对分枝杆菌的分枝菌酸。
+Acid-fast staining targets mycolic acid in mycobacteria.
+
+00:09:00.000 --> 00:09:05.000
+细菌呈红色，背景是蓝色。
+The bacilli appear red against a blue background.
+
+00:09:05.000 --> 00:09:10.000
+结核和麻风都靠它。
+Both tuberculosis and leprosy rely on it.
+
+00:09:10.000 --> 00:09:15.000
+五种染色，五种问法。
+Five stains answer five different questions.
+
+00:09:15.000 --> 00:09:20.000
+问糖原用 PAS，问纤维用银染。
+Ask about glycogen with PAS, about fibres with silver.
+
+00:09:20.000 --> 00:09:25.000
+问淀粉样用刚果红，问结核用抗酸。
+Ask about amyloid with Congo red, about tuberculosis with acid-fast.
+
+00:09:25.000 --> 00:09:30.000
+问形态，永远从 HE 开始。
+Ask about morphology and always start with HE.
+
+00:09:30.000 --> 00:09:35.000
+一张报告，牵动的是治疗决策。
+A single report drives treatment decisions.
+
+00:09:35.000 --> 00:09:40.000
+冰冻回答急的问题：良恶性、切缘、淋巴结。
+Frozen section answers urgent questions: malignancy, margins, nodes.
+
+00:09:40.000 --> 00:09:45.000
+石蜡回答全的问题：类型、分级、浸润深度。
+Paraffin answers the full set: type, grade, depth of invasion.
+
+00:09:45.000 --> 00:09:50.000
+两者分工明确，不能互相替代。
+The division of labour is clear and neither replaces the other.
+
+00:09:50.000 --> 00:09:55.000
+免疫组化再往下走一层，回答身份问题。
+Immunohistochemistry goes one layer deeper and answers identity.
+
+00:09:55.000 --> 00:10:00.000
+乳腺癌的 ER、PR，决定能不能内分泌治疗。
+ER and PR in breast cancer decide eligibility for endocrine therapy.
+
+00:10:00.000 --> 00:10:05.000
+HER2 阳性，可以用曲妥珠单抗。
+HER2 positivity allows trastuzumab.
+
+00:10:05.000 --> 00:10:10.000
+Ki-67 高，提示增殖活跃、预后偏紧。
+High Ki-67 signals active proliferation and a tighter prognosis.
+
+00:10:10.000 --> 00:10:15.000
+肺癌的 EGFR 突变和 ALK 融合，指向靶向药。
+EGFR mutation and ALK fusion in lung cancer point to targeted drugs.
+
+00:10:15.000 --> 00:10:20.000
+PD-L1 表达，提示免疫治疗可能获益。
+PD-L1 expression predicts possible benefit from immunotherapy.
+
+00:10:20.000 --> 00:10:25.000
+淋巴瘤 CD20 阳性，可用利妥昔单抗。
+CD20 positivity in lymphoma allows rituximab.
+
+00:10:25.000 --> 00:10:30.000
+胃肠间质瘤 CD117 阳性，可用伊马替尼。
+CD117 positivity in GIST allows imatinib.
+
+00:10:30.000 --> 00:10:35.000
+还有微小转移：HE 阴性，CK 阳性。
+Then micrometastasis: HE negative but CK positive.
+
+00:10:35.000 --> 00:10:40.000
+这就是免疫组化补位的地方。
+That is exactly where immunohistochemistry fills the gap.
+
+00:10:40.000 --> 00:10:45.000
+所以报告不是终点，是起点。
+So the report is a starting point, not an endpoint.
+
+00:10:45.000 --> 00:10:50.000
+它把形态学翻译成治疗语言。
+It translates morphology into the language of treatment.
+
+00:10:50.000 --> 00:10:55.000
+一句话：诊断越精确，治疗越有靶。
+In one line: the more precise the diagnosis, the better the target.
+
+00:10:55.000 --> 00:11:00.000
+这就是这一讲的分量。
+That is the weight of this lecture.
+
+00:11:00.000 --> 00:11:05.000
+活检流程一共八步，缺一不可。
+The biopsy workflow has eight steps and none is optional.
+
+00:11:05.000 --> 00:11:10.000
+第一步接收标本，核对患者信息和标本类型。
+Step one receives the specimen and checks identity and type.
+
+00:11:10.000 --> 00:11:15.000
+第二步巨检：测量、描述、记录。
+Step two is gross examination: measure, describe, record.
+
+00:11:15.000 --> 00:11:20.000
+第三步固定，第四步取材。
+Step three is fixation, step four is sampling.
+
+00:11:20.000 --> 00:11:25.000
+取材要取病变、交界和正常三处。
+Sampling takes lesion, junction and normal tissue.
+
+00:11:25.000 --> 00:11:30.000
+淋巴结要全部取材，不能抽样。
+Lymph nodes must be sampled in their entirety, not by sampling.
+
+00:11:30.000 --> 00:11:35.000
+胃肠等空腔器官要取全层。
+Hollow organs such as gut require full-thickness blocks.
+
+00:11:35.000 --> 00:11:40.000
+第五步脱水、透明、浸蜡、包埋。
+Step five is dehydration, clearing, infiltration and embedding.
+
+00:11:40.000 --> 00:11:45.000
+第六步切片和 HE 染色。
+Step six is sectioning and HE staining.
+
+00:11:45.000 --> 00:11:50.000
+第七步镜检，病理医师阅片。
+Step seven is microscopy, where the pathologist reads the slides.
+
+00:11:50.000 --> 00:11:55.000
+第八步签发报告。
+Step eight issues the report.
+
+00:11:55.000 --> 00:12:00.000
+报告包括基本信息、巨检、镜下、诊断。
+The report carries basic data, gross findings, microscopy and diagnosis.
+
+00:12:00.000 --> 00:12:05.000
+还有免疫组化和特殊染色结果。
+Plus immunohistochemistry and special stain results.
+
+00:12:05.000 --> 00:12:10.000
+最后是附注，写鉴别和建议。
+Finally an addendum with differentials and advice.
+
+00:12:10.000 --> 00:12:15.000
+红虚线是回头路：诊断存疑就补做检查。
+The red dashed line is the return path when diagnosis is in doubt.
+
+00:12:15.000 --> 00:12:20.000
+加做免疫组化，或者重新取材。
+Order extra stains, or sample again.
+
+00:12:20.000 --> 00:12:25.000
+顺序不能跳，跳一步就会漏。
+The sequence cannot be skipped without losing something.
+
+00:12:25.000 --> 00:12:30.000
+一条链，八步走完才算完。
+One chain, eight steps before the job is done.
+
+00:12:30.000 --> 00:12:35.000
+这一页列八条最容易踩的坑。
+This slide lists eight traps most often stepped into.
+
+00:12:35.000 --> 00:12:40.000
+第一，冰冻切片不能作最终诊断。
+First, a frozen section is never the final diagnosis.
+
+00:12:40.000 --> 00:12:45.000
+它准确率约百分之九十五，会有误差。
+Its accuracy is about ninety-five percent, so errors occur.
+
+00:12:45.000 --> 00:12:50.000
+最终诊断必须以石蜡切片为准。
+The final diagnosis must rest on paraffin sections.
+
+00:12:50.000 --> 00:12:55.000
+第二，固定不及时是不可逆的。
+Second, delayed fixation is irreversible.
+
+00:12:55.000 --> 00:13:00.000
+自溶一旦发生，任何染色都救不回。
+Once autolysis begins, no stain can rescue the tissue.
+
+00:13:00.000 --> 00:13:05.000
+第三，苏木精染核，伊红染胞质。
+Third, haematoxylin stains nuclei and eosin stains cytoplasm.
+
+00:13:05.000 --> 00:13:10.000
+颜色记反，读片就全乱了。
+Reverse the colours and every reading collapses.
+
+00:13:10.000 --> 00:13:15.000
+第四，刚果红必须在偏光镜下看。
+Fourth, Congo red must be read under polarized light.
+
+00:13:15.000 --> 00:13:20.000
+普通光下的红色不算证据。
+Red colour in ordinary light proves nothing.
+
+00:13:20.000 --> 00:13:25.000
+第五，免疫组化阳性要看定位。
+Fifth, immunohistochemical positivity depends on localization.
+
+00:13:25.000 --> 00:13:30.000
+胞核、胞质、胞膜，位置错了就是假阳性。
+Nuclear, cytoplasmic or membranous; the wrong site means false positive.
+
+00:13:30.000 --> 00:13:35.000
+第六，网状纤维染色看支架，不看胶原总量。
+Sixth, reticulin stain shows the scaffold, not total collagen.
+
+00:13:35.000 --> 00:13:40.000
+第七，抗酸染色阳性是红色杆菌。
+Seventh, acid-fast positivity means red bacilli.
+
+00:13:40.000 --> 00:13:45.000
+第八，取材太少会导致假阴性。
+Eighth, too little tissue produces false negatives.
+
+00:13:45.000 --> 00:13:50.000
+尤其是淋巴结，必须全部取材。
+Lymph nodes especially must be sampled completely.
+
+00:13:50.000 --> 00:13:55.000
+八条记牢，操作和答题都不吃亏。
+Remember these eight and both bench and exam go better.
+
+00:13:55.000 --> 00:14:00.000
+技术课的分数，都在这些细节里。
+Marks in technique lectures live in these details.
+
+00:14:00.000 --> 00:14:05.000
+最后收一下这一讲的主线。
+Let us close on the main thread of this lecture.
+
+00:14:05.000 --> 00:14:10.000
+第一，技术是一条证据链。
+First, technique is a chain of evidence.
+
+00:14:10.000 --> 00:14:15.000
+取材、固定、制片、染色、镜检，环环相扣。
+Sampling, fixation, sectioning, staining and microscopy interlock.
+
+00:14:15.000 --> 00:14:20.000
+任何一环松动，结论就不可靠。
+Loosen any link and the conclusion becomes unreliable.
+
+00:14:20.000 --> 00:14:25.000
+第二，石蜡与冰冻分工明确。
+Second, paraffin and frozen sections divide the labour clearly.
+
+00:14:25.000 --> 00:14:30.000
+冰冻求快，石蜡求准，最终以石蜡为准。
+Frozen is fast, paraffin is accurate, and paraffin decides.
+
+00:14:30.000 --> 00:14:35.000
+第三，特殊染色回答成分问题。
+Third, special stains answer questions of composition.
+
+00:14:35.000 --> 00:14:40.000
+PAS 问糖原，银染问纤维，刚果红问淀粉样。
+PAS for glycogen, silver for fibres, Congo red for amyloid.
+
+00:14:40.000 --> 00:14:45.000
+第四，免疫组化回答身份问题。
+Fourth, immunohistochemistry answers the question of identity.
+
+00:14:45.000 --> 00:14:50.000
+它把形态学推进到蛋白质层面。
+It pushes morphology down to the level of protein.
+
+00:14:50.000 --> 00:14:55.000
+也让治疗有了靶点。
+And it gives treatment a target.
+
+00:14:55.000 --> 00:15:00.000
+但技术也有边界。
+But technique has limits.
+
+00:15:00.000 --> 00:15:05.000
+抗原修复不足会假阴性，抗体不当会假阳性。
+Weak antigen retrieval causes false negatives; poor antibodies cause false positives.
+
+00:15:05.000 --> 00:15:10.000
+判读还依赖经验与对照。
+Interpretation still depends on experience and controls.
+
+00:15:10.000 --> 00:15:15.000
+所以报告背后是整套质量控制。
+Behind every report sits a whole quality system.
+
+00:15:15.000 --> 00:15:20.000
+下一讲把尺度再推小一层。
+The next lecture shrinks the scale once more.
+
+00:15:20.000 --> 00:15:25.000
+电镜、显微切割、共聚焦与超分辨。
+Electron microscopy, microdissection, confocal and super-resolution.
+
+00:15:25.000 --> 00:15:30.000
+谢谢大家，这一讲就到这里。
+Thank you, this is the end of the lecture.
+
+00:15:30.000 --> 00:15:35.000
+回顾一下：四层技术，一条证据链。
+Recap: four layers of technique forming one chain of evidence.
+
+00:15:35.000 --> 00:15:40.000
+取材定方向，固定保形态，切片定质量。
+Sampling sets direction, fixation preserves form, sectioning sets quality.
+
+00:15:40.000 --> 00:15:45.000
+特殊染色答成分，免疫组化答身份。
+Special stains answer composition; immunohistochemistry answers identity.
+
+00:15:45.000 --> 00:15:50.000
+冰冻求快、石蜡求准，最终以石蜡为准。
+Frozen is fast, paraffin is accurate, and paraffin decides.
+
+00:15:50.000 --> 00:15:55.000
+课后请把石蜡八步和五种染色的对应关系默一遍。
+After class, rehearse the eight paraffin steps and the five stains.
+
+00:15:55.000 --> 00:15:59.000
+下次课讲电镜、显微切割、共聚焦与超分辨。
+Next time: electron microscopy, microdissection, confocal and super-resolution.

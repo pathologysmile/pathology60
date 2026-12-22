@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+各位好，这一讲我们进入传染病部分。
+Hello everyone, this lecture moves us into the infectious diseases chapter.
+
+00:00:05.000 --> 00:00:10.000
+内容是伤寒、菌痢、钩体病、出血热和冠状病毒。
+We cover typhoid, bacillary dysentery, leptospirosis, hemorrhagic fever and coronavirus infection.
+
+00:00:10.000 --> 00:00:15.000
+五种病，五种病原，五个不同的入侵门户。
+Five diseases, five pathogens, five different portals of entry into the body.
+
+00:00:15.000 --> 00:00:20.000
+但它们共享同一套病理学的分析框架。
+Yet all of them share one single framework of pathological reasoning.
+
+00:00:20.000 --> 00:00:25.000
+病原落到哪个靶细胞，就长出哪种基本病变。
+Whichever target cell the pathogen reaches determines the basic lesion.
+
+00:00:25.000 --> 00:00:30.000
+接下来九十分钟，我们沿着这条链子走一遍。
+In the next ninety minutes we walk this chain together.
+
+00:00:30.000 --> 00:00:35.000
+这份汇报讲五种传染病，都是病理学的重点。
+This talk covers five infectious diseases, all core content in pathology.
+
+00:00:35.000 --> 00:00:40.000
+伤寒、细菌性痢疾、钩端螺旋体病。
+Typhoid fever, bacillary dysentery, and leptospirosis come first.
+
+00:00:40.000 --> 00:00:45.000
+再加上流行性出血热和冠状病毒感染。
+Then epidemic hemorrhagic fever and coronavirus infection follow.
+
+00:00:45.000 --> 00:00:50.000
+五种病原，五种入侵门户，五条损伤链。
+Five pathogens, five portals of entry, five chains of tissue injury.
+
+00:00:50.000 --> 00:00:55.000
+但背后是同一套逻辑：病原落到哪个靶细胞。
+Behind them sits one logic: which target cell the pathogen reaches.
+
+00:00:55.000 --> 00:01:00.000
+就长出哪一种可以命名、可以辨认的基本病变。
+That target cell dictates which basic lesion can be named and recognised.
+
+00:01:00.000 --> 00:01:05.000
+本讲对应教材第十八章第三到第七节。
+The lecture corresponds to Chapter Eighteen, sections three to seven.
+
+00:01:05.000 --> 00:01:10.000
+两个学时，九十分钟的内容。
+Two credit hours, ninety minutes of teaching.
+
+00:01:10.000 --> 00:01:15.000
+掌握三个：伤寒、菌痢、出血热的基本病变。
+Master three: the basic lesions of typhoid, dysentery and hemorrhagic fever.
+
+00:01:15.000 --> 00:01:20.000
+熟悉两个：钩体病和冠状病毒性肺炎。
+Be familiar with two: leptospirosis and coronavirus pneumonia.
+
+00:01:20.000 --> 00:01:25.000
+重点在伤寒小结和肠道病变的四个分期。
+The key point is the typhoid nodule and the four intestinal stages.
+
+00:01:25.000 --> 00:01:30.000
+还有假膜性炎、地图状溃疡的大体形态。
+Also pseudomembranous inflammation and the map-like ulcer.
+
+00:01:30.000 --> 00:01:35.000
+难点是发病机制里的那几个回路。
+The difficulty lies in the feedback loops of pathogenesis.
+
+00:01:35.000 --> 00:01:40.000
+菌血症之后，为什么还要绕回胆囊。
+After bacteremia, why does the organism circle back to the gallbladder?
+
+00:01:40.000 --> 00:01:45.000
+溃疡为什么和肠管的长轴平行。
+Why does the ulcer axis run parallel to the bowel axis?
+
+00:01:45.000 --> 00:01:50.000
+出血热的休克、出血、肾损害怎么串起来。
+How do shock, hemorrhage and renal injury link together in hemorrhagic fever?
+
+00:01:50.000 --> 00:01:55.000
+新冠为什么把肺变成大白肺。
+And why does COVID-19 turn the lung into a white lung?
+
+00:01:55.000 --> 00:02:00.000
+带着这几个问题，我们进入正文。
+With these questions in mind, we enter the main text.
+
+00:02:00.000 --> 00:02:05.000
+先看一个门诊病例，这是伤寒的经典开场。
+Let us start with an outpatient case, the classic opening of typhoid fever.
+
+00:02:05.000 --> 00:02:10.000
+患者持续高热一周，伴腹痛和腹泻。
+The patient has had high fever for a week, with abdominal pain and diarrhea.
+
+00:02:10.000 --> 00:02:15.000
+查体发现脾大，胸腹部有淡红色小丘疹。
+Examination finds splenomegaly and faint red papules on chest and abdomen.
+
+00:02:15.000 --> 00:02:20.000
+这就是玫瑰疹，第七到第十天出现。
+These are rose spots, appearing on days seven to ten.
+
+00:02:20.000 --> 00:02:25.000
+血常规出乎意料：白细胞不高，反而偏低。
+The blood count is unexpected: white cells are low rather than high.
+
+00:02:25.000 --> 00:02:30.000
+血培养提示伤寒沙门菌阳性。
+Blood culture suggests Salmonella typhi.
+
+00:02:30.000 --> 00:02:35.000
+四个体征凑在一起，诊断几乎不用犹豫。
+Four signs together make the diagnosis almost effortless.
+
+00:02:35.000 --> 00:02:40.000
+但病理学要问的是：这些体征从哪里来。
+But pathology asks a different question: where do these signs come from?
+
+00:02:40.000 --> 00:02:45.000
+第一问，脾为什么大。
+First question: why is the spleen enlarged?
+
+00:02:45.000 --> 00:02:50.000
+答案是脾窦扩张充血，加上巨噬细胞大量增生。
+The answer is sinus congestion plus massive macrophage proliferation.
+
+00:02:50.000 --> 00:02:55.000
+第二问，白细胞为什么反而减少。
+Second question: why do white cells fall instead of rise?
+
+00:02:55.000 --> 00:03:00.000
+骨髓里长了伤寒肉芽肿，造血被抑制。
+Typhoid granulomas in the marrow suppress hematopoiesis.
+
+00:03:00.000 --> 00:03:05.000
+第三问，肠道溃疡为什么与肠管长轴平行。
+Third question: why is the ulcer parallel to the bowel axis?
+
+00:03:05.000 --> 00:03:10.000
+因为病变长在集合淋巴小结上，它本来就是纵行的。
+Because the lesion sits on Peyer patches, which are longitudinal by nature.
+
+00:03:10.000 --> 00:03:15.000
+第四问，菌痢的溃疡为什么是地图状。
+Fourth question: why is the dysentery ulcer map-like?
+
+00:03:15.000 --> 00:03:20.000
+假膜成片脱落，边界不规则，所以像地图。
+The pseudomembrane sloughs in patches, leaving irregular borders.
+
+00:03:20.000 --> 00:03:25.000
+第五问，新冠的肺为什么变白。
+Fifth question: why does the COVID-19 lung turn white?
+
+00:03:25.000 --> 00:03:30.000
+水肿、透明膜和渗出物把肺泡腔填满了。
+Edema, hyaline membranes and exudate fill the alveolar spaces.
+
+00:03:30.000 --> 00:03:35.000
+伤寒的本质，是一种急性增生性炎。
+The essence of typhoid fever is an acute proliferative inflammation.
+
+00:03:35.000 --> 00:03:40.000
+增生的主角不是中性粒细胞，是巨噬细胞。
+The proliferating cell is not the neutrophil but the macrophage.
+
+00:03:40.000 --> 00:03:45.000
+这种巨噬细胞有个专门的名字：伤寒细胞。
+This macrophage has a dedicated name: the typhoid cell.
+
+00:03:45.000 --> 00:03:50.000
+它吞噬伤寒杆菌、红细胞、淋巴细胞和细胞碎片。
+It phagocytoses bacilli, red cells, lymphocytes and cellular debris.
+
+00:03:50.000 --> 00:03:55.000
+伤寒细胞聚集成团，就成了伤寒小结。
+When typhoid cells aggregate, they form the typhoid nodule.
+
+00:03:55.000 --> 00:04:00.000
+伤寒小结也叫伤寒肉芽肿，两个名字是一回事。
+Typhoid nodule and typhoid granuloma are the same structure.
+
+00:04:00.000 --> 00:04:05.000
+这是伤寒的病理特征，具有诊断意义。
+It is the pathological hallmark of typhoid and carries diagnostic weight.
+
+00:04:05.000 --> 00:04:10.000
+镜下看，它是一团淡染的巨噬细胞结节。
+Microscopically it is a pale nodule of macrophages.
+
+00:04:10.000 --> 00:04:15.000
+周围是淋巴细胞，中央没有干酪样坏死。
+Lymphocytes surround it, and the centre shows no caseous necrosis.
+
+00:04:15.000 --> 00:04:20.000
+这一点很关键，用它和结核结节区分。
+This point is crucial for separating it from the tubercle.
+
+00:04:20.000 --> 00:04:25.000
+结核结节有干酪样坏死和朗汉斯巨细胞。
+A tubercle has caseous necrosis and Langhans giant cells.
+
+00:04:25.000 --> 00:04:30.000
+伤寒小结没有，只有伤寒细胞和红细胞碎片。
+The typhoid nodule has neither, only typhoid cells and red-cell debris.
+
+00:04:30.000 --> 00:04:35.000
+所以伤寒是增生性炎，不是渗出性炎。
+So typhoid is proliferative, not exudative inflammation.
+
+00:04:35.000 --> 00:04:40.000
+也不是变质性炎，坏死是后来的事。
+It is not alterative either; necrosis comes later.
+
+00:04:40.000 --> 00:04:45.000
+肠道病变四期，就是这团结节的一生。
+The four intestinal stages are simply the life of this nodule.
+
+00:04:45.000 --> 00:04:50.000
+肿胀、坏死、溃疡、愈合，每期大约一周。
+Swelling, necrosis, ulceration, healing, roughly one week each.
+
+00:04:50.000 --> 00:04:55.000
+记住一句话：一个细胞，定义一个病。
+Remember one line: a single cell defines the disease.
+
+00:04:55.000 --> 00:05:00.000
+这就是伤寒肉芽肿的分量。
+That is the weight of the typhoid granuloma.
+
+00:05:00.000 --> 00:05:05.000
+五种病看起来分散，其实可以归成三组。
+The five diseases look scattered but fall into three groups.
+
+00:05:05.000 --> 00:05:10.000
+分组的依据不是病原，是入侵门户和靶细胞。
+The grouping rests not on taxonomy but on portal and target cell.
+
+00:05:10.000 --> 00:05:15.000
+第一组走肠道：伤寒和细菌性痢疾。
+The first group enters the gut: typhoid and bacillary dysentery.
+
+00:05:15.000 --> 00:05:20.000
+都经粪口途径，都落在肠黏膜和肠壁淋巴组织。
+Both are fecal-oral and both land on mucosa and gut lymphoid tissue.
+
+00:05:20.000 --> 00:05:25.000
+第二组走血管：钩体病和流行性出血热。
+The second group attacks vessels: leptospirosis and hemorrhagic fever.
+
+00:05:25.000 --> 00:05:30.000
+共同的靶子是全身小血管和毛细血管内皮。
+Their shared target is the systemic small-vessel and capillary endothelium.
+
+00:05:30.000 --> 00:05:35.000
+第三组走呼吸道：SARS 和新型冠状病毒。
+The third group enters the airway: SARS and SARS-CoV-2.
+
+00:05:35.000 --> 00:05:40.000
+靶细胞是肺泡上皮和肺毛细血管内皮。
+The targets are alveolar epithelium and pulmonary capillary endothelium.
+
+00:05:40.000 --> 00:05:45.000
+门户决定靶细胞，靶细胞决定基本病变。
+The portal decides the target cell, the target cell decides the lesion.
+
+00:05:45.000 --> 00:05:50.000
+基本病变再决定肉眼和镜下的形态。
+The basic lesion then decides gross and microscopic appearance.
+
+00:05:50.000 --> 00:05:55.000
+伤寒是巨噬细胞增生，所以叫增生性炎。
+Typhoid is macrophage proliferation, hence proliferative inflammation.
+
+00:05:55.000 --> 00:06:00.000
+菌痢是纤维素渗出，所以叫假膜性炎。
+Dysentery is fibrin exudation, hence pseudomembranous inflammation.
+
+00:06:00.000 --> 00:06:05.000
+钩体和出血热是内皮损伤，所以叫出血性炎。
+Leptospirosis and hemorrhagic fever are endothelial injury, hence hemorrhagic inflammation.
+
+00:06:05.000 --> 00:06:10.000
+新冠是肺泡上皮损伤，所以叫弥漫性肺泡损伤。
+COVID-19 is alveolar epithelial injury, hence diffuse alveolar damage.
+
+00:06:10.000 --> 00:06:15.000
+一条链子：门户、靶细胞、病变、形态、症状。
+One chain: portal, target cell, lesion, morphology, symptom.
+
+00:06:15.000 --> 00:06:20.000
+顺着这条链子推，比死记硬背可靠得多。
+Reasoning along this chain beats rote memorisation every time.
+
+00:06:20.000 --> 00:06:25.000
+后面每一页，都是在这条链上补细节。
+Every later slide simply adds detail to this chain.
+
+00:06:25.000 --> 00:06:30.000
+先把这条骨架记住，再看具体病种。
+Hold the skeleton first, then look at individual diseases.
+
+00:06:30.000 --> 00:06:35.000
+这一页把伤寒的发病机制画成一条链。
+This slide draws the pathogenesis of typhoid as a single chain.
+
+00:06:35.000 --> 00:06:40.000
+起点是经口入胃，胃酸是第一道关卡。
+It starts with oral intake; gastric acid is the first barrier.
+
+00:06:40.000 --> 00:06:45.000
+没被杀灭的细菌进入小肠，侵入黏膜上皮。
+Surviving bacilli reach the small intestine and invade the epithelium.
+
+00:06:45.000 --> 00:06:50.000
+目标很明确：回肠末端的集合淋巴小结。
+The target is precise: Peyer patches of the terminal ileum.
+
+00:06:50.000 --> 00:06:55.000
+经淋巴管到肠系膜淋巴结，被巨噬细胞吞噬。
+Lymphatics carry them to mesenteric nodes, where macrophages engulf them.
+
+00:06:55.000 --> 00:07:00.000
+但巨噬细胞杀不死它，反而成了繁殖的场所。
+But macrophages cannot kill them and become a replication niche.
+
+00:07:00.000 --> 00:07:05.000
+细菌经胸导管入血，这是第一次菌血症。
+Bacilli enter the blood through the thoracic duct: the first bacteremia.
+
+00:07:05.000 --> 00:07:10.000
+时间上对应发病第一周，也就是髓样肿胀期。
+This corresponds to week one, the stage of medullary swelling.
+
+00:07:10.000 --> 00:07:15.000
+细菌随血流播散到肝、脾、骨髓和胆囊。
+Bloodstream spread seeds liver, spleen, bone marrow and gallbladder.
+
+00:07:15.000 --> 00:07:20.000
+胆囊是最重要的贮存所，胆汁是它的庇护。
+The gallbladder is the main reservoir, and bile shelters the organism.
+
+00:07:20.000 --> 00:07:25.000
+细菌随胆汁再次排入小肠，这是关键一步。
+Bacilli then return to the intestine with bile: the decisive step.
+
+00:07:25.000 --> 00:07:30.000
+这时的肠壁淋巴组织已经被致敏了。
+By now the intestinal lymphoid tissue has been sensitised.
+
+00:07:30.000 --> 00:07:35.000
+再次接触，就引发剧烈的迟发型超敏反应。
+Re-exposure triggers a vigorous delayed-type hypersensitivity reaction.
+
+00:07:35.000 --> 00:07:40.000
+结果是坏死和溃疡，发生在第二到第三周。
+The result is necrosis and ulceration in weeks two to three.
+
+00:07:40.000 --> 00:07:45.000
+红虚线就是这条胆囊回路，也是复发的根源。
+The red dashed loop is this gallbladder circuit, the root of relapse.
+
+00:07:45.000 --> 00:07:50.000
+也解释了为什么胆囊带菌者能长期排菌。
+It also explains why gallbladder carriers shed bacilli for years.
+
+00:07:50.000 --> 00:07:55.000
+伤寒玛丽就是这样一位慢性带菌者。
+Typhoid Mary was exactly such a chronic carrier.
+
+00:07:55.000 --> 00:08:00.000
+一条回路，解释了病程、复发和传染源。
+One loop explains the course, the relapse and the reservoir.
+
+00:08:00.000 --> 00:08:05.000
+这张表把五种病放在一起对照。
+This table puts the five diseases side by side.
+
+00:08:05.000 --> 00:08:10.000
+看四列：疾病、病原与门户、特征病变、后果。
+Four columns: disease, pathogen and portal, characteristic lesion, outcome.
+
+00:08:10.000 --> 00:08:15.000
+伤寒：伤寒沙门菌，粪口途径。
+Typhoid: Salmonella typhi, fecal-oral route.
+
+00:08:15.000 --> 00:08:20.000
+特征病变是伤寒肉芽肿，加上肠道四期溃疡。
+The lesion is the typhoid granuloma plus four stages of intestinal ulcer.
+
+00:08:20.000 --> 00:08:25.000
+最危险的并发症是肠穿孔，多发生在溃疡期。
+The most dangerous complication is perforation, usually in the ulcer stage.
+
+00:08:25.000 --> 00:08:30.000
+菌痢：志贺菌，也是粪口途径。
+Dysentery: Shigella, also fecal-oral.
+
+00:08:30.000 --> 00:08:35.000
+特征病变是假膜性炎，脱落后成地图状溃疡。
+The lesion is pseudomembranous inflammation, shedding into map-like ulcers.
+
+00:08:35.000 --> 00:08:40.000
+溃疡浅，愈合后不留瘢痕，也不引起狭窄。
+Ulcers are shallow, heal without scar and rarely cause stricture.
+
+00:08:40.000 --> 00:08:45.000
+钩体病：钩端螺旋体，接触疫水感染。
+Leptospirosis: Leptospira, acquired by contact with contaminated water.
+
+00:08:45.000 --> 00:08:50.000
+本质是全身毛细血管损伤，属急性出血性炎。
+Its essence is systemic capillary injury, an acute hemorrhagic inflammation.
+
+00:08:50.000 --> 00:08:55.000
+肺弥漫性大出血是主要死因，不是 DIC 所致。
+Diffuse pulmonary hemorrhage is the leading cause of death, not DIC.
+
+00:08:55.000 --> 00:09:00.000
+出血热：汉坦病毒，鼠类排泄物污染尘埃。
+Hemorrhagic fever: Hantavirus, spread by dust contaminated with rodent excreta.
+
+00:09:00.000 --> 00:09:05.000
+全身小血管广泛损伤，血浆外渗导致休克。
+Widespread small-vessel injury and plasma leakage produce shock.
+
+00:09:05.000 --> 00:09:10.000
+三大主症：发热、出血、肾损害。
+Three major features: fever, hemorrhage and renal injury.
+
+00:09:10.000 --> 00:09:15.000
+SARS 和新冠：冠状病毒，飞沫与密切接触。
+SARS and COVID-19: coronaviruses, droplet and close contact.
+
+00:09:15.000 --> 00:09:20.000
+主要病变是弥漫性肺泡损伤，伴透明膜形成。
+The main lesion is diffuse alveolar damage with hyaline membranes.
+
+00:09:20.000 --> 00:09:25.000
+新冠还多一层：微血栓和细胞因子风暴。
+COVID-19 adds another layer: microthrombi and cytokine storm.
+
+00:09:25.000 --> 00:09:30.000
+同一张表，五种病各占一行，千万别记串。
+One table, five rows; do not let them blur together.
+
+00:09:30.000 --> 00:09:35.000
+症状不是凭空的，每一个都能找到形态学对应。
+Symptoms are never arbitrary; each one maps to a morphological change.
+
+00:09:35.000 --> 00:09:40.000
+持续高热，对应菌血症和毒血症。
+Sustained high fever reflects bacteremia and toxemia.
+
+00:09:40.000 --> 00:09:45.000
+相对缓脉，是毒素让迷走神经兴奋性增高。
+Relative bradycardia comes from toxin-driven vagal excitation.
+
+00:09:45.000 --> 00:09:50.000
+心肌还有中毒性心肌炎，纤维变性。
+The myocardium also shows toxic myocarditis with fibrous degeneration.
+
+00:09:50.000 --> 00:09:55.000
+脾大，是脾窦扩张充血加巨噬细胞增生。
+Splenomegaly reflects sinus congestion plus macrophage proliferation.
+
+00:09:55.000 --> 00:10:00.000
+能到正常的两到三倍，质软，脾髓外翻。
+The spleen reaches two to three times normal size, soft and bulging.
+
+00:10:00.000 --> 00:10:05.000
+白细胞减少，是骨髓伤寒肉芽肿抑制了造血。
+Leukopenia reflects marrow suppression by typhoid granulomas.
+
+00:10:05.000 --> 00:10:10.000
+嗜酸性粒细胞消失，是伤寒的特征性血象。
+Eosinophil disappearance is a characteristic hematological finding.
+
+00:10:10.000 --> 00:10:15.000
+钩体病的腓肠肌压痛，对应肌纤维灶状坏死。
+Gastrocnemius tenderness in leptospirosis maps to focal muscle necrosis.
+
+00:10:15.000 --> 00:10:20.000
+肺弥漫性大出血，对应毛细血管内皮破坏。
+Diffuse pulmonary hemorrhage maps to capillary endothelial destruction.
+
+00:10:20.000 --> 00:10:25.000
+出血热的少尿，对应肾小管坏死和间质水肿。
+Oliguria in hemorrhagic fever maps to tubular necrosis and interstitial edema.
+
+00:10:25.000 --> 00:10:30.000
+切面是皮质苍白、髓质出血，很有辨识度。
+The cut surface shows pale cortex and hemorrhagic medulla, highly distinctive.
+
+00:10:30.000 --> 00:10:35.000
+新冠的大白肺，对应水肿加透明膜形成。
+The white lung of COVID-19 maps to edema and hyaline membranes.
+
+00:10:35.000 --> 00:10:40.000
+重症的细胞因子风暴，对应白介素六大量释放。
+Cytokine storm in severe cases maps to massive interleukin-six release.
+
+00:10:40.000 --> 00:10:45.000
+一条原则：先找靶细胞，再推症状。
+One principle: find the target cell first, then derive the symptom.
+
+00:10:45.000 --> 00:10:50.000
+反过来，看到症状也能倒推病变部位。
+The reverse also works: from symptom back to lesion site.
+
+00:10:50.000 --> 00:10:55.000
+这就是临床病理联系真正的意义。
+This is what clinicopathological correlation really means.
+
+00:10:55.000 --> 00:11:00.000
+不是背症状，是建立对应关系。
+It is not memorising symptoms but building correspondences.
+
+00:11:00.000 --> 00:11:05.000
+病理诊断不是看一眼切片就下结论。
+Pathological diagnosis is never a single glance at a slide.
+
+00:11:05.000 --> 00:11:10.000
+它是一条有顺序的链子。
+It is an ordered chain of decisions.
+
+00:11:10.000 --> 00:11:15.000
+第一步是临床线索：发热、皮疹、腹泻、疫水接触。
+Step one is the clinical clue: fever, rash, diarrhea, water contact.
+
+00:11:15.000 --> 00:11:20.000
+线索决定取哪里，这一步最考临床功底。
+The clue decides where to sample, and this step tests clinical skill.
+
+00:11:20.000 --> 00:11:25.000
+第二步是取材：肠黏膜、肺组织、肝或者肾。
+Step two is sampling: intestinal mucosa, lung, liver or kidney.
+
+00:11:25.000 --> 00:11:30.000
+第三步看大体：肿胀、出血、坏死、假膜。
+Step three is gross examination: swelling, hemorrhage, necrosis, pseudomembrane.
+
+00:11:30.000 --> 00:11:35.000
+大体给方向，镜下给定义。
+Gross findings give direction; microscopy gives the definition.
+
+00:11:35.000 --> 00:11:40.000
+第四步镜下：找伤寒小结、找假膜、找透明膜。
+Step four is microscopy: look for typhoid nodules, pseudomembranes, hyaline membranes.
+
+00:11:40.000 --> 00:11:45.000
+第五步是特殊检查：镀银染色找钩端螺旋体。
+Step five is special testing: silver stain for leptospirae.
+
+00:11:45.000 --> 00:11:50.000
+免疫组化和 PCR 也能帮忙确认病原。
+Immunohistochemistry and PCR can also confirm the pathogen.
+
+00:11:50.000 --> 00:11:55.000
+红虚线是回头路：镜下不典型就补做检查。
+The red dashed line is the return path when morphology is atypical.
+
+00:11:55.000 --> 00:12:00.000
+或者重新取材，不要硬下结论。
+Re-sample rather than force a premature conclusion.
+
+00:12:00.000 --> 00:12:05.000
+最后一步是报告：病变性质加病因推断。
+The final step is the report: lesion plus aetiological inference.
+
+00:12:05.000 --> 00:12:10.000
+伤寒报肉芽肿，菌痢报假膜性炎。
+Typhoid reports granuloma; dysentery reports pseudomembranous inflammation.
+
+00:12:10.000 --> 00:12:15.000
+钩体病报出血性炎，出血热报小血管损伤。
+Leptospirosis reports hemorrhagic inflammation; hemorrhagic fever reports small-vessel injury.
+
+00:12:15.000 --> 00:12:20.000
+新冠报弥漫性肺泡损伤，伴微血栓形成。
+COVID-19 reports diffuse alveolar damage with microthrombi.
+
+00:12:20.000 --> 00:12:25.000
+顺序不能乱，乱了就容易漏。
+The order cannot be shuffled without losing something.
+
+00:12:25.000 --> 00:12:30.000
+一条链子，六个节点，缺一不可。
+One chain, six nodes, none of them optional.
+
+00:12:30.000 --> 00:12:35.000
+这一页集中处理最容易混淆的地方。
+This slide gathers the points most often confused.
+
+00:12:35.000 --> 00:12:40.000
+第一条铁律：看溃疡的长轴方向。
+First iron rule: look at the direction of the ulcer long axis.
+
+00:12:40.000 --> 00:12:45.000
+伤寒溃疡与肠管平行，因为长在集合淋巴小结上。
+Typhoid ulcers run parallel, because they arise on Peyer patches.
+
+00:12:45.000 --> 00:12:50.000
+肠结核溃疡与肠管垂直，呈环形。
+Tuberculous ulcers run perpendicular, forming a ring.
+
+00:12:50.000 --> 00:12:55.000
+一横一纵，考试几乎年年考。
+One longitudinal, one transverse: an examination favourite.
+
+00:12:55.000 --> 00:13:00.000
+第二，钩体病的肺出血不是 DIC 引起的。
+Second, pulmonary hemorrhage in leptospirosis is not caused by DIC.
+
+00:13:00.000 --> 00:13:05.000
+是钩体及其毒素直接损伤毛细血管内皮。
+It comes from direct endothelial injury by leptospirae and their toxins.
+
+00:13:05.000 --> 00:13:10.000
+第三，伤寒白细胞减少，不是升高。
+Third, typhoid causes leukopenia, not leukocytosis.
+
+00:13:10.000 --> 00:13:15.000
+这和大多数细菌感染反着来，特别容易记反。
+This runs opposite to most bacterial infections and is easily reversed.
+
+00:13:15.000 --> 00:13:20.000
+第四，中毒性菌痢的肠道病变很轻。
+Fourth, intestinal lesions in toxic dysentery are mild.
+
+00:13:20.000 --> 00:13:25.000
+但全身中毒症状极重，休克、呼吸衰竭。
+Yet systemic toxicity is severe: shock and respiratory failure.
+
+00:13:25.000 --> 00:13:30.000
+病变与症状不匹配，正是它的特点。
+Lesion and symptom mismatch is precisely its signature.
+
+00:13:30.000 --> 00:13:35.000
+第五，假膜不是脓液。
+Fifth, the pseudomembrane is not pus.
+
+00:13:35.000 --> 00:13:40.000
+是纤维素、中性粒细胞、红细胞和细菌的混合物。
+It is fibrin, neutrophils, red cells and bacteria combined.
+
+00:13:40.000 --> 00:13:45.000
+第六，出血热的皮质苍白、髓质出血别记反。
+Sixth, do not reverse the pale cortex and hemorrhagic medulla.
+
+00:13:45.000 --> 00:13:50.000
+第七，新冠与 SARS 都是弥漫性肺泡损伤。
+Seventh, COVID-19 and SARS both show diffuse alveolar damage.
+
+00:13:50.000 --> 00:13:55.000
+但新冠更强调微血栓和细胞因子风暴。
+But COVID-19 stresses microthrombi and cytokine storm far more.
+
+00:13:55.000 --> 00:14:00.000
+第八，玫瑰疹出现在第七到第十天。
+Eighth, rose spots appear on days seven to ten.
+
+00:14:00.000 --> 00:14:05.000
+最后收一下这五种病的共同逻辑。
+Let us close by pulling the five diseases onto one logic.
+
+00:14:05.000 --> 00:14:10.000
+第一，门户决定靶细胞，靶细胞决定病变。
+First, the portal decides the target cell, which decides the lesion.
+
+00:14:10.000 --> 00:14:15.000
+伤寒落在巨噬细胞，菌痢落在结肠黏膜。
+Typhoid hits macrophages; dysentery hits colonic mucosa.
+
+00:14:15.000 --> 00:14:20.000
+钩体和出血热落在血管内皮，冠状病毒落在肺泡上皮。
+Leptospirosis and hemorrhagic fever hit endothelium; coronaviruses hit alveolar epithelium.
+
+00:14:20.000 --> 00:14:25.000
+第二，基本病变是可以命名的形态。
+Second, the basic lesion is a form that can be named.
+
+00:14:25.000 --> 00:14:30.000
+伤寒小结、假膜、地图状溃疡、透明膜。
+Typhoid nodule, pseudomembrane, map-like ulcer, hyaline membrane.
+
+00:14:30.000 --> 00:14:35.000
+这些名字就是诊断的抓手。
+Those names are the handles of diagnosis.
+
+00:14:35.000 --> 00:14:40.000
+第三，并发症有明确的时间窗。
+Third, complications have a defined time window.
+
+00:14:40.000 --> 00:14:45.000
+肠穿孔多在溃疡期，也就是第三周。
+Perforation clusters in the ulcer stage, that is week three.
+
+00:14:45.000 --> 00:14:50.000
+第四，机制里的回路决定了病程。
+Fourth, the loops in pathogenesis shape the clinical course.
+
+00:14:50.000 --> 00:14:55.000
+胆囊回路解释了复发，也解释了带菌者。
+The gallbladder circuit explains relapse and chronic carriage.
+
+00:14:55.000 --> 00:15:00.000
+但也要承认局限。
+We must also admit the limits.
+
+00:15:00.000 --> 00:15:05.000
+五种病里，只有部分有特征性形态。
+Only some of these five diseases have a truly specific morphology.
+
+00:15:05.000 --> 00:15:10.000
+钩体病和病毒性肺炎，很多时候要靠病原学确认。
+Leptospirosis and viral pneumonia often need aetiological confirmation.
+
+00:15:10.000 --> 00:15:15.000
+形态学是主干，分子和免疫是补位。
+Morphology is the trunk; molecular and immune methods fill the gaps.
+
+00:15:15.000 --> 00:15:20.000
+下一步，我们讲性传播疾病、深部真菌和寄生虫。
+Next we cover sexually transmitted diseases, deep mycoses and parasites.
+
+00:15:20.000 --> 00:15:25.000
+再从传染病转到病理诊断技术。
+Then we move from infection to diagnostic technology.
+
+00:15:25.000 --> 00:15:30.000
+谢谢大家，这一讲就到这里。
+Thank you, this is the end of the lecture.
+
+00:15:30.000 --> 00:15:35.000
+回顾一下：门户、靶细胞、基本病变、形态、症状。
+Recap: portal, target cell, basic lesion, morphology, symptom.
+
+00:15:35.000 --> 00:15:40.000
+伤寒看小结，菌痢看假膜，出血热看小血管。
+Typhoid means nodule, dysentery means pseudomembrane, hemorrhagic fever means small vessels.
+
+00:15:40.000 --> 00:15:45.000
+钩体病记住肺出血不是 DIC 引起的。
+For leptospirosis, remember pulmonary hemorrhage is not caused by DIC.
+
+00:15:45.000 --> 00:15:50.000
+新冠记住弥漫性肺泡损伤加微血栓。
+For COVID-19, remember diffuse alveolar damage plus microthrombi.
+
+00:15:50.000 --> 00:15:55.000
+课后请对照思考题，把四期溃疡再默一遍。
+After class, run through the four ulcer stages once more.
+
+00:15:55.000 --> 00:15:59.000
+下次课讲性传播疾病、深部真菌和寄生虫病。
+Next time: sexually transmitted diseases, deep mycoses and parasitic disease.

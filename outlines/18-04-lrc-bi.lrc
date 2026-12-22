@@ -1,0 +1,387 @@
+[ti:比较基因组杂交、生物芯片、基因测序及组学技术与人工智能病理]
+[by:WorkBuddy]
+
+[00:00.00] 各位好，这一讲把视野从一个基因放到一整个基因组。
+[00:00.00] Hello everyone, this lecture widens the view from one gene to a whole genome.
+[00:05.00] 从 CGH 到芯片，从测序到组学。
+[00:05.00] From CGH to microarrays, from sequencing to omics.
+[00:10.00] 最后落在人工智能病理上。
+[00:10.00] And finally to artificial intelligence in pathology.
+[00:15.00] 一条主线：扫描、并行、读序、整合。
+[00:15.00] One thread: scan, parallelise, read, integrate.
+[00:20.00] 变的是通量，不是逻辑。
+[00:20.00] What changes is throughput, not logic.
+[00:25.00] 我们开始。
+[00:25.00] Let us begin.
+[00:30.00] 这一讲把视野从一个基因放到一整个基因组。
+[00:30.00] This lecture widens the view from one gene to a whole genome.
+[00:35.00] 前几讲我们一次只看一个位点。
+[00:35.00] Earlier lectures looked at one locus at a time.
+[00:40.00] 这一讲要一次看成一整片。
+[00:40.00] Today we look at the whole picture at once.
+[00:45.00] 先说结论：变的是通量，不是逻辑。
+[00:45.00] The short version: what changes is throughput, not logic.
+[00:50.00] CGH 扫全基因组的拷贝数。
+[00:50.00] CGH scans copy number across the genome.
+[00:55.00] 芯片把上万个靶标并排放。
+[00:55.00] Microarrays place thousands of targets side by side.
+[01:00.00] 测序把序列读到单个碱基。
+[01:00.00] Sequencing reads the sequence base by base.
+[01:05.00] 转录组与甲基化补上表达与表观。
+[01:05.00] RNA-seq and methylation add expression and epigenetics.
+[01:10.00] 生物信息学把数据变成注释。
+[01:10.00] Bioinformatics turns data into annotation.
+[01:15.00] 人工智能病理把切片变成可读的图像。
+[01:15.00] AI pathology turns a slide into an image a model can read.
+[01:20.00] 一条主线：先扫描，再并行，再读序，最后整合。
+[01:20.00] One thread: scan, parallelise, read, then integrate.
+[01:25.00] 扫描回答哪里多了、哪里少了。
+[01:25.00] Scanning answers where something is gained or lost.
+[01:30.00] 并行回答上万个靶标同时是什么状态。
+[01:30.00] Parallelising answers the state of thousands of targets at once.
+[01:35.00] 读序回答那一段究竟写了什么。
+[01:35.00] Reading answers what that stretch actually says.
+[01:40.00] 四步之间不是替代，是交换。
+[01:40.00] These steps replace nothing; they trade.
+[01:45.00] 交换的是分辨率、通量与成本。
+[01:45.00] They trade resolution, throughput and cost.
+[01:50.00] 每一次交换都要付代价。
+[01:50.00] Every trade has a price.
+[01:55.00] 这一讲就讲这些代价，以及代价换来了什么。
+[01:55.00] This lecture is about those prices and what they buy.
+[02:00.00] 先看一位晚期肺癌患者的病历。
+[02:00.00] Start with a patient who has advanced lung cancer.
+[02:05.00] 医生没有只测 EGFR 一个基因。
+[02:05.00] The doctor did not test EGFR alone.
+[02:10.00] 而是开了一个五百多基因的大 panel。
+[02:10.00] A panel covering more than five hundred genes was ordered.
+[02:15.00] 同时看 EGFR、ALK、ROS1、KRAS、BRAF、MET。
+[02:15.00] It reads EGFR, ALK, ROS1, KRAS, BRAF and MET together.
+[02:20.00] 还要看 TMB、MSI 与 PD-L1。
+[02:20.00] It also reports TMB, MSI and PD-L1.
+[02:25.00] 因为这些指标一起决定用药。
+[02:25.00] These results decide the treatment together.
+[02:30.00] 有靶点就上靶向药。
+[02:30.00] If a target is found, a targeted drug follows.
+[02:35.00] 没有靶点但指标合适，就考虑免疫治疗。
+[02:35.00] If not, but the markers fit, immunotherapy is considered.
+[02:40.00] 所以问题不是测不测。
+[02:40.00] So the question is not whether to test.
+[02:45.00] 而是一次测多少。
+[02:45.00] The question is how much to test at once.
+[02:50.00] 单基因检测像逐个敲门。
+[02:50.00] Single-gene testing knocks on one door at a time.
+[02:55.00] 大 panel 像一次把门全打开。
+[02:55.00] A large panel opens all the doors at once.
+[03:00.00] 代价是数据量与判读难度。
+[03:00.00] The price is data volume and interpretive difficulty.
+[03:05.00] 还有成本与伦理问题。
+[03:05.00] There are also cost and ethical questions.
+[03:10.00] 这就是精准医学时代的病理。
+[03:10.00] This is pathology in the era of precision medicine.
+[03:15.00] 报告不再是一个结论。
+[03:15.00] The report is no longer one conclusion.
+[03:20.00] 而是一组可以被组合的条件。
+[03:20.00] It is a set of conditions that can be combined.
+[03:25.00] 这一讲要回答的，就是这些技术怎么做到。
+[03:25.00] This lecture explains how the techniques make that possible.
+[03:30.00] 三种视野，对应三类技术。
+[03:30.00] Three views correspond to three families of techniques.
+[03:35.00] 第一种是扫描：CGH 看全基因组的拷贝数。
+[03:35.00] The first is scanning: CGH reads copy number genome-wide.
+[03:40.00] 肿瘤 DNA 标绿，正常 DNA 标红。
+[03:40.00] Tumour DNA is labelled green, normal DNA red.
+[03:45.00] 绿多就是扩增，红多就是缺失。
+[03:45.00] More green means gain, more red means loss.
+[03:50.00] 它不需要预先知道异常在哪里。
+[03:50.00] It needs no prior knowledge of where the lesion is.
+[03:55.00] 分辨率大约五到十兆碱基。
+[03:55.00] Its resolution is about five to ten megabases.
+[04:00.00] 阵列 CGH 把探针放到芯片上，能到千碱基级。
+[04:00.00] Array CGH fixes probes on a chip and reaches kilobase level.
+[04:05.00] 第二种是并行：芯片一次测成千上万个靶标。
+[04:05.00] The second is parallelising: a chip tests thousands of targets at once.
+[04:10.00] 基因芯片读表达谱，蛋白芯片读蛋白与抗体。
+[04:10.00] Gene chips read expression, protein chips read proteins and antibodies.
+[04:15.00] 并行换的是广度。
+[04:15.00] Parallelising buys breadth.
+[04:20.00] 第三种是读序：测序把顺序一个碱基一个碱基地读出来。
+[04:20.00] The third is reading: sequencing reads the order base by base.
+[04:25.00] Sanger 读得准，一次一条。
+[04:25.00] Sanger is accurate but reads one molecule at a time.
+[04:30.00] 二代测序同时读几十万到几百万条。
+[04:30.00] NGS reads hundreds of thousands to millions in parallel.
+[04:35.00] 三代测序单分子、读长长。
+[04:35.00] Third-generation sequencing is single-molecule with long reads.
+[04:40.00] 三种视野不是三代替换。
+[04:40.00] These three views do not replace one another.
+[04:45.00] 而是三层不同的分辨率。
+[04:45.00] They sit at three different resolutions.
+[04:50.00] 扫描看格局，并行看谱，读序看字。
+[04:50.00] Scanning sees the pattern, parallelising sees the profile, reading sees the letters.
+[04:55.00] 记住这三句话，后面就不会乱。
+[04:55.00] Hold these three sentences and the rest stays clear.
+[05:00.00] 把技术排成一条链，会更清楚。
+[05:00.00] The picture is clearer when the techniques are arranged as a chain.
+[05:05.00] 第一段是扫描层。
+[05:05.00] The first segment is scanning.
+[05:10.00] CGH 与 aCGH 给出拷贝数的格局。
+[05:10.00] CGH and array CGH give the pattern of copy number.
+[05:15.00] 它告诉你哪一段多了、哪一段少了。
+[05:15.00] They tell you which region is gained and which is lost.
+[05:20.00] 第二段是并行层。
+[05:20.00] The second segment is parallelising.
+[05:25.00] 芯片一次读出成千上万个靶标的状态。
+[05:25.00] A chip reads the state of thousands of targets at once.
+[05:30.00] 表达谱、蛋白谱都在这一层。
+[05:30.00] Expression profiles and protein profiles live here.
+[05:35.00] 第三段是读序层。
+[05:35.00] The third segment is reading.
+[05:40.00] Sanger、二代、三代把序列读出来。
+[05:40.00] Sanger, NGS and third-generation platforms read the sequence.
+[05:45.00] 突变、融合、插入缺失都在这一层。
+[05:45.00] Mutations, fusions and indels live here.
+[05:50.00] 第四段是解释层。
+[05:50.00] The fourth segment is interpretation.
+[05:55.00] 生物信息学做注释、整合与可视化。
+[05:55.00] Bioinformatics annotates, integrates and visualises.
+[06:00.00] 人工智能把图像变成可量化的特征。
+[06:00.00] Artificial intelligence turns images into measurable features.
+[06:05.00] 四段之间是连续的。
+[06:05.00] The four segments are continuous.
+[06:10.00] 前一段给范围，后一段给细节。
+[06:10.00] The earlier one gives scope, the later one gives detail.
+[06:15.00] 缺了任何一段，结论都站不住。
+[06:15.00] Remove any segment and the conclusion collapses.
+[06:20.00] 报告上的一句话，背后是四段。
+[06:20.00] One sentence on the report rests on all four.
+[06:25.00] 这就是分子病理的工作方式。
+[06:25.00] That is how molecular pathology works.
+[06:30.00] 这一页把 CGH 画成一条流程。
+[06:30.00] This slide draws CGH as a pipeline.
+[06:35.00] 先从肿瘤组织提取基因组 DNA。
+[06:35.00] Genomic DNA is first extracted from the tumour.
+[06:40.00] 用绿色荧光标记。
+[06:40.00] It is labelled with a green fluorophore.
+[06:45.00] 再从正常对照提取 DNA。
+[06:45.00] DNA is then extracted from a normal control.
+[06:50.00] 用红色荧光标记。
+[06:50.00] That is labelled red.
+[06:55.00] 两者等量混合。
+[06:55.00] The two are mixed in equal amounts.
+[07:00.00] 滴到正常人中期染色体标本上。
+[07:00.00] The mixture is applied to normal metaphase chromosomes.
+[07:05.00] 做竞争性原位杂交。
+[07:05.00] Competitive in situ hybridisation follows.
+[07:10.00] 同一段序列，两种 DNA 抢着结合。
+[07:10.00] At each locus the two DNA populations compete.
+[07:15.00] 谁多，谁的颜色就强。
+[07:15.00] Whichever is more abundant gives the stronger colour.
+[07:20.00] 荧光显微镜下逐条染色体扫描。
+[07:20.00] Every chromosome is scanned under the fluorescence microscope.
+[07:25.00] 计算红绿强度比。
+[07:25.00] The green to red intensity ratio is calculated.
+[07:30.00] 绿色强于红色，就是扩增。
+[07:30.00] Green above red means gain.
+[07:35.00] 红色强于绿色，就是缺失。
+[07:35.00] Red above green means loss.
+[07:40.00] 红绿相等，就是正常。
+[07:40.00] Equal red and green means normal.
+[07:45.00] 一次实验覆盖全基因组。
+[07:45.00] One experiment covers the whole genome.
+[07:50.00] 代价是分辨率只有五到十兆碱基。
+[07:50.00] The price is a resolution of only five to ten megabases.
+[07:55.00] 看不到点突变，也看不到平衡易位。
+[07:55.00] Point mutations and balanced translocations stay invisible.
+[08:00.00] 这张表列七种技术，逐个对照。
+[08:00.00] This table lists seven techniques for comparison.
+[08:05.00] CGH 与 aCGH 看拷贝数。
+[08:05.00] CGH and array CGH read copy number.
+[08:10.00] 基因芯片看表达谱。
+[08:10.00] Gene chips read expression profiles.
+[08:15.00] 蛋白芯片看蛋白与抗体。
+[08:15.00] Protein chips read proteins and antibodies.
+[08:20.00] Sanger 看单条序列。
+[08:20.00] Sanger reads a single sequence.
+[08:25.00] 二代测序看几百个基因到全基因组。
+[08:25.00] NGS reads hundreds of genes up to a whole genome.
+[08:30.00] RNA-seq 看转录组。
+[08:30.00] RNA-seq reads the transcriptome.
+[08:35.00] AI 病理看图像特征。
+[08:35.00] AI pathology reads image features.
+[08:40.00] 分辨率从兆碱基一路到单碱基。
+[08:40.00] Resolution runs from megabases down to single bases.
+[08:45.00] 通量从一条序列到几百万条。
+[08:45.00] Throughput runs from one sequence to millions.
+[08:50.00] 成本从三十亿美元降到约一千美元。
+[08:50.00] Cost fell from three billion dollars to about one thousand.
+[08:55.00] 这是二十年的变化。
+[08:55.00] That happened in twenty years.
+[09:00.00] 选技术先看问什么。
+[09:00.00] Choosing a technique starts with the question.
+[09:05.00] 问拷贝数，选 CGH。
+[09:05.00] Ask about copy number and choose CGH.
+[09:10.00] 问表达，选芯片或 RNA-seq。
+[09:10.00] Ask about expression and choose a chip or RNA-seq.
+[09:15.00] 问序列，选 Sanger 或 NGS。
+[09:15.00] Ask about sequence and choose Sanger or NGS.
+[09:20.00] 问图像，选 AI。
+[09:20.00] Ask about images and choose AI.
+[09:25.00] 问什么，决定用什么。
+[09:25.00] The question decides the tool.
+[09:30.00] 读数不是数字，是治疗语言。
+[09:30.00] A readout is not a number, it is the language of treatment.
+[09:35.00] 胶质瘤的 1p/19q 共缺失。
+[09:35.00] Co-deletion of 1p/19q in glioma.
+[09:40.00] 提示少突胶质细胞瘤，也提示化疗敏感。
+[09:40.00] It points to oligodendroglioma and to chemosensitivity.
+[09:45.00] EGFR 扩增则指向胶质母细胞瘤。
+[09:45.00] EGFR amplification points to glioblastoma.
+[09:50.00] 乳腺癌的 HER2 扩增在 17q12。
+[09:50.00] HER2 amplification in breast cancer sits at 17q12.
+[09:55.00] 8q24 扩增指向 MYC。
+[09:55.00] Gain of 8q24 points to MYC.
+[10:00.00] 肾细胞癌的 3p 缺失。
+[10:00.00] Loss of 3p in renal cell carcinoma.
+[10:05.00] 那里正是 VHL 基因所在。
+[10:05.00] That is where the VHL gene lies.
+[10:10.00] 产前诊断里的 22q11.2 微缺失。
+[10:10.00] The 22q11.2 microdeletion seen in prenatal testing.
+[10:15.00] 就是 DiGeorge 综合征。
+[10:15.00] It defines DiGeorge syndrome.
+[10:20.00] 软组织肿瘤的特征性易位。
+[10:20.00] Characteristic translocations in soft tissue tumours.
+[10:25.00] 常是鉴别诊断的最后一票。
+[10:25.00] They often cast the deciding vote in differential diagnosis.
+[10:30.00] 液体活检从外周血找 ctDNA。
+[10:30.00] Liquid biopsy looks for ctDNA in peripheral blood.
+[10:35.00] 组织取不到时，它是替代方案。
+[10:35.00] When tissue is unavailable, it is the alternative.
+[10:40.00] Septin9 甲基化用于结直肠癌筛查。
+[10:40.00] Septin9 methylation is used to screen for colorectal cancer.
+[10:45.00] 甲基化抑制剂用于骨髓增生异常综合征。
+[10:45.00] Methylation inhibitors are used in myelodysplastic syndrome.
+[10:50.00] 每一个读数都要落回一个决定。
+[10:50.00] Every readout must return to a decision.
+[10:55.00] 落不回去的读数，只是数据。
+[10:55.00] A readout that cannot is just data.
+[11:00.00] 分子检测也是一条链。
+[11:00.00] Molecular testing is also a chain.
+[11:05.00] 第一步是临床与形态定方向。
+[11:05.00] Step one: clinical context and morphology set the direction.
+[11:10.00] 第二步是选技术层级。
+[11:10.00] Step two: choose the level of technique.
+[11:15.00] 拷贝数用 CGH，表达用芯片或 RNA-seq。
+[11:15.00] Copy number uses CGH, expression uses a chip or RNA-seq.
+[11:20.00] 序列用 Sanger 或二代测序。
+[11:20.00] Sequence uses Sanger or NGS.
+[11:25.00] 第三步是样本与核酸质控。
+[11:25.00] Step three: sample and nucleic acid quality control.
+[11:30.00] 降解的核酸做不出可靠结果。
+[11:30.00] Degraded nucleic acid cannot give a reliable result.
+[11:35.00] 第四步是上机检测。
+[11:35.00] Step four: run the assay.
+[11:40.00] 第五步是生物信息分析。
+[11:40.00] Step five: bioinformatic analysis.
+[11:45.00] 比对、变异注释、过滤。
+[11:45.00] Alignment, variant annotation and filtering.
+[11:50.00] 第六步是多组学整合。
+[11:50.00] Step six: multi-omics integration.
+[11:55.00] 第七步是报告与用药建议。
+[11:55.00] Step seven: the report and treatment recommendations.
+[12:00.00] 第八步是归档与复核。
+[12:00.00] Step eight: archiving and review.
+[12:05.00] 每一步都有质量控制点。
+[12:05.00] Every step has a quality control point.
+[12:10.00] 阴阳性对照不是形式。
+[12:10.00] Positive and negative controls are not a formality.
+[12:15.00] 注释版本必须可追溯。
+[12:15.00] The annotation version must be traceable.
+[12:20.00] 否则结论无法复核。
+[12:20.00] Otherwise the conclusion cannot be reviewed.
+[12:25.00] 一条链断了，报告就不可靠。
+[12:25.00] One broken link and the report is unreliable.
+[12:30.00] 这一页列八条最容易混的。
+[12:30.00] This slide lists eight points most easily confused.
+[12:35.00] 第一，CGH 看拷贝数，不看点突变。
+[12:35.00] First, CGH reads copy number, not point mutations.
+[12:40.00] 第二，绿色多代表肿瘤 DNA 扩增。
+[12:40.00] Second, more green means gain of tumour DNA.
+[12:45.00] 方向记反，结论就全反。
+[12:45.00] Reverse the direction and the whole conclusion flips.
+[12:50.00] 第三，aCGH 与 CGH 的差别在载体与分辨率。
+[12:50.00] Third, aCGH differs from CGH in carrier and resolution.
+[12:55.00] 第四，芯片读的是表达谱，不是序列。
+[12:55.00] Fourth, a chip reads an expression profile, not a sequence.
+[13:00.00] 表达高低不等于突变有无。
+[13:00.00] High expression does not mean a mutation is present.
+[13:05.00] 第五，Sanger 准，NGS 快，是分工。
+[13:05.00] Fifth, Sanger is accurate and NGS is fast; that is a division of labour.
+[13:10.00] 第六，三代读长长，但准确率略低。
+[13:10.00] Sixth, third-generation reads are long but slightly less accurate.
+[13:15.00] 第七，甲基化不改变 DNA 序列。
+[13:15.00] Seventh, methylation does not change the DNA sequence.
+[13:20.00] 它属于表观层，不能与突变混为一谈。
+[13:20.00] It belongs to the epigenetic layer and is not a mutation.
+[13:25.00] 第八，AI 是辅助工具。
+[13:25.00] Eighth, AI is an assistive tool.
+[13:30.00] 最终诊断责任仍在病理医师。
+[13:30.00] The final diagnosis remains the pathologist's responsibility.
+[13:35.00] 这八条，考试爱考。
+[13:35.00] These eight are examination favourites.
+[13:40.00] 临床上也真会错。
+[13:40.00] They also cause real clinical errors.
+[13:45.00] 记法：先问看的是拷贝数、表达还是序列。
+[13:45.00] Method: first ask whether it reads copy number, expression or sequence.
+[13:50.00] 再问是扫描、并行还是读序。
+[13:50.00] Then ask whether it scans, parallelises or reads.
+[13:55.00] 两问下来，基本不会错。
+[13:55.00] Two questions and you rarely go wrong.
+[14:00.00] 最后收一下这一讲的主线。
+[14:00.00] Let us close on the main thread of this lecture.
+[14:05.00] 第一，CGH 把视野扩到全基因组。
+[14:05.00] First, CGH widens the view to the whole genome.
+[14:10.00] 它给的是格局，不是细节。
+[14:10.00] It gives the pattern, not the detail.
+[14:15.00] 第二，芯片把通量扩到上万。
+[14:15.00] Second, chips raise throughput to tens of thousands.
+[14:20.00] 一次实验读出一整张谱。
+[14:20.00] One experiment yields a whole profile.
+[14:25.00] 第三，测序把分辨率推到单碱基。
+[14:25.00] Third, sequencing pushes resolution to a single base.
+[14:30.00] 三代各有分工，不是替代。
+[14:30.00] The three generations divide the work rather than replace each other.
+[14:35.00] 第四，组学把层次叠起来。
+[14:35.00] Fourth, omics stacks the layers.
+[14:40.00] 基因组、转录组、表观组、蛋白组。
+[14:40.00] Genome, transcriptome, epigenome and proteome.
+[14:45.00] 再加上影像组学与临床信息。
+[14:45.00] Plus radiomics and clinical information.
+[14:50.00] 生物信息学把它们缝在一起。
+[14:50.00] Bioinformatics stitches them together.
+[14:55.00] 人工智能在图像这一层加力。
+[14:55.00] Artificial intelligence adds power at the image layer.
+[15:00.00] 但 AI 只是辅助。
+[15:00.00] But AI remains an assistant.
+[15:05.00] 诊断责任仍在病理医师。
+[15:05.00] Diagnostic responsibility stays with the pathologist.
+[15:10.00] 四讲技术走到这里。
+[15:10.00] Four lectures of technique end here.
+[15:15.00] 从制片到分子，从分子到全景。
+[15:15.00] From preparation to molecules, from molecules to panorama.
+[15:20.00] 下一步，把这些工具放回疾病。
+[15:20.00] Next, put these tools back into disease.
+[15:25.00] 用整合诊断的视角重读每一个系统。
+[15:25.00] Re-read every system through integrated diagnosis.
+[15:30.00] 回顾一下：扫描、并行、读序、整合。
+[15:30.00] Recap: scan, parallelise, read, integrate.
+[15:35.00] CGH 双色竞争，绿多即扩增。
+[15:35.00] CGH competes two colours; more green means gain.
+[15:40.00] 芯片一次读上万靶标。
+[15:40.00] A chip reads thousands of targets at once.
+[15:45.00] 测序三代，各有分工。
+[15:45.00] The three sequencing generations divide the work.
+[15:50.00] 课后请把 CGH 与 FISH 的异同写一遍。
+[15:50.00] After class, write out the similarities and differences between CGH and FISH.
+[15:55.00] 下一讲开始，用这些工具重读具体疾病。
+[15:55.00] From the next lecture, use these tools to re-read specific diseases.

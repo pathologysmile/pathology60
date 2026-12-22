@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>移植排斥：供者与受者的识别之战 · 第03讲</title>
+<meta name="description" content="病理学 60 讲系统学习站：18 章、60 讲、600 页自制幻灯片、3411 道中英对照习题。">
+<link rel="stylesheet" href="../assets/style.css">
+
+
+
+
+<style id="kg-css2">
+article.article .kg-t{border-bottom:1px dashed rgba(30,95,88,.42);cursor:help}
+article.article .kg-t:hover{background:rgba(30,95,88,.09)}
+#kgCard{position:fixed;z-index:120;display:none;width:290px;padding:12px 14px;
+  background:#fbf9f3;border:1px solid #e2dccd;border-radius:3px;
+  box-shadow:0 10px 30px -12px rgba(0,0,0,.35);font-size:12.5px;line-height:1.65;color:#2a2a26}
+#kgCard b{font-family:Georgia,"Songti SC",serif;font-size:15px;display:block}
+#kgCard .en{display:block;color:#8a8578;font-size:12px;margin-bottom:4px}
+#kgCard .meta{color:#1e5f58;font-size:11px;letter-spacing:.04em;margin-bottom:6px}
+#kgCard p{margin:0 0 8px;color:#6f6a5f;font-size:11.5px;line-height:1.6}
+#kgCard a{color:#1e5f58;font-size:11.5px;text-decoration:none;border-bottom:1px solid rgba(30,95,88,.4)}
+</style>
+</head>
+<body class="lecture">
+<div class="shell">
+<aside id="side" class="side">
+  <div class="side-head">
+    <a class="brand" href="../index.html">
+      <span class="mark">病</span>
+      <div><h1>病理学 60 讲</h1><p>Pathology Studio</p></div>
+    </a>
+  </div>
+  <div class="side-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg><input id="sideSearch" type="search" placeholder="过滤讲次…" aria-label="过滤讲次"></div>
+  <nav class="tree" aria-label="章节目录"><details class="tree-ch"><summary><span class="cnum">00</span><span class="cname">绪论</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/00-01.html"><span class="lno">01</span><span>绪论：病理学是什么</span></a></div></details><details class="tree-ch"><summary><span class="cnum">01</span><span class="cname">细胞和组织的适应与损伤</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/01-01.html"><span class="lno">01</span><span>适应：介于正常与损伤之间</span></a><a class="tree-lect" href="../lecture/01-02.html"><span class="lno">02</span><span>细胞损伤：从适应越界到可逆性改变</span></a><a class="tree-lect" href="../lecture/01-03.html"><span class="lno">03</span><span>细胞死亡：坏死与凋亡的分野</span></a></div></details><details class="tree-ch"><summary><span class="cnum">02</span><span class="cname">损伤的修复</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/02-01.html"><span class="lno">01</span><span>再生：机体如何把缺口补上</span></a><a class="tree-lect" href="../lecture/02-02.html"><span class="lno">02</span><span>纤维性修复：当再生不够用时</span></a></div></details><details class="tree-ch"><summary><span class="cnum">03</span><span class="cname">局部血液循环障碍</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/03-01.html"><span class="lno">01</span><span>充血与淤血：一进一出的失衡</span></a><a class="tree-lect" href="../lecture/03-02.html"><span class="lno">02</span><span>出血与血栓形成：血液为何在血管里凝固</span></a><a class="tree-lect" href="../lecture/03-03.html"><span class="lno">03</span><span>栓塞：栓子的旅行与落脚点</span></a><a class="tree-lect" href="../lecture/03-04.html"><span class="lno">04</span><span>梗死与水肿：血管堵死之后发生了什么</span></a></div></details><details class="tree-ch"><summary><span class="cnum">04</span><span class="cname">炎症</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/04-01.html"><span class="lno">01</span><span>炎症概述：红肿热痛背后的防御反应</span></a><a class="tree-lect" href="../lecture/04-02.html"><span class="lno">02</span><span>急性炎症：分钟级展开的防御动员</span></a><a class="tree-lect" href="../lecture/04-03.html"><span class="lno">03</span><span>炎症介质与急性炎症类型：从化学信号到渗出物形态</span></a><a class="tree-lect" href="../lecture/04-04.html"><span class="lno">04</span><span>慢性炎症：巨噬细胞的持久战</span></a><a class="tree-lect" href="../lecture/04-05.html"><span class="lno">05</span><span>炎症总结：结局、蔓延与远期效应</span></a></div></details><details class="tree-ch on" open><summary><span class="cnum">05</span><span class="cname">免疫病理</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/05-01.html"><span class="lno">01</span><span>自身免疫病：免疫系统调转枪口</span></a><a class="tree-lect" href="../lecture/05-02.html"><span class="lno">02</span><span>免疫缺陷病：当防线出现缺口</span></a><a class="tree-lect cur" href="../lecture/05-03.html"><span class="lno">03</span><span>移植排斥：供者与受者的识别之战</span></a></div></details><details class="tree-ch"><summary><span class="cnum">06</span><span class="cname">肿瘤</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/06-01.html"><span class="lno">01</span><span>肿瘤：一个克隆的失控与命名</span></a><a class="tree-lect" href="../lecture/06-02.html"><span class="lno">02</span><span>肿瘤的生长和扩散：从生长方式到转移途径</span></a><a class="tree-lect" href="../lecture/06-03.html"><span class="lno">03</span><span>肿瘤的分级与分期：从形态判断到 T2N1M0</span></a><a class="tree-lect" href="../lecture/06-04.html"><span class="lno">04</span><span>常见肿瘤举例：从上皮到间叶的形态谱</span></a><a class="tree-lect" href="../lecture/06-05.html"><span class="lno">05</span><span>癌前病变、异型增生与原位癌：基底膜上的分水岭</span></a><a class="tree-lect" href="../lecture/06-06.html"><span class="lno">06</span><span>肿瘤的分子基础与环境致瘤因素：两次打击与三类致癌物</span></a></div></details><details class="tree-ch"><summary><span class="cnum">07</span><span class="cname">心血管系统疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/07-01.html"><span class="lno">01</span><span>动脉粥样硬化：脂质如何长成斑块</span></a><a class="tree-lect" href="../lecture/07-02.html"><span class="lno">02</span><span>高血压病与动脉瘤：压力如何重塑血管</span></a><a class="tree-lect" href="../lecture/07-03.html"><span class="lno">03</span><span>风湿病与感染性心内膜炎：免疫认错人</span></a><a class="tree-lect" href="../lecture/07-04.html"><span class="lno">04</span><span>心瓣膜病与心肌病：心脏这个泵如何失衡</span></a></div></details><details class="tree-ch"><summary><span class="cnum">08</span><span class="cname">呼吸系统疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/08-01.html"><span class="lno">01</span><span>呼吸道炎症与肺炎：一片肺叶的实变与复原</span></a><a class="tree-lect" href="../lecture/08-02.html"><span class="lno">02</span><span>慢性阻塞性肺疾病与哮喘：气道如何被慢慢堵死</span></a><a class="tree-lect" href="../lecture/08-03.html"><span class="lno">03</span><span>ARDS：粉尘如何让肺变硬</span></a><a class="tree-lect" href="../lecture/08-04.html"><span class="lno">04</span><span>肺癌与胸膜肿瘤：从肺门肿块到分子分型</span></a></div></details><details class="tree-ch"><summary><span class="cnum">09</span><span class="cname">消化系统疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/09-01.html"><span class="lno">01</span><span>阑尾：从化生到溃疡的四道关</span></a><a class="tree-lect" href="../lecture/09-02.html"><span class="lno">02</span><span>病毒性肝炎：坏死类型决定临床分型</span></a><a class="tree-lect" href="../lecture/09-03.html"><span class="lno">03</span><span>酒精、脂肪与硬化：肝脏损伤链条的三站</span></a><a class="tree-lect" href="../lecture/09-04.html"><span class="lno">04</span><span>铜、铁、胆汁与胰酶：四类自我损伤的病理</span></a><a class="tree-lect" href="../lecture/09-05.html"><span class="lno">05</span><span>消化系统常见肿瘤</span></a></div></details><details class="tree-ch"><summary><span class="cnum">10</span><span class="cname">淋巴造血系统疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/10-01.html"><span class="lno">01</span><span>淋巴结良性病变与淋巴瘤概述</span></a><a class="tree-lect" href="../lecture/10-02.html"><span class="lno">02</span><span>非霍奇金淋巴瘤与霍奇金淋巴瘤</span></a><a class="tree-lect" href="../lecture/10-03.html"><span class="lno">03</span><span>髓系肿瘤与组织细胞肿瘤</span></a></div></details><details class="tree-ch"><summary><span class="cnum">11</span><span class="cname">泌尿系统疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/11-01.html"><span class="lno">01</span><span>肾小球疾病概述与发病机制</span></a><a class="tree-lect" href="../lecture/11-02.html"><span class="lno">02</span><span>常见肾小球肾炎病理类型</span></a><a class="tree-lect" href="../lecture/11-03.html"><span class="lno">03</span><span>肾小管间质性肾炎与肾肿瘤</span></a></div></details><details class="tree-ch"><summary><span class="cnum">12</span><span class="cname">生殖系统和乳腺疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/12-01.html"><span class="lno">01</span><span>子宫颈、子宫体与妊娠滋养细胞疾病</span></a><a class="tree-lect" href="../lecture/12-02.html"><span class="lno">02</span><span>卵巢肿瘤、前列腺与睾丸肿瘤</span></a><a class="tree-lect" href="../lecture/12-03.html"><span class="lno">03</span><span>乳腺疾病</span></a></div></details><details class="tree-ch"><summary><span class="cnum">13</span><span class="cname">内分泌系统疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/13-01.html"><span class="lno">01</span><span>垂体与甲状腺疾病</span></a><a class="tree-lect" href="../lecture/13-02.html"><span class="lno">02</span><span>甲状旁腺、肾上腺、胰岛与神经内分泌肿瘤</span></a></div></details><details class="tree-ch"><summary><span class="cnum">14</span><span class="cname">神经系统疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/14-01.html"><span class="lno">01</span><span>神经系统基本病变、并发症与感染性疾病</span></a><a class="tree-lect" href="../lecture/14-02.html"><span class="lno">02</span><span>变性、脑血管、脱髓鞘与神经系统肿瘤</span></a></div></details><details class="tree-ch"><summary><span class="cnum">15</span><span class="cname">骨关节和软组织疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/15-01.html"><span class="lno">01</span><span>骨与软骨：基本病变、代谢病与关节炎</span></a><a class="tree-lect" href="../lecture/15-02.html"><span class="lno">02</span><span>骨肿瘤与软组织：四要素诊断</span></a></div></details><details class="tree-ch"><summary><span class="cnum">16</span><span class="cname">皮肤疾病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/16-01.html"><span class="lno">01</span><span>皮肤疾病：皮炎湿疹与三大皮肤肿瘤</span></a></div></details><details class="tree-ch"><summary><span class="cnum">17</span><span class="cname">传染病</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/17-01.html"><span class="lno">01</span><span>传染病概述与结核病</span></a><a class="tree-lect" href="../lecture/17-02.html"><span class="lno">02</span><span>伤寒、菌痢、钩体病、出血热与冠状病毒感染</span></a><a class="tree-lect" href="../lecture/17-03.html"><span class="lno">03</span><span>性传播疾病、深部真菌病与寄生虫病</span></a></div></details><details class="tree-ch"><summary><span class="cnum">18</span><span class="cname">病理学诊断与研究技术</span></summary><div class="tree-lects"><a class="tree-lect" href="../lecture/18-01.html"><span class="lno">01</span><span>大体、组织和细胞病理学技术与组织化学、免疫组织化学技术</span></a><a class="tree-lect" href="../lecture/18-02.html"><span class="lno">02</span><span>电子显微镜、显微切割、激光扫描共聚焦与超分辨显微成像</span></a><a class="tree-lect" href="../lecture/18-03.html"><span class="lno">03</span><span>原位杂交、聚合酶链反应、流式细胞术与图像采集分析</span></a><a class="tree-lect" href="../lecture/18-04.html"><span class="lno">04</span><span>比较基因组杂交、生物芯片、基因测序及组学技术与人工智能病理</span></a></div></details></nav>
+  <div class="side-foot"><span>18 章 · 60 讲</span><a href="../about.html">站点说明</a></div>
+</aside>
+<div class="veil"></div>
+<div class="main">
+  <header class="topbar">
+    <button class="burger" aria-label="展开章节导航"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div class="crumb"><a href="../index.html">病理学</a><span class="sep">/</span><a href="../chapter/05.html">免疫病理</a><span class="sep">/</span><strong>第 03 讲</strong></div>
+    <div class="top-actions">
+      <a href="../graph.html">图谱</a>
+      <a href="../quiz.html">刷题</a>
+      <a href="../glossary.html">术语</a>
+      <a href="../search.html">搜索</a>
+    </div>
+  </header>
+  <div class="page"><div class="wrap">
+  <section class="hero">
+    <div class="ghost">03</div>
+    <div class="eyebrow"><a href="../chapter/05.html" style="color:inherit">免疫病理</a> · 第 03 讲</div>
+    <h1>移植排斥：供者与受者的识别之战</h1>
+    <p class="sub">Transplant Rejection: The Recognition War between Donor and Host</p>
+    <p class="ac">移植排斥反应</p>
+    <div class="meta-chips">
+      <span class="chip"><b>15</b> 分 55 秒</span>
+      <span class="chip"><b>10</b> 页幻灯片</span>
+      <span class="chip"><b>0</b> 道题</span>
+      <span class="chip">2学时</span>
+      <button class="donebtn" id="doneBtn" data-slug="05-03"><span>✓</span><em>标记为已学</em></button>
+    </div>
+    <div class="meta-chips" style="margin-top:14px"><a class="chip" href="../glossary.html#g102">骨髓移植<span style="color:var(--muted);font-size:11px">bone marrow transplantation</span></a><a class="chip" href="../glossary.html#g99">移植排斥反应<span style="color:var(--muted);font-size:11px">transplant rejection</span></a><a class="chip" href="../glossary.html#g100">移植物抗宿主反应<span style="color:var(--muted);font-size:11px">graft-versus-host disease (GVHD)</span></a><a class="chip" href="../glossary.html#g88">超敏反应（变态反应）<span style="color:var(--muted);font-size:11px">hypersensitivity</span></a><a class="chip" href="../glossary.html#g51">血栓形成<span style="color:var(--muted);font-size:11px">thrombosis</span></a><a class="chip" href="../glossary.html#g35">纤维化<span style="color:var(--muted);font-size:11px">fibrosis</span></a><a class="chip" href="../glossary.html#g94">免疫耐受<span style="color:var(--muted);font-size:11px">immune tolerance</span></a><a class="chip" href="../glossary.html#g101">器官移植<span style="color:var(--muted);font-size:11px">organ transplantation</span></a><a class="chip" href="../glossary.html#g10">萎缩<span style="color:var(--muted);font-size:11px">atrophy</span></a><a class="chip" href="../glossary.html#g1">病理学<span style="color:var(--muted);font-size:11px">pathology</span></a><a class="chip" href="../glossary.html#g286">鳞状细胞癌（皮肤）<span style="color:var(--muted);font-size:11px">squamous cell carcinoma</span></a><a class="chip" href="../glossary.html#g20">坏死<span style="color:var(--muted);font-size:11px">necrosis</span></a></div>
+  </section>
+
+  <nav class="tabs"><div class="inner"><a class="tab" href="#overview" data-tab="overview"><em>01</em>概览</a><a class="tab" href="#pages" data-tab="pages"><em>02</em>逐页精读</a><a class="tab" href="#script" data-tab="script"><em>03</em>讲稿与总结</a><a class="tab" href="#video" data-tab="video"><em>04</em>视频</a><a class="tab" href="#quiz" data-tab="quiz"><em>05</em>习题 0</a><a class="tab" href="#files" data-tab="files"><em>06</em>资源</a></div></nav>
+
+  <section class="panel" data-panel="overview">
+    <div class="sec">
+      <div class="sec-h"><span class="no">01</span><h2>学完这一讲，你应该能</h2><span class="en">Objectives</span></div>
+      <div class="obj"><div class="o m"><span class="lv">掌握 · MASTERY</span><p>移植（transplantation）的概念与分类；移植排斥反应的机制（单向移植排斥理论、双向移植排斥理论）；实体器官移植排斥反应的三型（超急性、急性、慢性）的发病时间、机制及病理变化；移植物抗宿主病（GVHD）的概念、分型及病变。</p></div><div class="o f"><span class="lv">熟悉 · FAMILIARITY</span><p>宿主抗移植物反应（HVGR）与移植物抗宿主反应（GVHR）的区别；骨髓移植面临的两大问题。</p></div><div class="o a"><span class="lv">了解 · AWARENESS</span><p>微嵌合现象（microchimerism）；免疫抑制剂对移植排斥的影响。</p></div></div>
+    </div>
+    <div class="sec">
+      <div class="sec-h"><span class="no">02</span><h2>本讲在课程中的位置</h2><span class="en">Position</span></div>
+      <div class="kv">
+        <div class="r"><b>所属章节</b><span>第五章 免疫性疾病·第三节 器官和骨髓移植排斥反应</span></div>
+        <div class="r"><b>理论学时</b><span>2学时</span></div>
+        <div class="r"><b>课程定位</b><span>免疫病理的临床应用，连接免疫学与外科学/器官移植</span></div>
+        <div class="r"><b>前修课程</b><span>医学免疫学、病理学第五章第一、二节</span></div>
+        <div class="r"><b>本讲结构</b><span>10 页幻灯片：概念 → 机制 → 形态 → 判断 → 易错 → 结论</span></div>
+      </div>
+    </div>
+    <div class="grid g2">
+      <div class="sec">
+        <div class="sec-h"><span class="no">03</span><h2>重点</h2></div>
+        <div style="padding:12px 0;border-bottom:1px solid var(--line-2);font-size:13.5px;line-height:1.8"><span style="font-family:var(--serif);font-size:10.5px;letter-spacing:.14em;color:var(--accent);margin-right:8px">重点</span>超急性、急性（细胞型/血管型）、慢性排斥反应的病理变化；GVHD的急慢性表现。</div>
+      </div>
+      <div class="sec">
+        <div class="sec-h"><span class="no">04</span><h2>难点</h2></div>
+        <div style="padding:12px 0;border-bottom:1px solid var(--line-2);font-size:13.5px;line-height:1.8"><span style="font-family:var(--serif);font-size:10.5px;letter-spacing:.14em;color:var(--warm);margin-right:8px">难点</span>单向 vs 双向移植排斥理论；为何肝移植罕见超急性排斥而肾、心脏强烈；微嵌合现象与移植免疫耐受的关系。</div>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="sec-h"><span class="no">05</span><h2>十页结构</h2><span class="en">Structure</span></div>
+      <div class="rows"><a class="row" href="#pages" data-goto-page="1"><span class="n">PAGE 01</span><span class="t">移植排斥：供者与受者的识别之战</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="2"><span class="n">PAGE 02</span><span class="t">换肾之后，为什么一小时就少尿</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="3"><span class="n">PAGE 03</span><span class="t">移植的类型与两种免疫方向</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="4"><span class="n">PAGE 04</span><span class="t">三层框架：移植三类、反应两向、排斥三型</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="5"><span class="n">PAGE 05</span><span class="t">从过路白细胞到移植物毁损</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="6"><span class="n">PAGE 06</span><span class="t">超急性、急性、慢性：三型排斥对照</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="7"><span class="n">PAGE 07</span><span class="t">GVHD 的三大靶器官与临床联系</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="8"><span class="n">PAGE 08</span><span class="t">从配型到随访：移植排斥的识别流程</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="9"><span class="n">PAGE 09</span><span class="t">八个易错点：时间与机制不能错位</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="10"><span class="n">PAGE 10</span><span class="t">结论：HLA 差异决定排斥的轻重</span><span class="m">4 个要点</span></a></div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="pages">
+    <div class="sec-h"><span class="no">01</span><h2>逐页精读</h2><span class="en">Page by page</span></div>
+    <div class="reader" id="reader">
+      <div class="slide-stage">
+        <img id="slideImg" src="../assets/img/05-03/p01.png?v=221222" alt="第 1 页幻灯片">
+        <span class="pageno" id="slidePage">第 1 页 / 10</span>
+        <div class="nav"><button class="rr-prev" aria-label="上一页">←</button><button class="rr-next" aria-label="下一页">→</button></div>
+      </div>
+      <div class="panel-r">
+        <div class="pg" id="slideNo">PAGE 01</div>
+        <h3 id="slideTitle">移植排斥：供者与受者的识别之战</h3>
+        <div class="body">
+          <ul id="slideBullets"></ul>
+          <div>
+            <div class="narr" id="slideNarr"></div>
+            <div id="slideSlice" style="margin-top:14px"></div>
+          </div>
+        </div>
+      </div>
+      <div class="strip" id="strip"></div>
+    </div>
+    <p class="note">键盘 ← → 可翻页。右侧旁白即课堂讲解口径，可直接照讲；每页要点同时是板书骨架。</p>
+    <div class="sec" style="margin-top:34px">
+      <div class="sec-h"><span class="no">02</span><h2>本讲十页一览</h2><span class="en">At a glance</span></div>
+      <div class="rows"><a class="row" href="#pages" data-goto-page="1"><span class="n">PAGE 01</span><span class="t">移植排斥：供者与受者的识别之战</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="2"><span class="n">PAGE 02</span><span class="t">换肾之后，为什么一小时就少尿</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="3"><span class="n">PAGE 03</span><span class="t">移植的类型与两种免疫方向</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="4"><span class="n">PAGE 04</span><span class="t">三层框架：移植三类、反应两向、排斥三型</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="5"><span class="n">PAGE 05</span><span class="t">从过路白细胞到移植物毁损</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="6"><span class="n">PAGE 06</span><span class="t">超急性、急性、慢性：三型排斥对照</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="7"><span class="n">PAGE 07</span><span class="t">GVHD 的三大靶器官与临床联系</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="8"><span class="n">PAGE 08</span><span class="t">从配型到随访：移植排斥的识别流程</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="9"><span class="n">PAGE 09</span><span class="t">八个易错点：时间与机制不能错位</span><span class="m">4 个要点</span></a><a class="row" href="#pages" data-goto-page="10"><span class="n">PAGE 10</span><span class="t">结论：HLA 差异决定排斥的轻重</span><span class="m">4 个要点</span></a></div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="script">
+    <div class="sec-h"><span class="no">01</span><h2>讲稿全文</h2><span class="en">Full script</span></div>
+    <div class="withtoc">
+      <article class="article">
+<blockquote>
+<p>本讲对应教学大纲"第五章 免疫性疾病"第三节"器官和<abbr class="kg-t" data-t="g102">骨髓移植</abbr>排斥反应"，2学时（90分钟）。
+教材依据：《病理学》第10版（卞修武、李一雷主编，人民卫生出版社，2024）第五章第三节。</p>
+</blockquote>
+<hr />
+<h2 id="_1">一、本讲基本信息</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>所属章节</td>
+<td>第五章 免疫性疾病·第三节 器官和骨髓移植排斥反应</td>
+</tr>
+<tr>
+<td>理论学时</td>
+<td>2学时</td>
+</tr>
+<tr>
+<td>课程定位</td>
+<td>免疫病理的临床应用，连接免疫学与外科学/<abbr class="kg-t" data-t="g101">器官移植</abbr></td>
+</tr>
+<tr>
+<td>前修课程</td>
+<td>医学免疫学、病理学第五章第一、二节</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_2">教学目标</h3>
+<ul>
+<li><strong>掌握</strong>：移植（transplantation）的概念与分类；<abbr class="kg-t" data-t="g99">移植排斥反应</abbr>的机制（单向移植排斥理论、双向移植排斥理论）；实体器官移植排斥反应的三型（超急性、急性、慢性）的发病时间、机制及病理变化；移植物抗宿主病（GVHD）的概念、分型及病变。</li>
+<li><strong>熟悉</strong>：宿主抗移植物反应（HVGR）与<abbr class="kg-t" data-t="g100">移植物抗宿主反应</abbr>（GVHR）的区别；骨髓移植面临的两大问题。</li>
+<li><strong>了解</strong>：微嵌合现象（microchimerism）；免疫抑制剂对移植排斥的影响。</li>
+</ul>
+<h3 id="_3">重点与难点</h3>
+<ul>
+<li><strong>重点</strong>：超急性、急性（细胞型/血管型）、慢性排斥反应的病理变化；GVHD的急慢性表现。</li>
+<li><strong>难点</strong>：单向 vs 双向移植排斥理论；为何肝移植罕见超急性排斥而肾、心脏强烈；微嵌合现象与移植<abbr class="kg-t" data-t="g94">免疫耐受</abbr>的关系。</li>
+</ul>
+<hr />
+<h2 id="_4">二、导入：从"换肾"后的生死考验说起</h2>
+<blockquote>
+<p><strong>课堂引入</strong>：一位尿毒症患者成功接受了亲属供肾移植，术后1小时尿量突然减少，移植肾区胀痛、皮肤花斑——发生了超急性排斥。另一患者术后半年肾功能良好，两年后肌酐缓慢升高——慢性排斥。为什么同样是移植，排斥反应的时间和形态如此不同？骨髓移植后为什么反而出现"移植物攻击宿主"？这就是本讲要回答的问题。</p>
+</blockquote>
+<hr />
+<h2 id="_5">三、正文讲解</h2>
+<h3 id="_6">（一）移植的基本概念</h3>
+<p>机体的某种细胞、组织或器官因病变发生不可复性结构及功能损害时，采用相应健康细胞、组织或器官植入机体的过程称为<strong>移植（transplantation）</strong>。根据供体来源分三种：</p>
+<ol>
+<li><strong>自体移植（autograft）</strong>：供受者为同一个体——不发生排斥。</li>
+<li><strong>同种异体移植（allograft）</strong>：同种不同个体间——临床最常见，需HLA配型。</li>
+<li><strong>异种移植（xenograft）</strong>：不同种属间——排斥强烈，仍在研究。</li>
+</ol>
+<p>根据免疫活性细胞对靶抗原的攻击方式，移植免疫反应分两种：</p>
+<ul>
+<li><strong>宿主抗移植物反应（host versus graft reaction, HVGR）</strong>：即传统意义的<strong>移植排斥反应</strong>——宿主免疫系统攻击移植物。</li>
+<li><strong>移植物抗宿主反应（graft versus host reaction, GVHR）</strong>：移植物中的免疫活性细胞攻击宿主组织——主要见于骨髓移植。</li>
+</ul>
+<h3 id="_7">（二）移植排斥反应的机制</h3>
+<p>同种异体移植时，受者免疫系统常对移植物产生排斥，涉及细胞免疫和体液免疫。根本原因是<strong>供者与受者HLA（人类白细胞抗原）不同</strong>，差异程度决定排斥轻重。</p>
+<h4 id="1">1. 单向移植排斥理论</h4>
+<p>免疫功能正常个体接受异体移植物后，如不经免疫抑制处理，将立即发生HVGR。</p>
+<p><strong>（1）T细胞介导的排斥反应</strong>
+- 移植物中供体的<strong>过路白细胞（passenger leukocyte）</strong>（主要为树突状细胞和淋巴细胞）具有丰富HLA-Ⅰ、Ⅱ类分子，是诱发排斥的主要致敏原。
+- 被宿主免疫细胞识别后：
+  - CD8⁺ T细胞→分化为成熟CD8⁺细胞毒性T细胞→直接损伤破坏移植物细胞；
+  - CD4⁺ T细胞→活化→启动经典迟发型<abbr class="kg-t" data-t="g88">超敏反应</abbr>→伴随微血管损害、组织缺血、巨噬细胞介导破坏。
+- 此机制在<strong>急性排斥反应</strong>中发挥重要作用。</p>
+<p><strong>（2）抗体介导的排斥反应</strong>
+- 体液免疫在<strong>超急性排斥反应</strong>和<strong>慢性排斥反应</strong>中起主导作用。
+- 超急性排斥见于移植前已有循环HLA抗体的受者——抗体可来自多次妊娠、输血，或感染过某些表面抗原与供者HLA有交叉反应的细菌/病毒。
+- 移植后循环抗体与移植物血管内皮HLA结合→诱发Ⅱ型超敏反应→血管内皮受损→血管壁炎症、<abbr class="kg-t" data-t="g51">血栓形成</abbr>、组织坏死。
+- 未致敏个体中，随T细胞排斥形成同时产生抗HLA抗体——对激发晚期急性排斥颇为重要。</p>
+<blockquote>
+<p><strong>GVHD的发生条件</strong>：宿主免疫功能缺陷（如骨髓移植、胸腺移植），移植物又含大量免疫活性细胞时，宿主无力排斥移植物，而移植物供体免疫活性细胞被宿主HLA活化→攻击宿主组织→<strong>移植物抗宿主病（GVHD）</strong>。</p>
+</blockquote>
+<h4 id="2">2. 双向移植排斥理论</h4>
+<p>单向理论反映自然状态。但临床器官移植受者使用免疫抑制剂，排斥方式不同：</p>
+<ol>
+<li>移植后血流建立，移植物中过路白细胞迁移进入受者全身，受者白细胞也进入移植物。强免疫抑制下，宿主不能排斥移植物，移植物也不能强力攻击宿主——故<strong>实体器官移植和骨髓移植中可同时发生HVGR和GVHR</strong>，强度不同。</li>
+<li>持续免疫抑制剂下，相互免疫应答因免疫调节机制逐渐减弱，最终达到无反应状态，形成<strong>供、受者白细胞共存的微嵌合现象（microchimerism）</strong>。微嵌合不仅与GVHR有关，也是某些自身免疫病的根源，被认为是<strong>诱导和维持移植免疫耐受</strong>的机制之一。</li>
+</ol>
+<h3 id="_8">（三）实体器官移植排斥反应</h3>
+<p>以肾移植为例，分超急性、急性、慢性三类。<strong>不同组织/器官对超急性排斥敏感性不同</strong>：肾、心脏能引起强烈超急性排斥，但<strong>肝移植发生超急性排斥则属罕见</strong>。</p>
+<h4 id="1-hyperacute-rejection">1. 超急性排斥反应（hyperacute rejection）</h4>
+<ul>
+<li><strong>机制</strong>：受者血液中已有供体特异性循环HLA抗体，或供受者ABO血型不符。<strong>本质属Ⅲ型超敏反应</strong>。</li>
+<li><strong>时间</strong>：移植后<strong>数分钟至数小时</strong>出现。</li>
+<li><strong>结局</strong>：一旦发生，无有效治疗方法，终将导致移植失败。现因术前广泛组织交叉配型，本型已少见。</li>
+<li><strong>病理变化</strong>：</li>
+<li><strong>大体</strong>：移植肾色泽由粉红色迅速转变为暗红色，伴出血或<abbr class="kg-t" data-t="g60">梗死</abbr>，出现<strong>花斑状外观</strong>。</li>
+<li><strong>镜下</strong>：广泛的急性小动脉炎伴<strong>血栓形成及缺血性坏死</strong>。</li>
+</ul>
+<h4 id="2-acute-rejection">2. 急性排斥反应（acute rejection）</h4>
+<ul>
+<li><strong>时间</strong>：未经治疗者可发生在移植后<strong>数天内</strong>；经免疫抑制治疗者可在<strong>数月或数年后</strong>突然发生。</li>
+<li><strong>机制</strong>：</li>
+<li><strong>细胞免疫为主</strong>：CD8⁺细胞毒性T细胞直接破坏移植物；CD4⁺ Th分泌<abbr class="kg-t" data-t="g74">细胞因子</abbr>诱发炎症。</li>
+<li><strong>体液免疫为主</strong>：抗体与血管内皮结合→经典途径激活补体→炎症和内皮损伤；或ADCC参与。</li>
+<li><strong>病理变化</strong>：</li>
+<li><strong>细胞型排斥反应</strong>：肾间质明显水肿，以CD4⁺和CD8⁺ T细胞为主的单个核细胞浸润；肾小球及肾小管周围毛细血管中大量单个核细胞，并侵袭肾小管壁（<strong>肾小管炎</strong>），可引起局部肾小管坏死。</li>
+<li><strong>血管型排斥反应</strong>：抗体及补体沉积→血管损伤→血栓形成及相应部位梗死；更常见<strong>亚急性血管炎</strong>——成纤维细胞、平滑肌细胞和泡沫状巨噬细胞增生→血管内膜增厚→管腔狭窄或闭塞。</li>
+</ul>
+<h4 id="3-chronic-rejection">3. 慢性排斥反应（chronic rejection）</h4>
+<ul>
+<li><strong>时间</strong>：术后<strong>几个月至1年以后</strong>。</li>
+<li><strong>机制</strong>：尚不清楚。相关因素：白细胞血型配合不理想、早期多次急性排斥、环孢素剂量长期不足、高脂血症等。现认为特异性免疫攻击（T、NK、巨噬细胞活化→B细胞产生抗体→补体激活）与非特异性组织损伤（缺血再灌注损伤、感染、药物毒性）均有关。活化Th分泌TGF-β1等细胞因子。</li>
+<li><strong>临床特点</strong>：慢性进行性移植器官损害→功能衰竭。药物治疗效果不佳，是<strong>移植物长期存活的主要障碍</strong>。</li>
+<li><strong>病理变化</strong>：</li>
+<li><strong>突出病变</strong>：<strong>血管内膜纤维化→管腔严重狭窄</strong>。</li>
+<li>肾缺血表现：肾小球萎缩、纤维化、玻璃样变；肾小管萎缩；肾间质纤维化伴单核细胞、淋巴细胞及浆细胞浸润。</li>
+</ul>
+<h3 id="_9">（四）骨髓移植排斥反应</h3>
+<p>骨髓移植本质为<strong>异基因造血干细胞移植</strong>，可纠正受者造血系统及免疫系统不可逆疾病，已应用于造血系统肿瘤、<abbr class="kg-t" data-t="g33">再生</abbr>障碍性贫血、<abbr class="kg-t" data-t="g97">免疫缺陷病</abbr>、遗传代谢性疾病和某些非造血系统肿瘤。</p>
+<p>骨髓移植面临<strong>两个主要问题</strong>：GVHD和移植排斥反应。</p>
+<h4 id="1-gvhd">1. 移植物抗宿主病（GVHD）</h4>
+<ul>
+<li><strong>机制</strong>：受者经放射线照射等导致免疫功能缺陷；供者骨髓免疫活性细胞识别受者组织细胞HLA→活化的供者CD4⁺和CD8⁺ T细胞攻击受者组织细胞→受者组织损害。</li>
+<li><strong>分型</strong>：</li>
+<li><strong>急性GVHD</strong>：一般在移植后<strong>3个月内</strong>发生。<ul>
+<li><strong>皮肤</strong>：出现最早且最常见，局部或全身性斑丘疹；</li>
+<li><strong>肠道</strong>：黏膜溃疡→血性腹泻；</li>
+<li><strong>肝脏</strong>：肝功能异常，肝内小胆管破坏→黄疸。</li>
+</ul>
+</li>
+<li><strong>慢性GVHD</strong>：发生在移植<strong>3个月之后</strong>，也可由急性GVHD延续而来。<ul>
+<li>临床表现多样，累及器官更多：皮肤、口腔、眼、关节、胃肠道、生殖器、肝脏、肺脏。</li>
+<li>皮肤病变：<strong>苔藓样皮疹、硬皮病样皮疹</strong>。</li>
+</ul>
+</li>
+<li><strong>临床意义</strong>：GVHD为致死性并发症。移植前HLA配型可降低强度但不能根除。去除供者骨髓T细胞虽可降低GVHD，却增加移植失败和<abbr class="kg-t" data-t="g206">白血病</abbr>复发概率——因为多功能T细胞不仅介导GVHD，也为移植物存活所必需。免疫抑制剂、间充质干细胞、单克隆抗体可预防。</li>
+</ul>
+<h4 id="2_1">2. 移植排斥反应（宿主抗移植物）</h4>
+<ul>
+<li>同种异体骨髓移植的排斥由<strong>宿主T细胞和NK细胞</strong>介导。</li>
+<li>T细胞介导机制与实体器官排斥相似。</li>
+<li><strong>NK细胞</strong>：供体骨髓细胞不能与宿主NK细胞表面自身HLA-Ⅰ分子特异性抑制性受体结合→被NK细胞直接破坏。</li>
+</ul>
+<hr />
+<h2 id="_10">四、本讲小结</h2>
+<ol>
+<li>移植分自体、同种异体、异种三类；免疫反应分HVGR（宿主抗移植物）和GVHR（移植物抗宿主）。</li>
+<li>排斥根本原因是<strong>供受者HLA不同</strong>；单向理论强调过路白细胞（树突状细胞）致敏T细胞；双向理论解释免疫抑制剂下HVGR与GVHR并存及微嵌合现象。</li>
+<li><strong>实体器官排斥三型</strong>：
+   - <strong>超急性</strong>：数分钟~数小时，Ⅲ型超敏反应，花斑状肾、小动脉炎+<abbr class="kg-t" data-t="g52">血栓</abbr>+缺血坏死；
+   - <strong>急性</strong>：数天~数年，细胞型（间质单个核细胞浸润、肾小管炎）+血管型（亚急性血管炎、内膜增厚）；
+   - <strong>慢性</strong>：数月~数年，血管内膜纤维化→管腔狭窄→肾萎缩纤维化。</li>
+<li><strong>GVHD</strong>：急性（皮肤斑丘疹、血性腹泻、黄疸，移植3个月内）；慢性（苔藓样/硬皮病样皮疹，3个月后）。</li>
+<li>骨髓移植排斥由宿主T细胞和NK细胞介导；肝移植罕见超急性排斥而肾、心脏强烈。</li>
+</ol>
+<hr />
+<h2 id="_11">五、思考题</h2>
+<ol>
+<li>比较HVGR与GVHR的发生条件、攻击对象和主要受累器官。</li>
+<li>试述超急性排斥反应的发生机制、时间和病理变化。</li>
+<li>急性排斥反应的细胞型与血管型在病理变化上有何区别？</li>
+<li>慢性排斥反应的突出病变是什么？为何药物治疗效果不佳？</li>
+<li>急性GVHD的三大靶器官及其表现是什么？为何不能完全去除供者骨髓T细胞？</li>
+</ol>
+<hr />
+<h2 id="_12">六、参考依据</h2>
+<ul>
+<li>主教材：卞修武，李一雷主编.《病理学》第10版. 人民卫生出版社，2024. 第五章第三节"器官和骨髓移植排斥反应"（教材第111–114页）。</li>
+<li>教学大纲：《病理学第十版详细教学大纲》第五章 免疫病理.</li>
+</ul>
+<hr />
+<h1 id="english-translation">English Translation</h1>
+<h1 id="transplant-rejection-lecture-3">Transplant Rejection (Lecture 3)</h1>
+<blockquote>
+<p>This lecture corresponds to Section 3, Chapter 5: "Organ and Bone Marrow Transplant Rejection," 2 credit hours (90 min).
+Textbook: <em>Pathology</em>, 10th ed. (Bian &amp; Li, eds.; PMPH, 2024), Ch. 5, Sec. 3.</p>
+</blockquote>
+<hr />
+<h2 id="i-basic-lecture-information">I. Basic Lecture Information</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chapter</td>
+<td>Ch. 5 Immunologic Diseases - Sec. 3 Transplant Rejection</td>
+</tr>
+<tr>
+<td>Theory hours</td>
+<td>2 credit hours</td>
+</tr>
+<tr>
+<td>Position</td>
+<td>Clinical application of immunopathology</td>
+</tr>
+<tr>
+<td>Prerequisites</td>
+<td>Medical Immunology, Ch. 5 Sec. 1-2</td>
+</tr>
+</tbody>
+</table>
+<h3 id="learning-objectives">Learning Objectives</h3>
+<ul>
+<li><strong>Master</strong>: Concept/classification of transplantation; mechanisms of transplant rejection (one-way/two-way theory); three types of solid organ rejection (hyperacute, acute, chronic); concept/classification of GVHD.</li>
+<li><strong>Be familiar with</strong>: HVGR vs. GVHR; two major problems in bone marrow transplantation.</li>
+<li><strong>Understand</strong>: Microchimerism; effect of immunosuppressants.</li>
+</ul>
+<h3 id="key-points-and-difficulties">Key Points and Difficulties</h3>
+<ul>
+<li><strong>Key</strong>: Pathological changes of hyperacute/acute (cellular/vascular)/chronic rejection; acute/chronic GVHD.</li>
+<li><strong>Difficult</strong>: One-way vs. two-way theory; why liver rarely has hyperacute rejection; microchimerism and tolerance.</li>
+</ul>
+<hr />
+<h2 id="ii-introduction-life-or-death-after-kidney-transplant">II. Introduction: Life-or-Death After Kidney Transplant</h2>
+<blockquote>
+<p>A uremic patient receives a living-related kidney transplant. One hour post-op, urine output suddenly drops, with graft area pain and skin mottling-hyperacute rejection. Another patient does well for 6 months, then creatinine slowly rises-chronic rejection. Why are rejection timing and morphology so different? Why does bone marrow transplant cause "graft attacks host"?</p>
+</blockquote>
+<hr />
+<h2 id="iii-main-text">III. Main Text</h2>
+<h3 id="i-basic-concepts-of-transplantation">(I) Basic Concepts of Transplantation</h3>
+<p><strong>Transplantation</strong>: replacing irreversibly damaged cells, tissues, or organs with healthy ones. Three types by donor source:</p>
+<ol>
+<li><strong>Autograft</strong>: same individual-no rejection.</li>
+<li><strong>Allograft</strong>: same species, different individuals-most common clinically; requires HLA matching.</li>
+<li><strong>Xenograft</strong>: different species-strong rejection; still experimental.</li>
+</ol>
+<p>Two types of immune response:
+- <strong>Host versus graft reaction (HVGR)</strong>: host immune system attacks graft-traditional "transplant rejection."
+- <strong>Graft versus host reaction (GVHR)</strong>: immunocompetent cells in graft attack host tissue-mainly in bone marrow transplant.</p>
+<h3 id="ii-mechanisms-of-transplant-rejection">(II) Mechanisms of Transplant Rejection</h3>
+<p>Fundamental cause: <strong>donor and recipient HLA differ</strong>. Degree of difference determines rejection severity.</p>
+<h4 id="1-one-way-rejection-theory">1. One-Way Rejection Theory</h4>
+<p>In immunocompetent individuals, allografts trigger HVGR if not immunosuppressed.</p>
+<p><strong>(1) T-cell-mediated rejection</strong>:
+- Donor <strong>passenger leukocytes</strong> (mainly dendritic cells and lymphocytes) in the graft express abundant HLA class I/II and are the main sensitizing antigens.
+- CD8+ T cells -&gt; mature cytotoxic T cells -&gt; directly damage graft cells.
+- CD4+ T cells -&gt; activate -&gt; delayed-type hypersensitivity -&gt; microvascular damage, tissue ischemia, macrophage-mediated destruction.
+- Important in <strong>acute rejection</strong>.</p>
+<p><strong>(2) Antibody-mediated rejection</strong>:
+- Dominant in <strong>hyperacute</strong> and <strong>chronic</strong> rejection.
+- Hyperacute: recipients with pre-existing circulating HLA antibodies (from pregnancy, transfusion, or cross-reactive infections).
+- Post-transplant: antibodies bind graft vascular endothelium -&gt; type II hypersensitivity -&gt; endothelial damage, vasculitis, thrombosis, tissue necrosis.</p>
+<blockquote>
+<p><strong>GVHD conditions</strong>: host immunodeficiency (bone marrow/thymus transplant) + graft contains immunocompetent cells -&gt; host cannot reject graft, donor cells activated by host HLA -&gt; attack host tissue -&gt; <strong>graft-versus-host disease (GVHD)</strong>.</p>
+</blockquote>
+<h4 id="2-two-way-rejection-theory">2. Two-Way Rejection Theory</h4>
+<p>With immunosuppression:
+1. After blood flow is established, passenger leukocytes migrate into recipient and recipient leukocytes enter graft. Both HVGR and GVHR may occur simultaneously at varying intensities.
+2. Under continued immunosuppression, mutual immune responses wane -&gt; <strong>microchimerism</strong> (donor and recipient leukocytes coexist). Microchimerism is linked to tolerance induction and maintenance.</p>
+<h3 id="iii-solid-organ-transplant-rejection">(III) Solid Organ Transplant Rejection</h3>
+<p>Using kidney transplant as example: three types. <strong>Different organs have different sensitivity to hyperacute rejection</strong>: kidney and heart show strong hyperacute rejection, but <strong>liver hyperacute rejection is rare</strong>.</p>
+<h4 id="1-hyperacute-rejection_1">1. Hyperacute Rejection</h4>
+<ul>
+<li><strong>Mechanism</strong>: pre-existing donor-specific circulating HLA antibodies or ABO mismatch. <strong>Type III hypersensitivity</strong>.</li>
+<li><strong>Time</strong>: <strong>minutes to hours</strong> post-transplant.</li>
+<li><strong>Outcome</strong>: no effective treatment; graft loss. Now rare due to pre-transplant crossmatching.</li>
+<li><strong>Pathology</strong>:</li>
+<li><strong>Gross</strong>: graft kidney rapidly turns dark red, with hemorrhage/infarction, <strong>mottled appearance</strong>.</li>
+<li><strong>Micro</strong>: widespread acute arteriolitis with <strong>thrombosis and ischemic necrosis</strong>.</li>
+</ul>
+<h4 id="2-acute-rejection_1">2. Acute Rejection</h4>
+<ul>
+<li><strong>Time</strong>: <strong>days</strong> (untreated) or <strong>months to years</strong> (immunosuppressed).</li>
+<li><strong>Mechanism</strong>:</li>
+<li><strong>Cellular</strong>: CD8+ cytotoxic T cells directly destroy graft; CD4+ Th cells secrete cytokines.</li>
+<li><strong>Humoral</strong>: antibodies bind endothelium -&gt; complement activation -&gt; inflammation and endothelial injury; or ADCC.</li>
+<li><strong>Pathology</strong>:</li>
+<li><strong>Cellular type</strong>: marked interstitial edema with CD4+/CD8+ mononuclear infiltrate; peritubular capillaries filled with mononuclear cells infiltrating tubule walls (<strong>tubulitis</strong>).</li>
+<li><strong>Vascular type</strong>: antibody/complement deposition -&gt; vascular injury -&gt; thrombosis and infarction; more commonly <strong>subacute vasculitis</strong> with fibroblast/smooth muscle cell/foamy macrophage proliferation -&gt; intimal thickening -&gt; luminal narrowing.</li>
+</ul>
+<h4 id="3-chronic-rejection_1">3. Chronic Rejection</h4>
+<ul>
+<li><strong>Time</strong>: <strong>months to 1+ year</strong> post-op.</li>
+<li><strong>Mechanism</strong>: unclear. Contributing factors: poor HLA match, repeated acute rejection, chronic subtherapeutic cyclosporine, hyperlipidemia. Both specific immune attack and non-specific injury (ischemia-reperfusion, infection, drug toxicity) involved. Activated Th cells secrete TGF-beta1.</li>
+<li><strong>Clinical</strong>: chronic progressive graft dysfunction -&gt; failure. Poor drug response; <strong>major barrier to long-term graft survival</strong>.</li>
+<li><strong>Pathology</strong>:</li>
+<li><strong>Outstanding lesion</strong>: <strong>intimal fibrosis of vessels -&gt; severe luminal narrowing</strong>.</li>
+<li>Renal ischemia: glomerular atrophy/fibrosis/hyalinization; tubular atrophy; interstitial fibrosis with mononuclear/lymphocytic/plasma cell infiltrate.</li>
+</ul>
+<h3 id="iv-bone-marrow-transplant-rejection">(IV) Bone Marrow Transplant Rejection</h3>
+<p>Bone marrow transplant = <strong>allogeneic hematopoietic stem cell transplant</strong>. Two major problems: GVHD and graft rejection.</p>
+<h4 id="1-graft-versus-host-disease-gvhd">1. Graft-versus-Host Disease (GVHD)</h4>
+<ul>
+<li><strong>Mechanism</strong>: recipient immunodeficiency (radiation); donor marrow immunocompetent cells recognize recipient HLA -&gt; activated donor CD4+/CD8+ T cells attack recipient tissue.</li>
+<li><strong>Types</strong>:</li>
+<li><strong>Acute GVHD</strong>: within <strong>3 months</strong> post-transplant.<ul>
+<li><strong>Skin</strong>: earliest and most common; maculopapular rash.</li>
+<li><strong>GI tract</strong>: mucosal ulceration -&gt; bloody diarrhea.</li>
+<li><strong>Liver</strong>: abnormal LFTs; bile duct destruction -&gt; jaundice.</li>
+</ul>
+</li>
+<li><strong>Chronic GVHD</strong>: after <strong>3 months</strong> or prolonged from acute.<ul>
+<li>More organs involved: skin, mouth, eyes, joints, GI, genital, liver, lung.</li>
+<li>Skin: <strong>lichenoid rash, scleroderma-like rash</strong>.</li>
+</ul>
+</li>
+<li><strong>Clinical significance</strong>: GVHD is a lethal complication. HLA matching reduces but does not eliminate it. T-cell depletion reduces GVHD but increases graft failure and leukemia relapse.</li>
+</ul>
+<h4 id="2-graft-rejection-host-vs-graft">2. Graft Rejection (Host vs. Graft)</h4>
+<ul>
+<li>Mediated by <strong>host T cells and NK cells</strong>.</li>
+<li>T-cell mechanism similar to solid organ rejection.</li>
+<li><strong>NK cells</strong>: donor marrow cells cannot engage self HLA-I inhibitory receptors on host NK cells -&gt; directly destroyed.</li>
+</ul>
+<hr />
+<h2 id="iv-lecture-summary">IV. Lecture Summary</h2>
+<ol>
+<li>Transplant types: autograft, allograft, xenograft. Immune reactions: HVGR and GVHR.</li>
+<li>Fundamental cause: <strong>HLA mismatch</strong>. One-way theory emphasizes passenger leukocytes; two-way explains coexistence of HVGR/GVHR and microchimerism.</li>
+<li><strong>Three solid organ rejection types</strong>:
+   - <strong>Hyperacute</strong>: minutes-hours, type III hypersensitivity, mottled graft, arteriolitis+thrombosis+necrosis.
+   - <strong>Acute</strong>: days-years, cellular (interstitial mononuclear infiltrate, tubulitis) + vascular (subacute vasculitis, intimal thickening).
+   - <strong>Chronic</strong>: months-years, intimal fibrosis -&gt; luminal narrowing -&gt; graft atrophy/fibrosis.</li>
+<li><strong>GVHD</strong>: acute (maculopapular rash, bloody diarrhea, jaundice, within 3 mo); chronic (lichenoid/scleroderma rash, after 3 mo).</li>
+<li>Bone marrow rejection mediated by host T cells and NK cells; liver rarely hyperacute rejection vs. kidney/heart.</li>
+</ol>
+<hr />
+<h2 id="v-review-questions">V. Review Questions</h2>
+<ol>
+<li>Compare HVGR and GVHR: conditions, targets, and involved organs.</li>
+<li>Describe the mechanism, timing, and pathology of hyperacute rejection.</li>
+<li>What are the pathological differences between cellular and vascular acute rejection?</li>
+<li>What is the outstanding lesion of chronic rejection? Why is drug response poor?</li>
+<li>What are the three target organs of acute GVHD? Why can't donor marrow T cells be completely removed?</li>
+</ol>
+<hr />
+<h2 id="vi-references">VI. References</h2>
+<ul>
+<li>Main textbook: Bian Xiuwu &amp; Li Yilei (eds.). <em>Pathology</em>, 10th ed. PMPH, 2024. Ch. 5, Sec. 3 (pp. 111-114).</li>
+<li>Teaching syllabus: <em>Detailed Teaching Syllabus for Pathology, 10th Edition</em>, Ch. 5 Immunopathology.</li>
+</ul></article>
+      <aside class="toc"><h5>On this page</h5><a class="l2" href="#_1">一、本讲基本信息</a><a class="l3" href="#_2">教学目标</a><a class="l3" href="#_3">重点与难点</a><a class="l2" href="#_4">二、导入：从&quot;换肾&quot;后的生死考验说起</a><a class="l2" href="#_5">三、正文讲解</a><a class="l3" href="#_6">（一）移植的基本概念</a><a class="l3" href="#_7">（二）移植排斥反应的机制</a><a class="l3" href="#_8">（三）实体器官移植排斥反应</a><a class="l3" href="#_9">（四）骨髓移植排斥反应</a><a class="l2" href="#_10">四、本讲小结</a><a class="l2" href="#_11">五、思考题</a><a class="l2" href="#_12">六、参考依据</a><a class="l2" href="#i-basic-lecture-information">I. Basic Lecture Information</a><a class="l3" href="#learning-objectives">Learning Objectives</a><a class="l3" href="#key-points-and-difficulties">Key Points and Difficulti…</a><a class="l2" href="#ii-introduction-life-or-death-after-kidney-transplant">II. Introduction: Life-or-D…</a><a class="l2" href="#iii-main-text">III. Main Text</a><a class="l3" href="#i-basic-concepts-of-transplantation">(I) Basic Concepts of Tra…</a><a class="l3" href="#ii-mechanisms-of-transplant-rejection">(II) Mechanisms of Transp…</a><a class="l3" href="#iii-solid-organ-transplant-rejection">(III) Solid Organ Transpl…</a><a class="l3" href="#iv-bone-marrow-transplant-rejection">(IV) Bone Marrow Transpla…</a><a class="l2" href="#iv-lecture-summary">IV. Lecture Summary</a><a class="l2" href="#v-review-questions">V. Review Questions</a><a class="l2" href="#vi-references">VI. References</a></aside>
+    </div>
+    <div class="sec" style="margin-top:56px">
+      <div class="sec-h"><span class="no">02</span><h2>详细总结</h2><span class="en">Summary</span></div>
+      <article class="article">
+<blockquote>
+<p>对应《病理学》第 10 版（卞修武、李一雷主编，人民卫生出版社，2024）第五章第三节「器官和骨髓移植排斥反应」（第 111–114 页），2 学时。</p>
+</blockquote>
+<h2 id="_2">一、这一讲在解决什么问题</h2>
+<p>一位尿毒症患者接受亲属供肾移植，术后一小时尿量骤减、肾区胀痛、皮肤花斑——超急性排斥；另一位术后半年良好，两年后肌酐缓慢升高——慢性排斥。同样是移植，排斥的时间与形态为何差这么远；骨髓移植后为什么反而出现「移植物攻击宿主」。本讲回答：排斥的免疫学根源是什么，实体器官排斥分几型、各型的形态标志是什么，GVHD 为什么是骨髓移植的致命并发症。</p>
+<h2 id="_3">二、基本概念与术语</h2>
+<table>
+<thead>
+<tr>
+<th>术语</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>移植</td>
+<td>将健康的细胞、组织或器官植入机体，替代不可复性结构及功能损害</td>
+</tr>
+<tr>
+<td>自体／同种异体／异种移植</td>
+<td>供受者同体、同种不同个体、不同种属；后者排斥最强</td>
+</tr>
+<tr>
+<td>HVGR</td>
+<td>宿主抗移植物反应，即传统意义的移植排斥反应</td>
+</tr>
+<tr>
+<td>GVHR</td>
+<td>移植物抗宿主反应，移植物中免疫活性细胞攻击宿主，主要见于骨髓移植</td>
+</tr>
+<tr>
+<td>过路白细胞</td>
+<td>移植物中供体的树突状细胞与淋巴细胞，表达丰富 HLA-Ⅰ、Ⅱ类分子，是主要致敏原</td>
+</tr>
+<tr>
+<td>微嵌合现象</td>
+<td>持续免疫抑制下供、受者白细胞共存的状态，与移植免疫耐受相关</td>
+</tr>
+<tr>
+<td>肾小管炎</td>
+<td>单个核细胞侵袭肾小管壁，见于急性细胞型排斥</td>
+</tr>
+<tr>
+<td>GVHD</td>
+<td>移植物抗宿主病，供者免疫活性细胞攻击受者组织</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_4">三、机制/原理展开</h2>
+<p><strong>根本原因</strong>是供者与受者 HLA 不同，差异程度决定排斥轻重。</p>
+<p><strong>单向移植排斥理论</strong>：免疫功能正常个体接受异体移植物、未经免疫抑制时，将立即发生 HVGR。T 细胞通路中，移植物内供者过路白细胞富含 HLA-Ⅰ、Ⅱ类分子，是主要致敏原；被宿主识别后，CD8⁺ T 细胞分化为细胞毒性 T 细胞，直接损伤移植物细胞；CD4⁺ T 细胞活化后启动迟发型超敏反应，这在急性排斥中作用重要。抗体通路在超急性与慢性排斥中主导：受者移植前已有循环 HLA 抗体（来自多次妊娠、输血或交叉反应性感染），移植后抗体与血管内皮 HLA 结合，诱发Ⅱ型超敏反应，导致内皮受损、血管壁炎症、血栓形成与坏死。</p>
+<p><strong>双向移植排斥理论</strong>：临床受者使用免疫抑制剂，排斥方式与自然状态不同。血流建立后，移植物中过路白细胞迁入受者全身，受者白细胞也进入移植物；强免疫抑制下宿主不能排斥移植物，移植物也不能强力攻击宿主，故实体器官与骨髓移植中可同时发生 HVGR 与 GVHR，强度不同。持续免疫抑制下，相互应答因免疫调节逐渐减弱，最终形成供、受者白细胞共存的微嵌合现象，它被认为与诱导和维持移植免疫耐受有关。</p>
+<p><strong>GVHD 的发生条件</strong>：宿主免疫功能缺陷（如骨髓移植、胸腺移植），移植物又含大量免疫活性细胞时，宿主无力排斥移植物，而供体免疫活性细胞被宿主 HLA 活化，攻击宿主组织。</p>
+<h2 id="_5">四、分类·形态对照</h2>
+<p>不同器官对超急性排斥的敏感性不同：肾、心可发生强烈超急性排斥，肝移植则属罕见。</p>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>时间</th>
+<th>机制</th>
+<th>病理变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>超急性</td>
+<td>数分钟至数小时</td>
+<td>受者已有供体特异性循环 HLA 抗体或 ABO 血型不符，属Ⅲ型超敏反应</td>
+<td>移植肾由粉红转暗红、花斑状；急性小动脉炎伴血栓形成及缺血性坏死</td>
+</tr>
+<tr>
+<td>急性</td>
+<td>数天至数月数年</td>
+<td>细胞免疫为主（CD8⁺ 细胞毒、CD4⁺ Th 因子）；体液免疫为主（抗体结合内皮、激活补体）</td>
+<td>细胞型：间质水肿、单个核细胞浸润、肾小管炎；血管型：亚急性血管炎、内膜增厚、管腔狭窄或闭塞</td>
+</tr>
+<tr>
+<td>慢性</td>
+<td>术后几个月至一年以后</td>
+<td>尚不清楚；配型不理想、早期多次急性排斥、药物剂量不足、高脂血症等</td>
+<td>突出病变为血管内膜纤维化致管腔严重狭窄；肾小球萎缩、纤维化，肾小管萎缩，间质纤维化</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_6">五、临床病理联系</h2>
+<p>超急性排斥一旦发生，无有效治疗，终将导致移植失败；现因术前广泛组织交叉配型，本型已少见。急性排斥是临床最需要识别的一型，细胞型以肾小管炎为标志，血管型以亚急性血管炎与内膜增厚为标志。慢性排斥表现为进行性器官损害直至功能衰竭，药物治疗效果不佳，是移植物长期存活的主要障碍。</p>
+<p><strong>GVHD</strong>：急性 GVHD 一般在移植后 3 个月内发生，皮肤出现最早且最常见（斑丘疹），肠道黏膜溃疡致血性腹泻，肝脏小胆管破坏致黄疸。慢性 GVHD 在 3 个月之后发生，也可由急性延续而来，累及器官更多，皮肤表现为苔藓样与硬皮病样皮疹。GVHD 为致死性并发症；移植前 HLA 配型可降低强度但不能根除；去除供者骨髓 T 细胞虽可降低 GVHD，却增加移植失败和白血病复发概率。</p>
+<p><strong>骨髓移植的排斥</strong>由宿主 T 细胞和 NK 细胞介导：T 细胞机制与实体器官排斥相似；NK 细胞方面，供体骨髓细胞不能与宿主 NK 细胞表面自身 HLA-Ⅰ 分子的抑制性受体结合，遂被直接破坏。</p>
+<h2 id="_7">六、诊断流程</h2>
+<p>移植排斥的识别可沿五步推进：移植前 HLA 配型与组织交叉配型，决定风险基线；术前核查 ABO 血型与循环 HLA 抗体，预判超急性；术后即刻监测尿量与肾区症状，花斑提示超急性；术后数天至数年监测功能指标并做活检，间质浸润与肾小管炎提示细胞型，内膜增厚提示血管型或慢性；最后据时相与形态分型，调整方案。</p>
+<h2 id="_8">七、常见易错点</h2>
+<ol>
+<li>把超急性排斥记成细胞免疫——其本质是Ⅲ型超敏反应，由既有循环 HLA 抗体介导。</li>
+<li>把超急性与急性的时间记反——超急性在数分钟至数小时。</li>
+<li>混淆细胞型与血管型——前者看间质浸润与肾小管炎，后者看血管炎与内膜增厚。</li>
+<li>认为所有器官对超急性排斥一样敏感——肾、心强烈，肝罕见。</li>
+<li>把慢性排斥的突出病变记成间质纤维化——突出病变是血管内膜纤维化致管腔狭窄。</li>
+<li>混淆 HVGR 与 GVHR 的方向——前者宿主攻击移植物，后者移植物攻击宿主。</li>
+<li>认为去除供者 T 细胞只有好处——可降 GVHD，却增加移植失败与白血病复发。</li>
+<li>忘记微嵌合现象与免疫耐受的关系。</li>
+</ol>
+<h2 id="_9">八、延伸阅读</h2>
+<p>原文思考题：比较 HVGR 与 GVHR 的发生条件、攻击对象与主要受累器官；试述超急性排斥的机制、时间与病理变化；细胞型与血管型有何区别；慢性排斥的突出病变是什么；急性 GVHD 的三大靶器官及其表现。参考依据为《病理学》第 10 版第五章第三节与教学大纲第五章。</p>
+<h2 id="_10">九、下一步</h2>
+<p>本讲把免疫病理从「自身」与「缺失」推进到「非己」：识别越精确，排斥越可控。免疫病理三讲到此收束，下一讲转入肿瘤总论。</p></article>
+    </div>
+  </section>
+
+  
+
+  <section class="panel" data-panel="video"><div class="sec-h"><span class="no">01</span><h2>本讲成片</h2><span class="en">Video</span></div><div style="padding:18px 16px;border:1px dashed #c9c0ad;background:#faf7f0;color:#5b6663;font-size:13.5px;line-height:1.9">本讲提供 1080p 成片（中文版字幕烧录 / 独立字幕母版，另含中英双语 VTT）。公开预览版不含视频文件，完整视频随课堂版或资料包交付。</div></section>
+
+  <section class="panel" data-panel="quiz">
+    <div class="sec-h"><span class="no">01</span><h2>随讲练习</h2><span class="en">Quiz · 0</span></div>
+    <div id="quizRoot" class="quiz">
+      <div class="quizbar">
+        <button class="pill on" data-qtype="全部">全部</button>
+        <button class="pill" data-qtype="名词解释">名词解释</button>
+        <button class="pill" data-qtype="判断题">判断题</button>
+        <button class="pill" data-qtype="选择题">选择题</button>
+        <button class="pill" data-qtype="问答题">问答题</button>
+        <span style="flex:1"></span>
+        <button class="pill" data-qlang="zh">中</button>
+        <button class="pill" data-qlang="en">EN</button>
+      </div>
+      <div class="progress"><i></i></div>
+      <div class="qcard">
+        <div class="qmeta"></div>
+        <div class="qstem"></div>
+        <div class="opts"></div>
+        <div class="answer"></div>
+        <div class="qnav">
+          <button class="btn ghost small" id="qPrev">← 上一题</button>
+          <button class="btn ghost small" id="qReveal">看答案</button>
+          <span class="sp"></span>
+          <span class="score"></span>
+          <button class="btn small" id="qNext">下一题 →</button>
+        </div>
+      </div>
+    </div>
+    <p class="note">判断题 A＝正确、B＝错误；选择题为单选。题库为 2004 年版《病理学习题集》，与新教材存在断代，遇分类标准与新病种请以第 10 版讲义为准。</p>
+  </section>
+
+  <section class="panel" data-panel="files">
+    <div class="sec-h"><span class="no">01</span><h2>本讲原始文件</h2><span class="en">Downloads</span></div>
+    <div class="res"><a href="../outlines/05-03.pptx" download><span class="ic">PPT</span><span class="tx">幻灯片源文件<small>10 页 · PowerPoint</small></span><span class="dl">↓</span></a><a href="../outlines/05-03.html" download><span class="ic">OUT</span><span class="tx">详细教学大纲<small>含教学目标、流程、附录 C 配图清单</small></span><span class="dl">↓</span></a><a href="../outlines/05-03-script.md" download><span class="ic">MD</span><span class="tx">讲稿 Markdown<small>原始讲解稿</small></span><span class="dl">↓</span></a><a href="../outlines/05-03-pagescript.md" download><span class="ic">MD</span><span class="tx">逐页汇报脚本<small>10 页要点＋旁白</small></span><span class="dl">↓</span></a><a href="../outlines/05-03-summary.md" download><span class="ic">MD</span><span class="tx">详细总结<small>九节结构复习稿</small></span><span class="dl">↓</span></a></div>
+    <p class="note">以上文件由 60 讲流水线生成，本站提供的是同一份原件的副本；源文件位于 讲解稿/05_免疫病理/第03讲_移植排斥反应。</p>
+  </section>
+
+  <section class="sec" style="margin-top:48px">
+    <div class="grid g2"><a class="card" href="05-02.html"><div class="kicker">上一讲 · 免疫病理</div><h3>免疫缺陷病：当防线出现缺口</h3><p>Immunodeficiency: When the Defences Fail</p></a><a class="card" href="06-01.html"><div class="kicker">下一讲 · 肿瘤</div><h3>肿瘤：一个克隆的失控与命名</h3><p>Neoplasia: One Clone Out of Control, and How We Name It</p></a></div>
+  </section>
+  <div class="foot"><span>第 03 讲 · 免疫病理</span><span class="sp"></span>
+    <a href="../chapter/05.html">本章目录</a><a href="../chapters.html">全部章节</a><a href="../about.html">站点说明</a>
+  </div>
+</div></div>
+<script>
+window.SLIDES = [{"no": 1, "src": "../assets/img/05-03/p01.png?v=221222", "title": "移植排斥：供者与受者的识别之战", "bullets": ["课程定位：免疫病理的临床应用，连接免疫学与器官移植", "掌握：移植分类；单向与双向排斥理论；实体器官排斥三型；GVHD", "熟悉：HVGR 与 GVHR 的区别；骨髓移植的两大问题", "难点：单向与双向理论；肝为何罕见超急性排斥；微嵌合与耐受"], "narration": "第五章第三节，这一讲讲移植排斥反应。课程定位是免疫病理的临床应用。它连接免疫学与外科学、器官移植。前修课程是医学免疫学和本章前两节。掌握层面第一块，是移植的概念与分类。第二块是排斥反应的机制，两条理论。单向理论和双向理论，各有适用范围。第三块是实体器官排斥的三型。超急性、急性、慢性，时间和形态都不同。第四块是移植物抗宿主病的概念、分型和病变。熟悉层面是宿主抗移植物与移植物抗宿主的区别。还要熟悉骨髓移植面临的两大问题。了解层面是微嵌合现象和免疫抑制剂的影响。难点首先在单向与双向理论的差别。其次，为什么肝移植罕见超急性排斥，肾脏却强烈。还有微嵌合现象与移植免疫耐受的关系。这些都要在机制上想通，不能只背结论。下面从一台换肾手术说起。", "sliceUrl": ""}, {"no": 2, "src": "../assets/img/05-03/p02.png?v=221222", "title": "换肾之后，为什么一小时就少尿", "bullets": ["病例一：术后 1 小时尿量骤减、移植肾区胀痛、皮肤花斑——超急性排斥", "病例二：术后半年良好，两年后肌酐缓慢升高——慢性排斥", "两个追问：时间差从何而来；骨髓为何反向攻击宿主", "答案：既有抗体、细胞免疫、HLA 差异共同决定时相与形态"], "narration": "一位尿毒症患者，接受了亲属供肾移植。术后一小时，尿量突然减少。移植肾区胀痛，皮肤出现花斑。这是超急性排斥，来得非常快。另一位患者，术后半年肾功能良好。两年之后，肌酐开始缓慢升高。这是慢性排斥，来得非常慢。同样是移植，为什么时间和形态差这么远。第一个问题，指向受者体内已有的抗体。术前已有供体特异性 HLA 抗体，就会速发。第二个问题，指向细胞免疫的累积损伤。急性与慢性，更多是 T 细胞和抗体长期作用的结果。还有第三个问题：骨髓移植为什么反向攻击。因为骨髓里带有大量供者的免疫活性细胞。宿主又被预处理打得免疫低下，无力反击。于是移植物反过来攻击宿主，这就是 GVHD。三个问题，正好对应本讲的三个板块。下面先看移植的基本概念。", "sliceUrl": ""}, {"no": 3, "src": "../assets/img/05-03/p03.png?v=221222", "title": "移植的类型与两种免疫方向", "bullets": ["按供体来源：自体（不排斥）、同种异体（最常见，需配型）、异种（排斥强）", "HVGR：宿主免疫系统攻击移植物，即传统意义的排斥反应", "GVHR：移植物免疫活性细胞攻击宿主，主要见于骨髓移植", "根本原因：供者与受者 HLA 不同，差异程度决定排斥轻重"], "narration": "移植，是把健康的细胞、组织或器官植入机体。前提是原有器官发生了不可复性的结构和功能损害。按供体来源，移植分三种。自体移植，供受者是同一个体，不发生排斥。同种异体移植，同种不同个体之间。这是临床最常见的一种，需要 HLA 配型。异种移植，不同种属之间，排斥强烈。目前还在研究阶段，尚未常规应用。按免疫活性细胞的攻击方向，反应分两种。第一种是宿主抗移植物反应。宿主的免疫系统攻击移植物。这就是传统意义上说的移植排斥反应。第二种是移植物抗宿主反应。移植物里的免疫活性细胞攻击宿主组织。它主要见于骨髓移植，实体器官少见。两种方向的根本原因只有一个。就是供者与受者的 HLA 不同。差异程度越大，排斥就越重。", "sliceUrl": ""}, {"no": 4, "src": "../assets/img/05-03/p04.png?v=221222", "title": "三层框架：移植三类、反应两向、排斥三型", "bullets": ["第一层：自体、同种异体、异种三种来源", "第二层：HVGR 与 GVHR 两个方向，骨髓移植可双向并存", "第三层：超急性、急性（细胞型／血管型）、慢性", "双向下沉为微嵌合：供受者白细胞共存，与免疫耐受相关"], "narration": "这一页搭三层框架，把全讲串起来。第一层是移植的三种来源。自体、同种异体、异种，排斥强度依次升高。自体移植不发生排斥，是天然的对照。第二层是免疫反应的两个方向。宿主抗移植物，是我们最熟悉的那个方向。移植物抗宿主，主要出现在骨髓移植。在免疫抑制下，两个方向可以同时存在。这就是双向移植排斥理论的核心。第三层是实体器官排斥的三个类型。超急性看抗体，急性看细胞与血管。慢性看血管内膜纤维化。三层之间还有一条暗线，就是微嵌合。持续免疫抑制下，供受者白细胞共存。相互应答逐渐减弱，最终达到无反应状态。这被认为是诱导和维持移植免疫耐受的机制之一。所以三层不是并列的，而是一条递进的逻辑。记住这条逻辑，三型排斥就不会孤立地背。", "sliceUrl": ""}, {"no": 5, "src": "../assets/img/05-03/p05.png?v=221222", "title": "从过路白细胞到移植物毁损", "bullets": ["致敏：供者过路白细胞富含 HLA-Ⅰ／Ⅱ，是主要致敏原", "细胞通路：CD8⁺ 细胞毒直接损伤；CD4⁺ Th 启动迟发型超敏", "体液通路：抗体结合内皮→补体激活→血栓与坏死", "GVHD 另一方向：宿主免疫缺陷时，供者 T 细胞攻击宿主"], "narration": "这张图画的是从致敏到移植物毁损。起点是供者与受者 HLA 不同。移植物里带着供者的过路白细胞。主要是树突状细胞和淋巴细胞。它们有丰富的 HLA 一、二类分子。所以是诱发排斥的主要致敏原。宿主免疫细胞识别之后，分成两条路。第一条是细胞通路，CD8 阳性 T 细胞。它分化为成熟细胞毒性 T 细胞，直接破坏移植物。CD4 阳性 T 细胞活化后，启动迟发型超敏反应。伴随微血管损害、组织缺血和巨噬细胞破坏。这条通路在急性排斥中作用最重要。第二条是体液通路，抗体结合血管内皮。诱发Ⅱ型超敏反应，内皮受损。接着出现血管壁炎症、血栓形成和组织坏死。超急性排斥走的就是这条快路。红色虚线是 GVHD 的另一方向。宿主免疫缺陷时，供者 T 细胞反过来攻击宿主。", "sliceUrl": ""}, {"no": 6, "src": "../assets/img/05-03/p06.png?v=221222", "title": "超急性、急性、慢性：三型排斥对照", "bullets": ["超急性：数分钟至数小时，Ⅲ型超敏，花斑肾、小动脉炎＋血栓＋坏死", "急性细胞型：间质水肿、单个核细胞浸润、肾小管炎", "急性血管型：亚急性血管炎、内膜增厚、管腔狭窄或闭塞", "慢性：内膜纤维化致管腔严重狭窄，是长期存活的主要障碍"], "narration": "这一页把三型排斥摆在一起对照。先看时间轴，这是最快的鉴别线索。超急性在数分钟到数小时。急性在数天，免疫抑制后可延到数月数年。慢性在术后几个月到一年以后。超急性的机制是受者已有循环 HLA 抗体。或供受者 ABO 血型不符。本质属Ⅲ型超敏反应。大体上移植肾由粉红转暗红，出现花斑状外观。镜下是广泛急性小动脉炎伴血栓和缺血性坏死。急性排斥分细胞型和血管型。细胞型看间质水肿和单个核细胞浸润。单个核细胞侵袭肾小管壁，就是肾小管炎。血管型看亚急性血管炎。成纤维细胞、平滑肌细胞和泡沫状巨噬细胞增生。内膜增厚，管腔狭窄或闭塞。慢性排斥的突出病变，是血管内膜纤维化。管腔严重狭窄，最终导致移植物功能衰竭。", "sliceUrl": ""}, {"no": 7, "src": "../assets/img/05-03/p07.png?v=221222", "title": "GVHD 的三大靶器官与临床联系", "bullets": ["急性 GVHD：移植后 3 个月内，皮肤斑丘疹、血性腹泻、黄疸", "慢性 GVHD：3 个月后，苔藓样与硬皮病样皮疹，累及器官更多", "机制：宿主免疫缺陷＋移植物含大量免疫活性细胞", "去除供者 T 细胞可减 GVHD，却增加移植失败与白血病复发"], "narration": "GVHD 是骨髓移植的致命并发症。发生条件有两个，缺一不可。宿主免疫功能缺陷，比如放疗预处理之后。移植物里又含有大量免疫活性细胞。宿主无力排斥移植物，供者细胞却被宿主 HLA 活化。活化的 CD4 和 CD8 阳性 T 细胞攻击受者组织。急性 GVHD 一般在移植后三个月内发生。它有三大靶器官，皮肤、肠道和肝脏。皮肤出现最早也最常见，是局部或全身性斑丘疹。肠道黏膜溃疡，导致血性腹泻。肝脏肝功能异常，小胆管破坏导致黄疸。慢性 GVHD 发生在三个月之后。也可由急性 GVHD 延续而来。它累及器官更多，皮肤、口腔、眼、关节、胃肠道。还有生殖器、肝脏和肺脏。皮肤表现为苔藓样皮疹、硬皮病样皮疹。移植前 HLA 配型可降低强度，但不能根除。这就是为什么 GVHD 至今仍难完全避免。", "sliceUrl": ""}, {"no": 8, "src": "../assets/img/05-03/p08.png?v=221222", "title": "从配型到随访：移植排斥的识别流程", "bullets": ["移植前：HLA 配型、组织交叉配型、ABO 与循环抗体筛查", "术后即刻：尿量与移植肾区症状，花斑提示超急性", "术后数天至数年：功能指标＋活检，看肾小管炎或内膜增厚", "骨髓移植需双向监测：GVHD 的皮肤、肠道、肝脏"], "narration": "这一页把移植排斥的识别做成一条流程。第一步在移植前，做 HLA 配型。配型越接近，排斥风险越低。同时做组织交叉配型和 ABO 血型核查。还要筛查受者体内有没有循环 HLA 抗体。这一步决定超急性排斥的风险。第二步在术后即刻，看尿量和局部症状。尿量骤减、移植肾区胀痛、皮肤花斑。数分钟到数小时内出现，就是超急性排斥。第三步在术后数天，警惕急性排斥。细胞型看间质水肿和单个核细胞浸润。肾小管炎是它的形态标志。血管型看亚急性血管炎和内膜增厚。第四步是长期随访，识别慢性排斥。突出病变是血管内膜纤维化、管腔狭窄。第五步，骨髓移植要同时监测两个方向。一个是 GVHD，看皮肤、肠道和肝脏。另一个是宿主抗移植物，由 T 细胞和 NK 细胞介导。", "sliceUrl": ""}, {"no": 9, "src": "../assets/img/05-03/p09.png?v=221222", "title": "八个易错点：时间与机制不能错位", "bullets": ["超急性是Ⅲ型超敏、由既有抗体介导，不是细胞免疫", "细胞型看肾小管炎，血管型看亚急性血管炎与内膜增厚", "肾、心超急性强烈，肝罕见；慢性突出病变是内膜纤维化", "HVGR 与 GVHR 方向相反；去除供者 T 细胞有代价"], "narration": "这一页列八个易错点。第一，超急性排斥的机制不是细胞免疫。它本质是Ⅲ型超敏反应，由既有循环抗体介导。第二，超急性和急性的时间不能记反。超急性在数分钟到数小时，急性在数天以后。第三，细胞型和血管型别混。细胞型看间质浸润和肾小管炎。血管型看亚急性血管炎和内膜增厚。第四，不是所有器官对超急性排斥一样敏感。肾和心脏强烈，肝移植罕见。第五，慢性排斥的突出病变不是间质纤维化。突出病变是血管内膜纤维化、管腔狭窄。第六，HVGR 和 GVHR 的方向不能反。前者宿主攻击移植物，后者移植物攻击宿主。第七，去除供者 T 细胞不是只有好处。它能降低 GVHD，却增加移植失败和白血病复发。第八，别忘了微嵌合与免疫耐受的关系。把这八条记牢，三型排斥就不会混。", "sliceUrl": ""}, {"no": 10, "src": "../assets/img/05-03/p10.png?v=221222", "title": "结论：HLA 差异决定排斥的轻重", "bullets": ["移植分自体、同种异体、异种；反应分 HVGR 与 GVHR", "三型排斥按时间与形态区分：花斑、肾小管炎、内膜纤维化", "GVHD 分急慢性，急性三大靶器官为皮肤、肠道、肝脏", "局限：慢性排斥机制尚不清楚，药物治疗效果不佳"], "narration": "最后收四条结论。第一条，排斥的根本原因是 HLA 不同。差异程度决定排斥的轻重。第二条，单向理论讲自然状态。过路白细胞致敏宿主 T 细胞，是核心环节。双向理论讲免疫抑制下的状态。两个方向可以并存，最终形成微嵌合。第三条，三型排斥按时间和形态区分。超急性看花斑和小动脉炎。急性看肾小管炎和亚急性血管炎。慢性看内膜纤维化与管腔狭窄。第四条，GVHD 是骨髓移植的致命并发症。急性三大靶器官是皮肤、肠道和肝脏。局限也要说清楚：慢性排斥的机制尚不清楚。药物治疗效果不佳，是长期存活的主要障碍。本讲的定位，是免疫病理的临床应用。下一步进入肿瘤总论，换一条形态学主线。这一讲就到这里，谢谢大家。", "sliceUrl": ""}];
+window.QUIZ = [];
+window.QUIZ_CFG = {chapter:"05", chapterLabel:"移植排斥反应"};
+document.querySelectorAll("[data-goto-page]").forEach(function(a){
+  a.addEventListener("click", function(e){
+    e.preventDefault();
+    var n = parseInt(a.getAttribute("data-goto-page"),10);
+    var btn = document.querySelector('#strip button[data-i="'+(n-1)+'"]');
+    if(btn) btn.click();
+    document.querySelector('[data-tab="pages"]').click();
+    window.scrollTo({top:document.querySelector('.tabs').offsetTop-10,behavior:'smooth'});
+  });
+});
+</script>
+</div>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script id="kg-data">window.KG_T={"g100":{"z":"移植物抗宿主反应","e":"graft-versus-host disease (GVHD)","c":"病变","d":1,"n":"外部依据：Robbins 11e。注意连字符与 versus 全拼"},"g99":{"z":"移植排斥反应","e":"transplant rejection","c":"病变","d":4,"n":"外部依据：Robbins 11e。Muir 14e 无移植排斥专章"},"g101":{"z":"器官移植","e":"organ transplantation","c":"治疗","d":3,"n":"外部依据：Robbins 11e"},"g206":{"z":"白血病","e":"leukaemia","c":"肿瘤","d":12,"n":"英式 leukaemia"},"g97":{"z":"免疫缺陷病","e":"immunodeficiency","c":"疾病类","d":7,"n":"外部依据：Robbins 11e"},"g102":{"z":"骨髓移植","e":"bone marrow transplantation","c":"治疗","d":1,"n":"外部依据：Robbins 11e"},"g60":{"z":"梗死","e":"infarction","c":"病变","d":14,"n":"具体病灶用 infarct"},"g52":{"z":"血栓","e":"thrombus","c":"病变","d":16,"n":"复数 thrombi"},"g88":{"z":"超敏反应（变态反应）","e":"hypersensitivity","c":"概念","d":14,"n":"旧称 allergy 不作首选"},"g51":{"z":"血栓形成","e":"thrombosis","c":"过程","d":14,"n":""},"g74":{"z":"细胞因子","e":"cytokine","c":"介质","d":15,"n":"外部依据：Robbins 11e"},"g94":{"z":"免疫耐受","e":"immune tolerance","c":"概念","d":3,"n":"外部依据：Robbins 11e。注：大纲第五章「自身免疫耐受」为更窄概念，另译 self-tolerance（Muir 未定位，依免疫学通行用法），不与本条混用"},"g33":{"z":"再生","e":"regeneration","c":"过程","d":17,"n":""}};</script>
+</body>
+</html>

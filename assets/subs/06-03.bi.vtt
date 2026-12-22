@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+各位好，这一讲我们读一份肿瘤病理报告。
+Hello everyone, today we learn to read a tumor pathology report.
+
+00:00:05.000 --> 00:00:10.000
+报告上写着鳞状细胞癌，中分化，T2N1M0。
+It reads squamous cell carcinoma, moderately differentiated, T2N1M0.
+
+00:00:10.000 --> 00:00:15.000
+医生据此决定手术范围，也决定要不要化疗。
+On that basis the surgeon plans the operation and decides on chemotherapy.
+
+00:00:15.000 --> 00:00:20.000
+这些字母和数字，究竟各自意味着什么？
+What exactly does each letter and number mean?
+
+00:00:20.000 --> 00:00:25.000
+为什么良性的颅内肿瘤也能致命？
+Why can a benign intracranial tumor still be fatal?
+
+00:00:25.000 --> 00:00:30.000
+这一讲把分级、分期与良恶性鉴别一次讲清。
+This lecture covers grading, staging and the benign-malignant distinction.
+
+00:00:30.000 --> 00:00:35.000
+这一讲对应教材第六章第五到第七节。
+This lecture covers Chapter Six, Sections Five to Seven.
+
+00:00:35.000 --> 00:00:40.000
+内容包括分级、分期、对机体影响与良恶性鉴别。
+It spans grading, staging, effects on the host, and the benign-malignant distinction.
+
+00:00:40.000 --> 00:00:45.000
+两个学时，是临床病理评估的核心。
+Two credit hours, at the core of clinical-pathological assessment.
+
+00:00:45.000 --> 00:00:50.000
+前修内容是概念、形态、命名与生长扩散。
+Prerequisites are concept, morphology, nomenclature and growth spread.
+
+00:00:50.000 --> 00:00:55.000
+掌握层面有四块，第一是三级分级法。
+Four things to master; first, the three-tier grading system.
+
+00:00:55.000 --> 00:01:00.000
+第二是TNM分期系统的含义。
+Second, the meaning of the TNM staging system.
+
+00:01:00.000 --> 00:01:05.000
+第三是良恶性肿瘤的鉴别要点。
+Third, the key points distinguishing benign from malignant tumors.
+
+00:01:05.000 --> 00:01:10.000
+第四是交界性肿瘤的概念。
+Fourth, the concept of borderline tumors.
+
+00:01:10.000 --> 00:01:15.000
+熟悉层面是肿瘤对机体的影响。
+Be familiar with how tumors affect the host.
+
+00:01:15.000 --> 00:01:20.000
+包括压迫阻塞、恶病质、异位内分泌与副肿瘤综合征。
+Compression, obstruction, cachexia, ectopic endocrine and paraneoplastic syndromes.
+
+00:01:20.000 --> 00:01:25.000
+还有五年生存率这个常用指标。
+Also the five-year survival rate as a common indicator.
+
+00:01:25.000 --> 00:01:30.000
+了解层面是瘤样病变与AJCC分期手册。
+Understand tumor-like lesions and the AJCC staging manual.
+
+00:01:30.000 --> 00:01:35.000
+以及过度治疗带来的风险。
+And the risk of overtreatment.
+
+00:01:35.000 --> 00:01:40.000
+难点第一个，分级与分期的区别。
+First difficulty: the difference between grade and stage.
+
+00:01:40.000 --> 00:01:45.000
+一个是病理形态，一个是临床范围。
+One is pathologic morphology, the other clinical extent.
+
+00:01:45.000 --> 00:01:50.000
+第二个，ICD-O代码与分级一二三级不对等。
+Second: ICD-O codes are not equivalent to grades one to three.
+
+00:01:50.000 --> 00:01:55.000
+第三个，异位内分泌为什么属于副肿瘤综合征。
+Third: why ectopic endocrine syndrome counts as paraneoplastic.
+
+00:01:55.000 --> 00:02:00.000
+下面从一份真实的报告读起。
+Let us start from a real report.
+
+00:02:00.000 --> 00:02:05.000
+先看一份报告，患者拿到的是这样几行字。
+Start with a report: the patient receives these few lines.
+
+00:02:05.000 --> 00:02:10.000
+鳞状细胞癌，说明组织学类型来自上皮。
+Squamous cell carcinoma tells us the histologic type is epithelial.
+
+00:02:10.000 --> 00:02:15.000
+中分化，这是分级，描述恶性程度。
+Moderately differentiated is the grade, describing malignancy.
+
+00:02:15.000 --> 00:02:20.000
+T2N1M0，这是分期，描述生长范围与播散。
+T2N1M0 is the stage, describing extent and spread.
+
+00:02:20.000 --> 00:02:25.000
+三段信息合起来，才是一份完整的判定。
+Only the three together make a complete judgment.
+
+00:02:25.000 --> 00:02:30.000
+第一个追问，为什么良性肿瘤也能致死。
+First question: why can a benign tumor be fatal?
+
+00:02:30.000 --> 00:02:35.000
+颅内良性肿瘤压迫脑组织、阻塞脑室系统。
+A benign intracranial tumor compresses brain tissue and blocks the ventricles.
+
+00:02:35.000 --> 00:02:40.000
+颅内压增高，后果与恶性并无二致。
+Intracranial pressure rises, and the consequence matches a malignancy.
+
+00:02:40.000 --> 00:02:45.000
+第二个追问，为什么有的恶性却很少转移。
+Second question: why do some malignant tumors rarely metastasize?
+
+00:02:45.000 --> 00:02:50.000
+皮肤基底细胞癌侵袭破坏深层组织，却很少转移。
+Cutaneous basal cell carcinoma invades deeply yet seldom spreads.
+
+00:02:50.000 --> 00:02:55.000
+所以良恶性的判断，不能只靠是否转移这一条。
+So the distinction cannot rest on metastasis alone.
+
+00:02:55.000 --> 00:03:00.000
+第三个追问，为什么会有交界性肿瘤。
+Third question: why do borderline tumors exist?
+
+00:03:00.000 --> 00:03:05.000
+有些肿瘤的形态与行为介于良恶性之间。
+Some tumors sit between benign and malignant in form and behavior.
+
+00:03:05.000 --> 00:03:10.000
+既不能当良性放掉，也不能当恶性过度治疗。
+Neither dismiss them as benign nor overtreat them as malignant.
+
+00:03:10.000 --> 00:03:15.000
+这三个追问，构成本讲的三条主线。
+These three questions form the three threads of this lecture.
+
+00:03:15.000 --> 00:03:20.000
+先把形态翻译成分级，再把范围翻译成分期。
+First translate morphology into grade, then extent into stage.
+
+00:03:20.000 --> 00:03:25.000
+然后用九条要点做鉴别，最后看它对机体做了什么。
+Then apply nine criteria, and finally examine effects on the host.
+
+00:03:25.000 --> 00:03:30.000
+报告的价值，就在这里。
+That is where the value of a report lies.
+
+00:03:30.000 --> 00:03:35.000
+分级这个词，英文是grade，描述恶性程度。
+Grade describes the degree of malignancy.
+
+00:03:35.000 --> 00:03:40.000
+依据有三条：分化程度、异型性、核分裂象数目。
+It rests on three features: differentiation, atypia and mitotic count.
+
+00:03:40.000 --> 00:03:45.000
+分化越好，越接近正常组织，恶性程度越低。
+Better differentiation means closer to normal tissue and lower malignancy.
+
+00:03:45.000 --> 00:03:50.000
+常用的三级法这样划分。
+The common three-tier system works like this.
+
+00:03:50.000 --> 00:03:55.000
+一级是高分化，恶性程度低。
+Grade one is well differentiated, with low malignancy.
+
+00:03:55.000 --> 00:04:00.000
+二级是中分化，中度恶性。
+Grade two is moderately differentiated, intermediate.
+
+00:04:00.000 --> 00:04:05.000
+三级是低分化，恶性程度高。
+Grade three is poorly differentiated, highly malignant.
+
+00:04:05.000 --> 00:04:10.000
+有些肿瘤采用两级法，分低级别和高级别。
+Some tumors use a two-tier system of low and high grade.
+
+00:04:10.000 --> 00:04:15.000
+低级别分化较好，高级别分化较差。
+Low grade is better differentiated; high grade is worse.
+
+00:04:15.000 --> 00:04:20.000
+这里有一个必须提醒的细节。
+One detail must be flagged here.
+
+00:04:20.000 --> 00:04:25.000
+分级的一二三级，与ICD-O的代码不对等。
+Grades one to three are not equivalent to ICD-O codes.
+
+00:04:25.000 --> 00:04:30.000
+ICD-O的斜杠零到斜杠三，是生物学行为分类。
+The ICD-O slash zero to slash three classify biologic behavior.
+
+00:04:30.000 --> 00:04:35.000
+一个是形态学恶性程度，一个是行为归类。
+One is morphologic malignancy, the other a behavior category.
+
+00:04:35.000 --> 00:04:40.000
+考试常在这里设陷阱，一定要分清。
+Exams love to trap students exactly here.
+
+00:04:40.000 --> 00:04:45.000
+分级只回答一个问题：这个肿瘤有多凶。
+Grade answers only one question: how aggressive is this tumor?
+
+00:04:45.000 --> 00:04:50.000
+它不回答肿瘤扩散到了哪里。
+It does not say where the tumor has spread.
+
+00:04:50.000 --> 00:04:55.000
+那是分期的事，下一页再讲。
+That belongs to staging, our next topic.
+
+00:04:55.000 --> 00:05:00.000
+记住：分级看细胞，分期看范围。
+Remember: grade looks at cells, stage looks at extent.
+
+00:05:00.000 --> 00:05:05.000
+这一页用三组对照把容易混的概念分开。
+This page separates three easily confused pairs.
+
+00:05:05.000 --> 00:05:10.000
+第一组，分级与分期。
+Pair one: grade and stage.
+
+00:05:10.000 --> 00:05:15.000
+分级看分化、异型性与核分裂象，是病理形态。
+Grade reads differentiation, atypia and mitoses, a pathologic morphology.
+
+00:05:15.000 --> 00:05:20.000
+分期看原发灶、淋巴结与远处转移，是临床范围。
+Stage reads primary tumor, nodes and distant spread, a clinical extent.
+
+00:05:20.000 --> 00:05:25.000
+一个是细胞有多凶，一个是肿瘤跑到哪里。
+One asks how aggressive the cells are, the other where the tumor has gone.
+
+00:05:25.000 --> 00:05:30.000
+第二组，异位内分泌综合征与副肿瘤综合征。
+Pair two: ectopic endocrine syndrome and paraneoplastic syndrome.
+
+00:05:30.000 --> 00:05:35.000
+异位内分泌指非内分泌腺肿瘤产生激素。
+Ectopic endocrine means a non-endocrine tumor produces hormones.
+
+00:05:35.000 --> 00:05:40.000
+比如肺小细胞癌分泌ACTH，引起库欣综合征。
+Small cell lung cancer secreting ACTH causing Cushing syndrome is the example.
+
+00:05:40.000 --> 00:05:45.000
+它属于副肿瘤综合征的一种常见机制。
+It is one common mechanism of paraneoplastic syndrome.
+
+00:05:45.000 --> 00:05:50.000
+副肿瘤综合征的范围更广，还包括异常免疫反应。
+Paraneoplastic syndrome is broader and includes abnormal immune reactions.
+
+00:05:50.000 --> 00:05:55.000
+关键例外：内分泌腺肿瘤分泌固有激素不算。
+Key exception: native hormones from endocrine gland tumors do not count.
+
+00:05:55.000 --> 00:06:00.000
+垂体腺瘤分泌生长激素，不属于副肿瘤综合征。
+A pituitary adenoma secreting growth hormone is not paraneoplastic.
+
+00:06:00.000 --> 00:06:05.000
+第三组，交界性肿瘤与瘤样病变。
+Pair three: borderline tumors and tumor-like lesions.
+
+00:06:05.000 --> 00:06:10.000
+交界性肿瘤是真性肿瘤，只是行为介于两者之间。
+A borderline tumor is a true neoplasm with intermediate behavior.
+
+00:06:10.000 --> 00:06:15.000
+瘤样病变不是真性肿瘤，只是长得像肿瘤。
+A tumor-like lesion is not a true neoplasm, it only looks like one.
+
+00:06:15.000 --> 00:06:20.000
+结节性筋膜炎就是典型例子，容易被误诊为肉瘤。
+Nodular fasciitis is the classic trap, often misread as sarcoma.
+
+00:06:20.000 --> 00:06:25.000
+三组对照，把边界划清楚。
+Three pairs, three boundaries drawn clearly.
+
+00:06:25.000 --> 00:06:30.000
+下一页看分期的具体决策链。
+Next, the staging decision chain.
+
+00:06:30.000 --> 00:06:35.000
+分期用TNM三个字母，逐个评估再组合。
+Staging uses three letters, assessed one by one and then combined.
+
+00:06:35.000 --> 00:06:40.000
+T是原发灶，看大小、浸润深度与邻近受累。
+T is the primary tumor: size, invasion depth, adjacent involvement.
+
+00:06:40.000 --> 00:06:45.000
+随体积增大与受累增加，依次是T零到T四。
+As size and involvement grow, T runs from zero to four.
+
+00:06:45.000 --> 00:06:50.000
+Tis是一个特殊编码，代表原位癌。
+Tis is a special code meaning carcinoma in situ.
+
+00:06:50.000 --> 00:06:55.000
+N是区域淋巴结，N零表示未受累。
+N is regional nodes; N zero means uninvolved.
+
+00:06:55.000 --> 00:07:00.000
+随受累程度和范围增加，依次是N一到N三。
+With increasing extent, N runs from one to three.
+
+00:07:00.000 --> 00:07:05.000
+M是远处转移，通常是血行转移。
+M is distant metastasis, usually hematogenous.
+
+00:07:05.000 --> 00:07:10.000
+M零表示无远处转移，M一表示有。
+M zero means none, M one means present.
+
+00:07:10.000 --> 00:07:15.000
+三者组合，划出Stage零到四期。
+Combining the three yields Stage zero to four.
+
+00:07:15.000 --> 00:07:20.000
+以乳腺癌AJCC第八版为例，数字更好记。
+Breast cancer in AJCC edition eight gives memorable numbers.
+
+00:07:20.000 --> 00:07:25.000
+T一，肿瘤最大径不超过两厘米。
+T one: maximum diameter two centimeters or less.
+
+00:07:25.000 --> 00:07:30.000
+T二，大于两厘米到五厘米。
+T two: greater than two, up to five centimeters.
+
+00:07:30.000 --> 00:07:35.000
+T三，大于五厘米；T四，胸壁或皮肤粘连。
+T three: over five; T four: chest wall or skin adherence.
+
+00:07:35.000 --> 00:07:40.000
+N一，同侧腋窝一到三个淋巴结。
+N one: one to three ipsilateral axillary nodes.
+
+00:07:40.000 --> 00:07:45.000
+N二，四到九个；N三，十个以上或锁骨下锁骨上。
+N two: four to nine; N three: ten or more, or infraclavicular and supraclavicular.
+
+00:07:45.000 --> 00:07:50.000
+Stage零就是TisN零M零，原位癌。
+Stage zero is TisN0M0, carcinoma in situ.
+
+00:07:50.000 --> 00:07:55.000
+Stage四，任何T、任何N，只要M一。
+Stage four is any T, any N, as long as M one.
+
+00:07:55.000 --> 00:08:00.000
+这套编码，把范围变成了可比的语言。
+This code turns extent into a comparable language.
+
+00:08:00.000 --> 00:08:05.000
+良恶性鉴别，教材给了九条要点。
+The textbook lists nine points for the distinction.
+
+00:08:05.000 --> 00:08:10.000
+第一条看大体形态。
+First, gross appearance.
+
+00:08:10.000 --> 00:08:15.000
+良性边界较清楚，或包膜完整。
+Benign tumors are well circumscribed or fully encapsulated.
+
+00:08:15.000 --> 00:08:20.000
+恶性向周边浸润，缺乏包膜。
+Malignant ones infiltrate and lack a capsule.
+
+00:08:20.000 --> 00:08:25.000
+第二条看生长方式，良性膨胀性或外生性。
+Second, growth pattern: benign is expansile or exophytic.
+
+00:08:25.000 --> 00:08:30.000
+恶性是浸润性，也可以外生。
+Malignant is invasive, though it may also be exophytic.
+
+00:08:30.000 --> 00:08:35.000
+第三条看分化程度，良性分化好、异型性小。
+Third, differentiation: benign is well differentiated with little atypia.
+
+00:08:35.000 --> 00:08:40.000
+恶性有不同程度分化障碍，甚至未分化。
+Malignant shows variable differentiation, even undifferentiated.
+
+00:08:40.000 --> 00:08:45.000
+第四条看核分裂象，良性无或少。
+Fourth, mitoses: few or absent in benign tumors.
+
+00:08:45.000 --> 00:08:50.000
+恶性多，还可见病理性核分裂象。
+Many in malignant ones, including pathologic mitoses.
+
+00:08:50.000 --> 00:08:55.000
+第五条看生长速度，良性缓慢，恶性较快。
+Fifth, growth rate: slow versus rapid.
+
+00:08:55.000 --> 00:09:00.000
+第六条看继发改变，良性少见。
+Sixth, secondary changes: rare in benign tumors.
+
+00:09:00.000 --> 00:09:05.000
+恶性常见出血、坏死与溃疡形成。
+Common in malignant ones, with hemorrhage, necrosis and ulceration.
+
+00:09:05.000 --> 00:09:10.000
+第七条看转移，良性不转移，恶性可转移。
+Seventh, metastasis: absent versus present.
+
+00:09:10.000 --> 00:09:15.000
+第八条看复发，良性不复发或很少复发。
+Eighth, recurrence: absent or rare versus common.
+
+00:09:15.000 --> 00:09:20.000
+恶性容易复发，这是手术范围要扩大的原因。
+Recurrence is why malignant surgery needs wider margins.
+
+00:09:20.000 --> 00:09:25.000
+第九条看对机体的影响，良性较小。
+Ninth, effect on the host: minor in benign tumors.
+
+00:09:25.000 --> 00:09:30.000
+恶性破坏原发与转移部位，还可致恶病质。
+Major in malignant ones, destroying primary and metastatic sites, causing cachexia.
+
+00:09:30.000 --> 00:09:35.000
+这一页看肿瘤对机体做了什么。
+This page asks what a tumor does to the host.
+
+00:09:35.000 --> 00:09:40.000
+良性肿瘤分化成熟、生长缓慢，影响相对较小。
+Benign tumors are well differentiated and slow, so effects are modest.
+
+00:09:40.000 --> 00:09:45.000
+主要表现是局部压迫和阻塞。
+The main effect is local compression and obstruction.
+
+00:09:45.000 --> 00:09:50.000
+严重程度取决于发生部位和继发变化。
+Severity depends on site and secondary changes.
+
+00:09:50.000 --> 00:09:55.000
+突入肠腔的平滑肌瘤，可引起肠梗阻或肠套叠。
+A leiomyoma protruding into the bowel can cause obstruction or intussusception.
+
+00:09:55.000 --> 00:10:00.000
+颅内良性肿瘤压迫脑组织、阻塞脑室系统。
+An intracranial benign tumor compresses brain and blocks the ventricles.
+
+00:10:00.000 --> 00:10:05.000
+结果是颅内压增高，这一点必须记住。
+The result is raised intracranial pressure, a point to remember.
+
+00:10:05.000 --> 00:10:10.000
+内分泌腺良性肿瘤分泌过多激素也有后果。
+Endocrine adenomas can also act through excess hormone.
+
+00:10:10.000 --> 00:10:15.000
+垂体生长激素腺瘤，可致巨人症或肢端肥大症。
+A pituitary growth hormone adenoma causes gigantism or acromegaly.
+
+00:10:15.000 --> 00:10:20.000
+恶性肿瘤分化不成熟、生长迅速，影响严重。
+Malignant tumors are poorly differentiated and fast, with severe effects.
+
+00:10:20.000 --> 00:10:25.000
+除压迫阻塞外，易并发溃疡、出血、穿孔。
+Beyond compression they cause ulceration, bleeding and perforation.
+
+00:10:25.000 --> 00:10:30.000
+累及局部神经，引起顽固性疼痛。
+Nerve involvement brings intractable pain.
+
+00:10:30.000 --> 00:10:35.000
+肿瘤产物或合并感染，可以引起发热。
+Tumor products or infection may cause fever.
+
+00:10:35.000 --> 00:10:40.000
+晚期患者往往出现癌症性恶病质。
+Late-stage patients often develop cancer cachexia.
+
+00:10:40.000 --> 00:10:45.000
+表现为严重消瘦、贫血、厌食和全身衰弱。
+It presents as severe weight loss, anemia, anorexia and weakness.
+
+00:10:45.000 --> 00:10:50.000
+机制可能与肿瘤或机体反应产生的细胞因子有关。
+Cytokines from the tumor or host response are the likely mechanism.
+
+00:10:50.000 --> 00:10:55.000
+副肿瘤综合征可先于肿瘤数月甚至数年出现。
+Paraneoplastic syndrome may precede the tumor by months or years.
+
+00:10:55.000 --> 00:11:00.000
+它是早期预警信号，不要只当转移来解释。
+It is an early warning, not merely a metastasis to explain away.
+
+00:11:00.000 --> 00:11:05.000
+这一页把分级分期整理成一份报告的生成流程。
+This page turns grading and staging into a report-generation pathway.
+
+00:11:05.000 --> 00:11:10.000
+第一步取材，取得有代表性的肿瘤组织。
+Step one is sampling representative tumor tissue.
+
+00:11:10.000 --> 00:11:15.000
+第二步看分化程度与异型性，定下分级。
+Step two reads differentiation and atypia to assign a grade.
+
+00:11:15.000 --> 00:11:20.000
+同时判断组织学类型，比如鳞癌还是腺癌。
+At the same time the histologic type is set, such as squamous or glandular.
+
+00:11:20.000 --> 00:11:25.000
+第三步评估原发灶，大小、浸润深度与邻近受累。
+Step three assesses the primary: size, invasion depth, adjacent involvement.
+
+00:11:25.000 --> 00:11:30.000
+第四步评估区域淋巴结，必要时做前哨淋巴结活检。
+Step four assesses regional nodes, with sentinel biopsy when needed.
+
+00:11:30.000 --> 00:11:35.000
+第五步用影像评估远处转移，常规查肺与肝。
+Step five images distant spread, routinely lung and liver.
+
+00:11:35.000 --> 00:11:40.000
+第六步把TNM组合成分期，写入报告。
+Step six combines TNM into a stage written into the report.
+
+00:11:40.000 --> 00:11:45.000
+报告还要写清切缘、脉管侵犯与继发改变。
+The report also records margins, vascular invasion and secondary changes.
+
+00:11:45.000 --> 00:11:50.000
+这里有两条回路，第一条是形态疑难。
+Two loops exist; the first is diagnostic difficulty.
+
+00:11:50.000 --> 00:11:55.000
+形态不典型时，加做免疫组化或分子检测。
+Atypical morphology calls for immunohistochemistry or molecular tests.
+
+00:11:55.000 --> 00:12:00.000
+第二条回路是样本的代表性。
+The second loop is sample representativeness.
+
+00:12:00.000 --> 00:12:05.000
+组织太少或取材偏了，就要重新取材。
+Too little tissue or a biased sample means re-biopsy.
+
+00:12:05.000 --> 00:12:10.000
+原文强调，组织样本代表性等技术问题不可避免。
+The textbook stresses that sampling limits are unavoidable.
+
+00:12:10.000 --> 00:12:15.000
+所以近年提倡整合病理诊断。
+Hence the recent emphasis on integrated pathologic diagnosis.
+
+00:12:15.000 --> 00:12:20.000
+把组织病理与分子改变结合起来判断。
+It combines histopathology with molecular changes.
+
+00:12:20.000 --> 00:12:25.000
+分类、生物学行为与预后判断都更准确。
+Classification, biologic behavior and prognosis all become more accurate.
+
+00:12:25.000 --> 00:12:30.000
+但报告仍然要落到治疗：手术范围、化疗与随访。
+Yet the report must still land on treatment: surgery, chemotherapy, follow-up.
+
+00:12:30.000 --> 00:12:35.000
+最后梳理七个易错点，先给一条铁律。
+We close with seven pitfalls, starting from one iron rule.
+
+00:12:35.000 --> 00:12:40.000
+分级看形态，分期看范围，二者不能互换。
+Grade reads morphology, stage reads extent, and they never swap.
+
+00:12:40.000 --> 00:12:45.000
+第一个坑，把分级的一二三级当成ICD-O代码。
+Pitfall one: treating grades one to three as ICD-O codes.
+
+00:12:45.000 --> 00:12:50.000
+一个是形态学恶性程度，一个是生物学行为分类。
+One is morphologic malignancy, the other biologic behavior.
+
+00:12:50.000 --> 00:12:55.000
+第二个坑，认为恶性就一定转移。
+Pitfall two: assuming malignancy always metastasizes.
+
+00:12:55.000 --> 00:13:00.000
+基底细胞癌侵袭很深，却很少转移。
+Basal cell carcinoma invades deeply yet seldom spreads.
+
+00:13:00.000 --> 00:13:05.000
+第三个坑，把交界性肿瘤当良性放掉。
+Pitfall three: dismissing a borderline tumor as benign.
+
+00:13:05.000 --> 00:13:10.000
+它有复发与转移风险，需要长期随访。
+It carries recurrence and metastatic risk and needs long follow-up.
+
+00:13:10.000 --> 00:13:15.000
+第四个坑，把内分泌腺肿瘤的固有激素算作副肿瘤。
+Pitfall four: counting native hormones of endocrine tumors as paraneoplastic.
+
+00:13:15.000 --> 00:13:20.000
+垂体腺瘤分泌生长激素，不属于副肿瘤综合征。
+A pituitary adenoma secreting growth hormone is not paraneoplastic syndrome.
+
+00:13:20.000 --> 00:13:25.000
+第五个坑，把副肿瘤综合征当成转移灶。
+Pitfall five: mistaking paraneoplastic syndrome for a metastasis.
+
+00:13:25.000 --> 00:13:30.000
+盲目按转移治疗，会延误可逆的副肿瘤症状。
+Treating it as metastasis delays a reversible paraneoplastic condition.
+
+00:13:30.000 --> 00:13:35.000
+第六个坑，把瘤样病变当真性肿瘤切除。
+Pitfall six: resecting a tumor-like lesion as a true neoplasm.
+
+00:13:35.000 --> 00:13:40.000
+结节性筋膜炎生长快、核分裂活跃，最易误诊。
+Nodular fasciitis grows fast with active mitoses and is most often misread.
+
+00:13:40.000 --> 00:13:45.000
+第七个坑，忽视五年生存率与分级分期的关系。
+Pitfall seven: ignoring how survival relates to grade and stage.
+
+00:13:45.000 --> 00:13:50.000
+一般分级分期越高，五年生存率越低。
+Generally the higher the grade and stage, the lower the five-year survival.
+
+00:13:50.000 --> 00:13:55.000
+把这三条边界记住，报告就不会被读错。
+Hold these three boundaries and the report cannot be misread.
+
+00:13:55.000 --> 00:14:00.000
+解法：先定性质，再定分级，最后定分期。
+The fix: settle the nature, then the grade, then the stage.
+
+00:14:00.000 --> 00:14:05.000
+收束全讲，四条结论带走。
+Four conclusions close this lecture.
+
+00:14:05.000 --> 00:14:10.000
+第一，分级与分期是两把不同的尺子。
+First, grade and stage are two different rulers.
+
+00:14:10.000 --> 00:14:15.000
+分级按分化、异型性与核分裂象分一二三级。
+Grade uses differentiation, atypia and mitoses to assign one to three.
+
+00:14:15.000 --> 00:14:20.000
+分期按TNM评估生长范围和播散程度。
+Stage uses TNM to measure extent and spread.
+
+00:14:20.000 --> 00:14:25.000
+第二，良恶性鉴别有九条要点。
+Second, nine points separate benign from malignant tumors.
+
+00:14:25.000 --> 00:14:30.000
+但要点是一般规律，存在例外。
+But those points are general rules with exceptions.
+
+00:14:30.000 --> 00:14:35.000
+基底细胞癌是恶性，却很少转移。
+Basal cell carcinoma is malignant yet rarely metastasizes.
+
+00:14:35.000 --> 00:14:40.000
+第三，肿瘤对机体的影响差别很大。
+Third, effects on the host vary widely.
+
+00:14:40.000 --> 00:14:45.000
+良性以压迫阻塞为主，恶性还会出血、穿孔与恶病质。
+Benign tumors compress and obstruct; malignant ones also bleed, perforate and cause cachexia.
+
+00:14:45.000 --> 00:14:50.000
+副肿瘤综合征可先于肿瘤数月甚至数年出现。
+Paraneoplastic syndrome may precede the tumor by months or years.
+
+00:14:50.000 --> 00:14:55.000
+第四，交界性肿瘤与瘤样病变要分清。
+Fourth, borderline tumors and tumor-like lesions must be separated.
+
+00:14:55.000 --> 00:15:00.000
+前者是真性肿瘤，后者只是长得像。
+The former is a true neoplasm, the latter only resembles one.
+
+00:15:00.000 --> 00:15:05.000
+也要坦白两点局限。
+Two limitations must be admitted.
+
+00:15:05.000 --> 00:15:10.000
+组织样本的代表性有限，可能低估恶性程度。
+Sampling limits may underestimate malignancy.
+
+00:15:10.000 --> 00:15:15.000
+交界性肿瘤的恶性潜能，有些目前尚难确定。
+The malignant potential of some borderline tumors remains uncertain.
+
+00:15:15.000 --> 00:15:20.000
+本讲把形态翻译成了可执行的语言。
+This lecture translated morphology into an executable language.
+
+00:15:20.000 --> 00:15:25.000
+下一讲进入常见肿瘤举例，把这些规则落到病种。
+Next we turn to common tumor examples, grounding these rules in entities.
+
+00:15:25.000 --> 00:15:30.000
+感谢大家，这一讲到此结束。
+Thank you; this lecture ends here.
+
+00:15:30.000 --> 00:15:35.000
+简单回顾：分级看形态，分期看范围。
+A quick recap: grade reads morphology, stage reads extent.
+
+00:15:35.000 --> 00:15:40.000
+九条要点做鉴别，例外是基底细胞癌。
+Nine points separate benign from malignant, with basal cell carcinoma as the exception.
+
+00:15:40.000 --> 00:15:45.000
+副肿瘤综合征是预警，不是转移。
+Paraneoplastic syndrome is a warning, not a metastasis.
+
+00:15:45.000 --> 00:15:50.000
+课后建议把乳腺癌TNM的例子再默写一遍。
+After class, rewrite the breast cancer TNM example from memory.
+
+00:15:50.000 --> 00:15:55.000
+下一讲进入常见肿瘤举例，看鳞癌与骨肉瘤。
+Next lecture covers common tumors, from squamous carcinoma to osteosarcoma.
+
+00:15:55.000 --> 00:15:59.000
+谢谢大家，我们下节课见。
+Thank you, and see you next time.

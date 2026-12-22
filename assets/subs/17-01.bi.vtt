@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+各位好，这一讲我们进入传染病。
+Hello everyone, today we enter infectious diseases.
+
+00:00:05.000 --> 00:00:10.000
+从病原体怎么进人，讲到机体怎么回应。
+From how a pathogen enters to how the host responds.
+
+00:00:10.000 --> 00:00:15.000
+主线是三个环节：侵入、播散、反应。
+The thread is three links: entry, spread, response.
+
+00:00:15.000 --> 00:00:20.000
+具体疾病以结核病为核心样本。
+Tuberculosis is our core example.
+
+00:00:20.000 --> 00:00:25.000
+因为它把三种基本病变和两套肺结核框架都占全了。
+It covers three basic lesions and two pulmonary frameworks.
+
+00:00:25.000 --> 00:00:30.000
+我们从一位低热盗汗的年轻人开始。
+We start with a young man with fever and night sweats.
+
+00:00:30.000 --> 00:00:35.000
+各位好，这一讲我们谈传染病与结核病。
+Hello everyone, today we discuss infectious diseases and tuberculosis.
+
+00:00:35.000 --> 00:00:40.000
+传染病是病理学各论里很特殊的一块。
+Infectious disease is a distinctive part of systemic pathology.
+
+00:00:40.000 --> 00:00:45.000
+它的主角不是某个器官，而是病原体与机体。
+Its protagonists are the pathogen and the host, not a single organ.
+
+00:00:45.000 --> 00:00:50.000
+同一个病原，可以累及全身多个系统。
+One pathogen can involve many systems at once.
+
+00:00:50.000 --> 00:00:55.000
+所以我们先讲一般规律，再讲具体疾病。
+So we start with general rules, then move to the disease.
+
+00:00:55.000 --> 00:01:00.000
+一般规律有三件事：怎么进、怎么走、怎么反应。
+Three general questions: how it enters, how it spreads, how the host responds.
+
+00:01:00.000 --> 00:01:05.000
+具体疾病选了结核病，因为它最典型。
+We chose tuberculosis because it is the most complete model.
+
+00:01:05.000 --> 00:01:10.000
+结核病能同时展示渗出、增生、坏死三种病变。
+It shows exudative, proliferative and necrotic lesions together.
+
+00:01:10.000 --> 00:01:15.000
+也能同时展示原发与继发两套完全不同的框架。
+It also shows two entirely different frameworks, primary and secondary.
+
+00:01:15.000 --> 00:01:20.000
+学会结核，其他传染病就有了参照系。
+Once you know tuberculosis, other infections have a reference frame.
+
+00:01:20.000 --> 00:01:25.000
+这一讲的定位，是感染性疾病的核心一讲。
+This lecture is the core of the infectious disease section.
+
+00:01:25.000 --> 00:01:30.000
+它向上接微生物学和免疫学。
+It builds upward on microbiology and immunology.
+
+00:01:30.000 --> 00:01:35.000
+向下接呼吸科、感染科和影像科。
+It leads downward to respiratory, infectious disease and imaging.
+
+00:01:35.000 --> 00:01:40.000
+前修知识是炎症、肉芽肿和干酪样坏死。
+Prerequisites are inflammation, granuloma and caseous necrosis.
+
+00:01:40.000 --> 00:01:45.000
+如果这三点不牢，今天会听得吃力。
+If these three are shaky, today will be hard.
+
+00:01:45.000 --> 00:01:50.000
+重点有三个：结核结节、原发综合征、继发六型。
+Three key points: tubercle, primary complex, six secondary types.
+
+00:01:50.000 --> 00:01:55.000
+难点在免疫与变态反应为什么同时存在。
+The difficulty is why immunity and hypersensitivity coexist.
+
+00:01:55.000 --> 00:02:00.000
+我们从一位病人的两个月低热开始。
+We begin with a patient who had two months of fever.
+
+00:02:00.000 --> 00:02:05.000
+先看一个门诊场景。
+Let us start with an outpatient scene.
+
+00:02:05.000 --> 00:02:10.000
+二十二岁的大学生，低热两个月。
+A twenty-two-year-old student with low fever for two months.
+
+00:02:10.000 --> 00:02:15.000
+夜间盗汗，乏力，体重下降。
+Night sweats, fatigue, weight loss.
+
+00:02:15.000 --> 00:02:20.000
+咳嗽，偶尔痰里带血丝。
+Cough, sometimes blood-streaked sputum.
+
+00:02:20.000 --> 00:02:25.000
+他自己以为是肺炎。
+He assumed it was pneumonia.
+
+00:02:25.000 --> 00:02:30.000
+问医生：吃点抗生素能不能好。
+He asked whether antibiotics would cure it.
+
+00:02:30.000 --> 00:02:35.000
+答案是：不能。
+The answer is no.
+
+00:02:35.000 --> 00:02:40.000
+普通细菌性肺炎，抗生素几天就见效。
+Ordinary bacterial pneumonia responds within days.
+
+00:02:40.000 --> 00:02:45.000
+结核是慢性肉芽肿性炎，病程以月计。
+Tuberculosis is a chronic granulomatous inflammation, measured in months.
+
+00:02:45.000 --> 00:02:50.000
+胸片给了第一条线索。
+The chest film gave the first clue.
+
+00:02:50.000 --> 00:02:55.000
+右肺上叶尖段，云雾状阴影。
+A cloudy shadow at the apex of the right upper lobe.
+
+00:02:55.000 --> 00:03:00.000
+为什么偏偏是肺尖。
+Why the apex of all places?
+
+00:03:00.000 --> 00:03:05.000
+因为肺尖氧分压高，淋巴引流慢。
+Because apical oxygen tension is high and lymphatic drainage is slow.
+
+00:03:05.000 --> 00:03:10.000
+结核分枝杆菌是专性需氧菌，喜欢这里。
+Mycobacterium tuberculosis is an obligate aerobe and prefers this site.
+
+00:03:10.000 --> 00:03:15.000
+第二问：为什么病灶中央像奶酪。
+Second question: why does the center look like cheese?
+
+00:03:15.000 --> 00:03:20.000
+那是干酪样坏死，凝固性坏死的一种。
+That is caseous necrosis, a form of coagulative necrosis.
+
+00:03:20.000 --> 00:03:25.000
+第三问：为什么儿童和成人表现不同。
+Third question: why do children and adults differ?
+
+00:03:25.000 --> 00:03:30.000
+初次感染与再次感染，机体的反应完全不同。
+First infection and reinfection provoke entirely different responses.
+
+00:03:30.000 --> 00:03:35.000
+先把传染病的框架立起来。
+Let us build the framework of infectious disease.
+
+00:03:35.000 --> 00:03:40.000
+定义一句话：病原微生物经一定途径侵入机体。
+Definition: a pathogen enters the body through a route.
+
+00:03:40.000 --> 00:03:45.000
+在一定条件下，引起有传染性的疾病。
+Under certain conditions it causes a communicable disease.
+
+00:03:45.000 --> 00:03:50.000
+第一个环节是侵入途径。
+The first link is the route of entry.
+
+00:03:50.000 --> 00:03:55.000
+呼吸道，飞沫与尘埃，结核、流感、麻疹。
+Respiratory: droplets and dust, tuberculosis, influenza, measles.
+
+00:03:55.000 --> 00:04:00.000
+消化道，污染食物与饮水，伤寒、菌痢、甲肝。
+Digestive: contaminated food and water, typhoid, dysentery, hepatitis A.
+
+00:04:00.000 --> 00:04:05.000
+皮肤黏膜破损，钩体、出血热、乙脑。
+Broken skin and mucosa: leptospira, hemorrhagic fever, Japanese encephalitis.
+
+00:04:05.000 --> 00:04:10.000
+性传播，淋球菌、梅毒螺旋体、HIV。
+Sexual transmission: gonococcus, treponema, HIV.
+
+00:04:10.000 --> 00:04:15.000
+垂直传播，经胎盘、产道或哺乳。
+Vertical transmission: placenta, birth canal, breastfeeding.
+
+00:04:15.000 --> 00:04:20.000
+医源性，输血、注射、器官移植。
+Iatrogenic: transfusion, injection, transplantation.
+
+00:04:20.000 --> 00:04:25.000
+第二个环节是体内播散。
+The second link is spread within the body.
+
+00:04:25.000 --> 00:04:30.000
+局部定植，比如白喉在咽部形成假膜。
+Local colonization, such as the pharyngeal pseudomembrane of diphtheria.
+
+00:04:30.000 --> 00:04:35.000
+淋巴管与血行播散，引起菌血症、败血症。
+Lymphatic and hematogenous spread cause bacteremia and sepsis.
+
+00:04:35.000 --> 00:04:40.000
+神经播散，狂犬病沿周围神经上行。
+Neural spread: rabies climbs along peripheral nerves.
+
+00:04:40.000 --> 00:04:45.000
+直接蔓延，从原发灶向邻近组织扩散。
+Direct extension from the primary focus to adjacent tissue.
+
+00:04:45.000 --> 00:04:50.000
+第三个环节是机体的反应。
+The third link is the host response.
+
+00:04:50.000 --> 00:04:55.000
+直接损伤、毒素作用、免疫病理损伤。
+Direct injury, toxin effects, immunopathologic injury.
+
+00:04:55.000 --> 00:05:00.000
+免疫功能低下时，还会出现机会性感染。
+When immunity is low, opportunistic infection appears.
+
+00:05:00.000 --> 00:05:05.000
+结核病是一种特殊的肉芽肿性炎。
+Tuberculosis is a special granulomatous inflammation.
+
+00:05:05.000 --> 00:05:10.000
+基本病变有三种，取决于力量对比。
+There are three basic lesions, set by the balance of forces.
+
+00:05:10.000 --> 00:05:15.000
+第一种，以渗出为主。
+The first is predominantly exudative.
+
+00:05:15.000 --> 00:05:20.000
+见于早期，或免疫力低、菌量多时。
+It appears early, or when immunity is low and bacillary load high.
+
+00:05:20.000 --> 00:05:25.000
+浆液纤维素性炎，充血水肿，巨噬细胞浸润。
+Serofibrinous inflammation with congestion, edema and macrophages.
+
+00:05:25.000 --> 00:05:30.000
+好发于肺、浆膜、滑膜和脑膜。
+It favors lung, serosa, synovium and meninges.
+
+00:05:30.000 --> 00:05:35.000
+第二种，以增生为主，就是结核结节。
+The second is proliferative: the tubercle.
+
+00:05:35.000 --> 00:05:40.000
+中央是干酪样坏死，红染无结构。
+The center is caseous necrosis, eosinophilic and structureless.
+
+00:05:40.000 --> 00:05:45.000
+周围是上皮样细胞和朗汉斯巨细胞。
+Around it lie epithelioid cells and Langhans giant cells.
+
+00:05:45.000 --> 00:05:50.000
+上皮样细胞胞质丰富淡染，核平行排列。
+Epithelioid cells have pale abundant cytoplasm and oval nuclei.
+
+00:05:50.000 --> 00:05:55.000
+朗汉斯巨细胞多核，核排成马蹄形。
+Langhans cells are multinucleated with a horseshoe nuclear ring.
+
+00:05:55.000 --> 00:06:00.000
+外围是淋巴细胞和少量成纤维细胞。
+The periphery holds lymphocytes and a few fibroblasts.
+
+00:06:00.000 --> 00:06:05.000
+第三种，以坏死为主，干酪样坏死。
+The third is predominantly necrotic: caseous necrosis.
+
+00:06:05.000 --> 00:06:10.000
+淡黄色、均匀细腻，质地像奶酪。
+Pale yellow, uniform, fine, with a cheesy consistency.
+
+00:06:10.000 --> 00:06:15.000
+镜下红染无结构，看不见组织轮廓。
+Microscopically eosinophilic and amorphous, losing all architecture.
+
+00:06:15.000 --> 00:06:20.000
+坏死灶里含大量结核菌，是播散的菌库。
+It harbors enormous numbers of bacilli, a reservoir for spread.
+
+00:06:20.000 --> 00:06:25.000
+三种病变可以互相转化，不是三个病。
+The three lesions convert into one another; they are not three diseases.
+
+00:06:25.000 --> 00:06:30.000
+这句话，是理解后面所有分型的钥匙。
+This sentence is the key to every classification that follows.
+
+00:06:30.000 --> 00:06:35.000
+看这条链，结核结节是怎么长出来的。
+Follow this chain: how a tubercle grows.
+
+00:06:35.000 --> 00:06:40.000
+第一步，结核菌被肺泡巨噬细胞吞噬。
+First, alveolar macrophages engulf the bacilli.
+
+00:06:40.000 --> 00:06:45.000
+正常情况下，吞噬后应该被杀死。
+Normally, engulfment should kill them.
+
+00:06:45.000 --> 00:06:50.000
+但菌体表面的蜡质D和索状因子保护了它。
+But wax D and cord factor on the bacterial surface protect them.
+
+00:06:50.000 --> 00:06:55.000
+细菌不但没死，还在巨噬细胞里繁殖。
+The bacilli survive and multiply inside the macrophage.
+
+00:06:55.000 --> 00:07:00.000
+第二步，致敏的CD4阳性Th1细胞被激活。
+Second, sensitized CD4 Th1 cells are activated.
+
+00:07:00.000 --> 00:07:05.000
+释放IFN-γ、TNF、IL-2等细胞因子。
+They release IFN-gamma, TNF and IL-2.
+
+00:07:05.000 --> 00:07:10.000
+第三步，细胞因子募集更多巨噬细胞。
+Third, these cytokines recruit more macrophages.
+
+00:07:10.000 --> 00:07:15.000
+巨噬细胞被激活，杀菌能力增强。
+Activated macrophages kill bacilli more effectively.
+
+00:07:15.000 --> 00:07:20.000
+同时形态发生转化，变成上皮样细胞。
+They also transform morphologically into epithelioid cells.
+
+00:07:20.000 --> 00:07:25.000
+上皮样细胞融合，形成朗汉斯巨细胞。
+Epithelioid cells fuse into Langhans giant cells.
+
+00:07:25.000 --> 00:07:30.000
+第四步，病灶中央发生干酪样坏死。
+Fourth, caseous necrosis develops at the center.
+
+00:07:30.000 --> 00:07:35.000
+坏死来自强烈的Ⅳ型迟发型超敏反应。
+It comes from a strong type IV delayed hypersensitivity.
+
+00:07:35.000 --> 00:07:40.000
+于是结核结节成形，直径约零点一毫米。
+The tubercle is now formed, about zero point one millimeter across.
+
+00:07:40.000 --> 00:07:45.000
+几个结节融合，才肉眼可见，粟粒大小。
+Only fused nodules become visible, the size of millet seeds.
+
+00:07:45.000 --> 00:07:50.000
+红色虚线是两条回路。
+The red dashed lines are two feedback loops.
+
+00:07:50.000 --> 00:07:55.000
+免疫力强，病变停在增生，趋于愈合。
+Strong immunity halts the lesion at proliferation, favoring healing.
+
+00:07:55.000 --> 00:08:00.000
+变态反应强，坏死扩大，液化后形成空洞。
+Strong hypersensitivity enlarges necrosis, which liquefies into a cavity.
+
+00:08:00.000 --> 00:08:05.000
+肺结核占全部结核病的九成。
+Pulmonary tuberculosis accounts for ninety percent of all tuberculosis.
+
+00:08:05.000 --> 00:08:10.000
+按感染次序，分成原发与继发两类。
+By sequence of infection it divides into primary and secondary.
+
+00:08:10.000 --> 00:08:15.000
+这张表是本节最重要的对照。
+This table is the most important comparison in this section.
+
+00:08:15.000 --> 00:08:20.000
+第一行，感染次数。原发是第一次，继发是再次。
+Row one, infection: primary is first, secondary is reinfection.
+
+00:08:20.000 --> 00:08:25.000
+第二行，好发人群。原发是儿童，继发是成人。
+Row two, age: primary in children, secondary in adults.
+
+00:08:25.000 --> 00:08:30.000
+第三行，好发部位。原发在上叶下部或下叶上部。
+Row three, site: primary at the lower upper lobe or upper lower lobe.
+
+00:08:30.000 --> 00:08:35.000
+继发从肺尖下两到四厘米开始。
+Secondary begins two to four centimeters below the apex.
+
+00:08:35.000 --> 00:08:40.000
+为什么肺尖，前面已经解释过。
+Why the apex was explained earlier.
+
+00:08:40.000 --> 00:08:45.000
+第四行，机体反应性。
+Row four, host reactivity.
+
+00:08:45.000 --> 00:08:50.000
+原发无免疫力，病变容易播散。
+Primary has no immunity, so lesions spread easily.
+
+00:08:50.000 --> 00:08:55.000
+继发已有免疫力和变态反应，病程迁延。
+Secondary has immunity and hypersensitivity, so the course drags on.
+
+00:08:55.000 --> 00:09:00.000
+第五行，病变特点。原发是原发综合征。
+Row five, lesion pattern: primary shows the primary complex.
+
+00:09:00.000 --> 00:09:05.000
+继发病变多样，时好时坏，反复发作。
+Secondary is polymorphic, fluctuating and relapsing.
+
+00:09:05.000 --> 00:09:10.000
+第六行，播散方式。原发以淋巴管和血道为主。
+Row six, spread: primary by lymphatics and blood.
+
+00:09:10.000 --> 00:09:15.000
+继发以支气管播散为主。
+Secondary mainly by the bronchi.
+
+00:09:15.000 --> 00:09:20.000
+第七行，肺门淋巴结。原发明显肿大。
+Row seven, hilar nodes: markedly enlarged in primary.
+
+00:09:20.000 --> 00:09:25.000
+继发一般不肿大。
+Usually not enlarged in secondary.
+
+00:09:25.000 --> 00:09:30.000
+七行对照，是考试里最爱出的一道题。
+These seven rows are a favorite examination question.
+
+00:09:30.000 --> 00:09:35.000
+继发性肺结核分六型，按病程排列。
+Secondary pulmonary tuberculosis has six types, ordered by course.
+
+00:09:35.000 --> 00:09:40.000
+第一型，局灶型，继发的早期病变。
+Type one, focal: the earliest secondary lesion.
+
+00:09:40.000 --> 00:09:45.000
+肺尖下，直径零点五到一厘米，以增生为主。
+Below the apex, zero point five to one centimeter, proliferative.
+
+00:09:45.000 --> 00:09:50.000
+多无症状，属非活动性，可纤维化钙化。
+Usually silent and inactive, may fibrose and calcify.
+
+00:09:50.000 --> 00:09:55.000
+第二型，浸润型，临床最常见的活动性结核。
+Type two, infiltrative: the commonest active form in practice.
+
+00:09:55.000 --> 00:10:00.000
+锁骨下区，以渗出为主，X线呈云絮状。
+Subclavicular, exudative, with a cloudy shadow on X-ray.
+
+00:10:00.000 --> 00:10:05.000
+低热、盗汗、咳嗽、咯血，都出在这一型。
+Low fever, night sweats, cough and hemoptysis belong here.
+
+00:10:05.000 --> 00:10:10.000
+第三型，慢性纤维空洞型，成人慢性肺结核常见。
+Type three, chronic fibro-cavitary: common in adults.
+
+00:10:10.000 --> 00:10:15.000
+厚壁空洞，洞壁分三层。
+A thick-walled cavity whose wall has three layers.
+
+00:10:15.000 --> 00:10:20.000
+内层干酪样坏死，含大量结核菌。
+Inner caseous necrosis laden with bacilli.
+
+00:10:20.000 --> 00:10:25.000
+中层结核性肉芽组织，外层纤维结缔组织。
+Middle tuberculous granulation tissue, outer fibrous tissue.
+
+00:10:25.000 --> 00:10:30.000
+空洞与支气管相通，是开放性肺结核的传染源。
+It communicates with bronchi, making open tuberculosis infectious.
+
+00:10:30.000 --> 00:10:35.000
+肉芽组织侵蚀大血管，可以大咯血。
+Granulation tissue erodes large vessels and causes massive hemoptysis.
+
+00:10:35.000 --> 00:10:40.000
+广泛纤维化，最终引起肺源性心脏病。
+Extensive fibrosis eventually causes cor pulmonale.
+
+00:10:40.000 --> 00:10:45.000
+第四型干酪样肺炎，第五型结核球。
+Type four is caseous pneumonia, type five a tuberculoma.
+
+00:10:45.000 --> 00:10:50.000
+结核球两到五厘米，纤维包裹，需与肺癌鉴别。
+A tuberculoma is two to five centimeters, encapsulated, mimicking cancer.
+
+00:10:50.000 --> 00:10:55.000
+第六型结核性胸膜炎，分湿性与干性。
+Type six is tuberculous pleuritis, wet or dry.
+
+00:10:55.000 --> 00:11:00.000
+湿性渗出积液，干性增厚粘连。
+Wet gives effusion, dry gives thickening and adhesion.
+
+00:11:00.000 --> 00:11:05.000
+诊断链从临床线索开始。
+The diagnostic chain begins with clinical clues.
+
+00:11:05.000 --> 00:11:10.000
+低热、盗汗、消瘦、咳嗽超过两周。
+Low fever, night sweats, weight loss, cough over two weeks.
+
+00:11:10.000 --> 00:11:15.000
+痰中带血，是第一道警示。
+Blood-streaked sputum is the first warning.
+
+00:11:15.000 --> 00:11:20.000
+第二步，胸片或CT定位。
+Step two, localize on chest film or CT.
+
+00:11:20.000 --> 00:11:25.000
+看肺尖、锁骨下、上叶下部近胸膜。
+Look at apex, subclavicular zone, lower upper lobe near the pleura.
+
+00:11:25.000 --> 00:11:30.000
+第三步，痰涂片抗酸染色。
+Step three, sputum smear with acid-fast staining.
+
+00:11:30.000 --> 00:11:35.000
+抗酸阳性只是提示，还要培养确认。
+A positive smear only suggests; culture confirms.
+
+00:11:35.000 --> 00:11:40.000
+培养同时能做药敏，指导方案。
+Culture also gives drug sensitivity and guides the regimen.
+
+00:11:40.000 --> 00:11:45.000
+第四步，必要时支气管镜或活检。
+Step four, bronchoscopy or biopsy when needed.
+
+00:11:45.000 --> 00:11:50.000
+取到组织，才有形态学证据。
+Only tissue provides morphologic evidence.
+
+00:11:50.000 --> 00:11:55.000
+镜下看到肉芽肿伴干酪样坏死，方向就定了。
+Granuloma with caseous necrosis sets the direction.
+
+00:11:55.000 --> 00:12:00.000
+抗酸染色找到病原体，诊断收口。
+Acid-fast staining identifies the organism and closes the case.
+
+00:12:00.000 --> 00:12:05.000
+分子检测补上菌种与耐药信息。
+Molecular tests add species and resistance information.
+
+00:12:05.000 --> 00:12:10.000
+第五步，分型与活动性判断。
+Step five, define type and activity.
+
+00:12:10.000 --> 00:12:15.000
+决定是抗结核治疗、手术还是引流。
+This decides chemotherapy, surgery or drainage.
+
+00:12:15.000 --> 00:12:20.000
+红色虚线是回路。
+The red dashed line is a loop.
+
+00:12:20.000 --> 00:12:25.000
+涂片阴性但影像典型，不能就此排除。
+A negative smear with typical imaging does not exclude disease.
+
+00:12:25.000 --> 00:12:30.000
+要补取材、补培养，或者诊断性治疗。
+Repeat sampling, repeat culture, or give a diagnostic trial.
+
+00:12:30.000 --> 00:12:35.000
+八个容易混的点。
+Eight easily confused points.
+
+00:12:35.000 --> 00:12:40.000
+第一，结核结节不等于所有肉芽肿。
+First, a tubercle is not just any granuloma.
+
+00:12:40.000 --> 00:12:45.000
+结核结节中央必有干酪样坏死。
+A tubercle always has central caseous necrosis.
+
+00:12:45.000 --> 00:12:50.000
+结节病的肉芽肿是非干酪性的，这是分水岭。
+Sarcoid granulomas are non-caseating; that is the watershed.
+
+00:12:50.000 --> 00:12:55.000
+第二，原发与继发的部位记反。
+Second, mixing up the sites of primary and secondary disease.
+
+00:12:55.000 --> 00:13:00.000
+原发在上叶下部或下叶上部近胸膜。
+Primary sits at the lower upper lobe or upper lower lobe near the pleura.
+
+00:13:00.000 --> 00:13:05.000
+继发从肺尖开始。
+Secondary starts at the apex.
+
+00:13:05.000 --> 00:13:10.000
+第三，播散途径记混。
+Third, mixing up the routes of spread.
+
+00:13:10.000 --> 00:13:15.000
+原发淋巴管和血道，继发支气管。
+Primary uses lymphatics and blood, secondary uses bronchi.
+
+00:13:15.000 --> 00:13:20.000
+第四，肺门淋巴结。原发肿大，继发不肿大。
+Fourth, hilar nodes: enlarged in primary, not in secondary.
+
+00:13:20.000 --> 00:13:25.000
+第五，以为钙化就是痊愈。
+Fifth, assuming calcification means cure.
+
+00:13:25.000 --> 00:13:30.000
+钙化灶内可残留活菌，抵抗力下降会复发。
+Viable bacilli persist in calcified foci and can reactivate.
+
+00:13:30.000 --> 00:13:35.000
+第六，空洞只答厚壁。
+Sixth, describing a cavity as merely thick-walled.
+
+00:13:35.000 --> 00:13:40.000
+要答出三层：坏死、肉芽组织、纤维层。
+Give three layers: necrosis, granulation tissue, fibrous tissue.
+
+00:13:40.000 --> 00:13:45.000
+第七，把结核球直接当肺癌。
+Seventh, calling a tuberculoma lung cancer outright.
+
+00:13:45.000 --> 00:13:50.000
+它有纤维包裹、境界分明，但影像确需鉴别。
+It is encapsulated and well defined, but imaging still needs exclusion.
+
+00:13:50.000 --> 00:13:55.000
+第八，把冷脓肿当普通脓肿。
+Eighth, treating a cold abscess as an ordinary abscess.
+
+00:13:55.000 --> 00:14:00.000
+没有红热痛，是干酪样坏死液化形成的。
+It lacks redness, heat and pain; it comes from liquefied caseation.
+
+00:14:00.000 --> 00:14:05.000
+收个尾，四条结论。
+Let me close with four conclusions.
+
+00:14:05.000 --> 00:14:10.000
+第一，传染病看三个环节。
+First, infectious disease has three links.
+
+00:14:10.000 --> 00:14:15.000
+侵入途径、体内播散、机体反应。
+Route of entry, spread within the body, host response.
+
+00:14:15.000 --> 00:14:20.000
+病理学的落点，是第三个环节的形态。
+Pathology lands on the morphology of the third link.
+
+00:14:20.000 --> 00:14:25.000
+第二，结核病的三种基本病变。
+Second, tuberculosis has three basic lesions.
+
+00:14:25.000 --> 00:14:30.000
+渗出、增生、坏死，可以互相转化。
+Exudation, proliferation, necrosis, all interconvertible.
+
+00:14:30.000 --> 00:14:35.000
+结核结节是诊断结核的形态学依据。
+The tubercle is the morphologic anchor for diagnosis.
+
+00:14:35.000 --> 00:14:40.000
+第三，肺结核分原发与继发两套框架。
+Third, pulmonary tuberculosis has two frameworks.
+
+00:14:40.000 --> 00:14:45.000
+原发是儿童、原发综合征、淋巴与血道播散。
+Primary: children, primary complex, lymphatic and blood spread.
+
+00:14:45.000 --> 00:14:50.000
+继发是成人、肺尖起始、支气管播散。
+Secondary: adults, apical onset, bronchial spread.
+
+00:14:50.000 --> 00:14:55.000
+继发六型里，浸润型最常见活动性。
+Of the six secondary types, infiltrative is the commonest active one.
+
+00:14:55.000 --> 00:15:00.000
+慢性纤维空洞型是重要传染源。
+Chronic fibro-cavitary disease is a major source of infection.
+
+00:15:00.000 --> 00:15:05.000
+第四，诊断靠线索、影像、病原与病理。
+Fourth, diagnosis rests on clues, imaging, organism and pathology.
+
+00:15:05.000 --> 00:15:10.000
+涂片阴性不能排除，要补培养和取材。
+A negative smear does not exclude; repeat culture and sampling.
+
+00:15:10.000 --> 00:15:15.000
+也要承认局限。
+Limitations must also be admitted.
+
+00:15:15.000 --> 00:15:20.000
+抗酸染色敏感性有限，早期病变可能不典型。
+Acid-fast staining is insensitive and early lesions may be atypical.
+
+00:15:20.000 --> 00:15:25.000
+耐药结核的治疗，必须依靠药敏结果。
+Drug-resistant tuberculosis must be managed on sensitivity results.
+
+00:15:25.000 --> 00:15:30.000
+下一讲从伤寒的肠道四期病变开始。
+Next lecture starts with the four intestinal stages of typhoid.
+
+00:15:30.000 --> 00:15:35.000
+最后用一句话收住这一讲。
+Let me close with one sentence.
+
+00:15:35.000 --> 00:15:40.000
+结核病是慢性肉芽肿性炎，核心是结节与干酪样坏死。
+Tuberculosis is chronic granulomatous inflammation, built on tubercles and caseation.
+
+00:15:40.000 --> 00:15:45.000
+原发看综合征，继发看肺尖与六型。
+Primary means complex; secondary means apex and six types.
+
+00:15:45.000 --> 00:15:50.000
+判断顺序永远是先定反应、再定类型。
+Always define the response first, then the type.
+
+00:15:50.000 --> 00:15:55.000
+这套顺序，下一讲还会再用一次。
+The same order will serve you in the next lecture.
+
+00:15:55.000 --> 00:15:59.000
+谢谢大家，我们下一讲见。
+Thank you, see you next time.

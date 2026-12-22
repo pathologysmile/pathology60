@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识图谱 · 病理学 60 讲</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+:root{--hg:#2f3a38}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}
+.g-top{display:flex;align-items:center;gap:16px;padding:12px 22px;border-bottom:1px solid var(--line);background:var(--paper-2)}
+.g-top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif)}
+.g-top .mark{width:26px;height:26px;display:grid;place-items:center;background:var(--accent);color:#f8f5ee;font-size:15px;border-radius:2px}
+.g-top h1{font-size:15px;margin:0;font-weight:600;letter-spacing:.04em}
+.g-top .sp{flex:1}
+.g-top a{font-size:12.5px;color:var(--muted);padding:5px 9px;border:1px solid transparent}
+.g-top a:hover{color:var(--accent);border-color:var(--line)}
+.g-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 22px;border-bottom:1px solid var(--line-2);background:var(--paper-2);position:sticky;top:0;z-index:9}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:6px 12px;font-size:12.5px;color:var(--muted);cursor:pointer}
+.seg button.on{background:var(--accent);color:#f8f5ee}
+select,input[type=search]{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:2px}
+input[type=search]{width:170px}
+.tg{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--muted);cursor:pointer;user-select:none}
+.tg input{accent-color:var(--accent)}
+.g-bar .sp{flex:1}
+.g-btn{border:1px solid var(--line);background:var(--paper-2);color:var(--ink);padding:6px 11px;font-size:12.5px;cursor:pointer;border-radius:2px}
+.g-btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{position:relative;height:calc(100vh - 108px);min-height:540px;overflow:hidden}
+#svg{width:100%;height:100%;display:block;cursor:grab}
+#svg.drag{cursor:grabbing}
+.lk{stroke:#c9c0ad;stroke-linecap:round}
+.lk.co{stroke-opacity:.55}
+.lk.mi{stroke-opacity:.4;stroke-dasharray:3 4}
+.lk.child{stroke-opacity:.3;stroke-dasharray:1 5}
+.lk.co-x,.lk.child-x{stroke-opacity:.06}
+.lk.lc{stroke-opacity:.3}
+.nd{cursor:pointer}
+.nd .sh{stroke:#fffdf9;stroke-width:1.2}
+.nd text{font-size:11px;fill:var(--ink-2);paint-order:stroke;stroke:#f8f5ee;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.nd.hide text{display:none}
+.nd.dim{opacity:.22}
+.nd.on text{font-weight:600;fill:var(--ink)}
+.nd.on .sh{stroke:var(--accent);stroke-width:2}
+.nd.ring .sh{stroke:var(--warm);stroke-width:2.4}
+#svg.focus .lk{stroke-opacity:.12}
+#svg.focus .lk.on{stroke-opacity:.9;stroke:var(--accent)}
+.tip{position:fixed;z-index:20;display:none;max-width:280px;padding:10px 12px;background:#fbf8f1;border:1px solid var(--line);border-radius:3px;box-shadow:0 12px 30px -14px rgba(0,0,0,.4);font-size:12px;line-height:1.6;pointer-events:none}
+.tip b{font-family:var(--serif);font-size:14px;display:block}
+.tip .en{color:var(--muted);font-size:11.5px}
+.tip .mt{color:var(--accent);font-size:11px;margin-top:3px}
+.info{position:absolute;right:14px;top:14px;width:250px;max-height:calc(100% - 28px);overflow:auto;display:none;padding:14px 16px;background:rgba(251,249,243,.97);border:1px solid var(--line);border-radius:3px;box-shadow:0 14px 40px -22px rgba(0,0,0,.45);font-size:12.5px;line-height:1.7}
+.info h3{margin:0 0 2px;font-family:var(--serif);font-size:16px}
+.info .en{color:var(--muted);font-size:12px;margin-bottom:6px}
+.info .mt{color:var(--accent);font-size:11.5px;margin-bottom:10px}
+.info .nb{font-size:11px;letter-spacing:.1em;color:var(--muted);margin:10px 0 4px}
+.info a{display:block;padding:3px 0;color:var(--ink-2);border-bottom:1px dashed var(--line-2);font-size:12px}
+.info a:hover{color:var(--accent)}
+.info .close{position:absolute;right:10px;top:8px;cursor:pointer;color:var(--muted);font-size:14px}
+.legend{position:absolute;left:14px;bottom:14px;display:flex;gap:12px;flex-wrap:wrap;max-width:60%;padding:8px 10px;background:rgba(251,249,243,.9);border:1px solid var(--line-2);border-radius:3px;font-size:11.5px;color:var(--muted)}
+.legend i{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:4px}
+.note{margin:0;padding:9px 22px;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line-2);background:var(--paper-2)}
+@media(max-width:760px){.wrap{height:calc(100vh - 150px)}.info{display:none!important}}
+</style>
+</head>
+<body>
+<header class="g-top">
+  <span class="mark">病</span>
+  <div><h1>术语知识图谱</h1></div>
+  <span class="sp"></span>
+  <a href="index.html">总览</a>
+  <a href="glossary.html">术语表</a>
+  <a href="chapters.html">章节目录</a>
+  <a href="quiz.html">刷题</a>
+</header>
+
+<div class="g-bar">
+  <div class="seg" id="viewSeg">
+    <button data-view="chapter" class="on">本章</button>
+    <button data-view="all">全图</button>
+  </div>
+  <select id="chSel" aria-label="选择章节"></select>
+  <label class="tg"><input type="checkbox" id="tCo" checked>术语共现</label>
+  <label class="tg"><input type="checkbox" id="tMi" checked>讲次归属</label>
+  <label class="tg"><input type="checkbox" id="tCh">上下位（候选）</label>
+  <label class="tg" id="tAllWrap"><input type="checkbox" id="tAll">全术语（368）</label>
+  <span class="sp"></span>
+  <button class="g-btn" id="langBtn">EN</button>
+  <input type="search" id="q" placeholder="搜术语 / 英文…" aria-label="搜索术语">
+  <button class="g-btn" id="fitBtn">重置视图</button>
+</div>
+
+<div class="wrap">
+  <svg id="svg" aria-label="术语关系图"></svg>
+  <div class="tip" id="tip"></div>
+  <aside class="info" id="info"><span class="close" id="infoClose">✕</span><div id="infoBody"></div></aside>
+  <div class="legend" id="legend"></div>
+</div>
+<p class="note">节点大小＝正文命中次数；颜色＝术语类别；方块＝讲次。术语—讲次为虚线，术语共现为实线。全图默认只画高频术语（正文命中 ≥30，137 条），勾选「全术语」可看 368 条全量；数据由 <code>web/_build/kg.py</code> 从 kg.json 导出，离线渲染、不请求后端。</p>
+
+<script src="assets/kg-graph.js"></script>
+<script>
+(function () {
+  "use strict";
+  var D = window.KG_G;
+  if (!D) return;
+  var $ = function (s) { return document.querySelector(s); };
+  var svg = $("#svg"), stage = $(".wrap");
+  var NS = "http://www.w3.org/2000/svg";
+
+  // ---------- 数据索引
+  var T = {}, L = {}, C = {};
+  D.terms.forEach(function (t) {
+    T[t[0]] = { id: t[0], zh: t[1], en: t[2], cat: t[3] || "", ch: t[4],
+                df: t[5], hits: t[6], kind: "term" };
+  });
+  D.lectures.forEach(function (l) {
+    L[l[0]] = { id: l[0], zh: l[1], ch: l[2], no: l[3], kind: "lecture", hits: 0 };
+  });
+  D.chapters.forEach(function (c) {
+    C[c[0]] = { id: c[0], zh: c[1], kind: "chapter", hits: 0 };
+  });
+
+  var CAT = {
+    "疾病": "#9c5241", "疾病类": "#9c5241",
+    "病变": "#8a7150", "病变类": "#8a7150",
+    "肿瘤": "#7b4a63", "肿瘤类": "#7b4a63",
+    "技术": "#4a6572",
+    "学科": "#2f3a38", "概念": "#2f3a38", "学科分支": "#2f3a38",
+    "过程": "#5a6b3a", "微生物": "#5a6b3a"
+  };
+  function colorOf(t) {
+    if (t.kind === "lecture") return "#232b2a";
+    if (t.kind === "chapter") return "#f0ece2";
+    return CAT[t.cat] || "#7c8481";
+  }
+
+  var state = { all: false, view: "chapter", ch: D.chapters.length ? D.chapters[1][0] : "c01",
+                lang: "zh", co: true, mi: true, child: false, q: "" };
+
+  // ---------- 选章下拉
+  var chSel = $("#chSel");
+  D.chapters.forEach(function (c) {
+    var o = document.createElement("option");
+    o.value = c[0]; o.textContent = c[0].replace("c", "第 ") + " 章 · " + c[1];
+    chSel.appendChild(o);
+  });
+  chSel.value = state.ch;
+
+  // ---------- 构图
+  var nodes = [], links = [], nodeBy = {};
+  function build() {
+    nodes = []; links = []; nodeBy = {};
+    var add = function (n) { if (!nodeBy[n.id]) { nodeBy[n.id] = n; n.deg = 0; nodes.push(n); } };
+    if (state.view === "chapter") {
+      Object.keys(T).forEach(function (k) {
+        if (T[k].ch === state.ch) add(Object.assign({}, T[k]));
+      });
+      Object.keys(L).forEach(function (k) {
+        if (L[k].ch === state.ch) add(Object.assign({}, L[k]));
+      });
+    } else {
+      Object.keys(T).forEach(function (k) {
+        if (!state.all && (T[k].hits || 0) < 30) return;
+        add(Object.assign({}, T[k]));
+      });
+      Object.keys(C).forEach(function (k) { add(Object.assign({}, C[k])); });
+    }
+    var nid = new Set(nodes.map(function (n) { return n.id; }));
+    var push = function (a, b, type, w) {
+      if (!nid.has(a) || !nid.has(b)) return;
+      links.push({ s: a, t: b, type: type, w: w || 1 });
+      nodeBy[a].deg++; nodeBy[b].deg++;
+    };
+    if (state.co) D.co.forEach(function (e) { push(e[0], e[1], "co", e[2]); });
+    if (state.mi && state.view === "chapter") {
+      D.mi.forEach(function (e) { push(e[0], e[1], "mi", e[2]); });
+    }
+    if (state.child) D.child.forEach(function (e) { push(e[0], e[1], "child", 1); });
+  }
+
+  // ---------- 力导向
+  var GRAV_C = 0.075, KREP_C = 1100, KSPR_C = 0.02;
+
+  function layout(W, H) {
+    if (state.view === "all") return layoutAll(W, H);
+    return layoutChapter(W, H);
+  }
+
+  function layoutChapter(W, H) {
+    var n = nodes.length, cx = W / 2, cy = H / 2;
+    nodes.forEach(function (d, i) {
+      var a = (i / n) * Math.PI * 2;
+      var kx = d.kind === "lecture" ? 0.92 : 0.55, ky = d.kind === "lecture" ? 0.86 : 0.5;
+      d.x = cx + Math.cos(a) * W * 0.34 * kx + (Math.random() - 0.5) * 30;
+      d.y = cy + Math.sin(a) * H * 0.30 * ky + (Math.random() - 0.5) * 30;
+      d.vx = 0; d.vy = 0;
+    });
+    var KREP = 12000, GX = 0.004, GY = 0.013, KSPR = 0.02;
+    var linkLen = { co: 46, mi: 64, child: 38 };
+    for (var it = 0; it < 340; it++) {
+      var alpha = 1 - it / 340;
+      for (var i = 0; i < n; i++) {
+        var a = nodes[i];
+        for (var j = i + 1; j < n; j++) {
+          var b = nodes[j];
+          var dx = a.x - b.x, dy = a.y - b.y;
+          var d2 = dx * dx + dy * dy;
+          if (d2 < 1e-4) { dx = 1; dy = 1; d2 = 2; }
+          if (d2 > 640000) continue;
+          var f = KREP / d2 * alpha, d = Math.sqrt(d2);
+          dx /= d; dy /= d;
+          a.vx += dx * f; a.vy += dy * f;
+          b.vx -= dx * f; b.vy -= dy * f;
+        }
+      }
+      links.forEach(function (l) {
+        var a = nodeBy[l.s], b = nodeBy[l.t];
+        if (!a || !b) return;
+        var dx = b.x - a.x, dy = b.y - a.y;
+        var d = Math.sqrt(dx * dx + dy * dy) || 0.01;
+        var L0 = linkLen[l.type] || 50;
+        var f = (d - L0) * KSPR * alpha;
+        a.vx += dx / d * f; a.vy += dy / d * f;
+        b.vx -= dx / d * f; b.vy -= dy / d * f;
+      });
+      nodes.forEach(function (d) {
+        d.vx += (cx - d.x) * GX * alpha;
+        d.vy += (cy - d.y) * GY * alpha;
+        d.vx *= 0.86; d.vy *= 0.86;
+        d.x += Math.max(-8, Math.min(8, d.vx));
+        d.y += Math.max(-8, Math.min(8, d.vy));
+        d.x = Math.max(20, Math.min(W - 20, d.x));
+        d.y = Math.max(20, Math.min(H - 20, d.y));
+      });
+    }
+  }
+
+  // 全图：按章成簇，仅簇内施力，避免全局坍缩与边缘堆积
+  function layoutAll(W, H) {
+    var cx = W / 2, cy = H / 2;
+    var order = D.chapters.map(function (c) { return c[0]; });
+    var cpos = {};
+    order.forEach(function (cid, i) {
+      var phi = i * 2.3999632, rr = Math.sqrt((i + 0.55) / order.length);
+      cpos[cid] = { x: cx + Math.cos(phi) * W * 0.44 * rr, y: cy + Math.sin(phi) * H * 0.42 * rr };
+      var cn = nodeBy[cid];
+      if (cn) { cn.x = cpos[cid].x; cn.y = cpos[cid].y; cn.vx = 0; cn.vy = 0; }
+    });
+    var byCh = {};
+    order.forEach(function (cid) {
+      var arr = nodes.filter(function (d) { return d.kind === "term" && d.ch === cid; });
+      byCh[cid] = arr;
+      var r0 = Math.max(44, 26 + Math.min(arr.length, 34) * 0.95);
+      arr.forEach(function (d, i) {
+        var a = -Math.PI / 2 + (i / Math.max(1, arr.length)) * Math.PI * 2;
+        var rr = r0 * (0.82 + Math.random() * 0.36);
+        d.x = cpos[cid].x + Math.cos(a) * rr;
+        d.y = cpos[cid].y + Math.sin(a) * rr;
+        d.vx = 0; d.vy = 0;
+      });
+    });
+    var terms = nodes.filter(function (d) { return d.kind === "term"; });
+    for (var it = 0; it < 220; it++) {
+      var alpha = 1 - it / 220;
+      // 同章斥力
+      for (var i = 0; i < terms.length; i++) {
+        var a = terms[i];
+        for (var j = i + 1; j < terms.length; j++) {
+          var b = terms[j];
+          if (a.ch !== b.ch) continue;
+          var dx = a.x - b.x, dy = a.y - b.y;
+          var d2 = dx * dx + dy * dy;
+          if (d2 < 1e-4) { dx = 1; dy = 1; d2 = 2; }
+          var f = KREP_C / d2 * alpha, d = Math.sqrt(d2);
+          dx /= d; dy /= d;
+          a.vx += dx * f; a.vy += dy * f;
+          b.vx -= dx * f; b.vy -= dy * f;
+        }
+      }
+      // 同章弹簧
+      links.forEach(function (l) {
+        var a = nodeBy[l.s], b = nodeBy[l.t];
+        if (!a || !b || a.kind === "chapter" || b.kind === "chapter") return;
+        if (a.ch !== b.ch) return;
+        var dx = b.x - a.x, dy = b.y - a.y;
+        var d = Math.sqrt(dx * dx + dy * dy) || 0.01;
+        var L0 = l.type === "co" ? 42 : 38;
+        var f = (d - L0) * KSPR_C * alpha;
+        a.vx += dx / d * f; a.vy += dy / d * f;
+        b.vx -= dx / d * f; b.vy -= dy / d * f;
+      });
+      terms.forEach(function (d) {
+        var p = cpos[d.ch] || { x: cx, y: cy };
+        d.vx += (p.x - d.x) * GRAV_C * alpha;
+        d.vy += (p.y - d.y) * GRAV_C * alpha;
+        d.vx *= 0.8; d.vy *= 0.8;
+        d.x += Math.max(-7, Math.min(7, d.vx));
+        d.y += Math.max(-7, Math.min(7, d.vy));
+        d.x = Math.max(18, Math.min(W - 18, d.x));
+        d.y = Math.max(18, Math.min(H - 18, d.y));
+      });
+    }
+  }
+
+  // ---------- 绘制
+  var gRoot, gLinks, gNodes, scaleK = 1, panX = 0, panY = 0;
+  function render(W, H) {
+    svg.innerHTML = "";
+    sel = null;
+    gRoot = document.createElementNS(NS, "g");
+    var bg = document.createElementNS(NS, "rect");
+    bg.setAttribute("x", -2000); bg.setAttribute("y", -2000);
+    bg.setAttribute("width", W + 4000); bg.setAttribute("height", H + 4000);
+    bg.setAttribute("fill", "transparent");
+    gRoot.appendChild(bg);
+    gLinks = document.createElementNS(NS, "g");
+    gNodes = document.createElementNS(NS, "g");
+    gRoot.appendChild(gLinks); gRoot.appendChild(gNodes);
+    svg.appendChild(gRoot);
+
+    var maxHits = Math.max.apply(null, nodes.map(function (d) { return d.hits || 0; }).concat([1]));
+
+    links.forEach(function (l) {
+      var a = nodeBy[l.s], b = nodeBy[l.t];
+      if (!a || !b) return;
+      var ln = document.createElementNS(NS, "line");
+      var cls = "lk " + l.type;
+      if (state.view === "all" && (a.ch || "") !== (b.ch || "")) cls += " co-x";
+      ln.setAttribute("class", cls);
+      ln.setAttribute("x1", a.x); ln.setAttribute("y1", a.y);
+      ln.setAttribute("x2", b.x); ln.setAttribute("y2", b.y);
+      ln.setAttribute("stroke-width", l.type === "co" ? Math.min(2.2, 0.5 + Math.log(1 + l.w) * .5) : 1);
+      ln.dataset.s = l.s; ln.dataset.t = l.t;
+      l.el = ln;
+      gLinks.appendChild(ln);
+    });
+
+    nodes.forEach(function (d) {
+      var g = document.createElementNS(NS, "g");
+      g.setAttribute("class", "nd");
+      g.setAttribute("transform", "translate(" + d.x + "," + d.y + ")");
+      var r = d.kind === "term" ? 3.6 + 8.4 * Math.sqrt((d.hits || 0) / maxHits)
+        : d.kind === "lecture" ? 7 : 9;
+      var sh = document.createElementNS(NS, d.kind === "lecture" ? "rect" : "circle");
+      if (d.kind === "lecture") {
+        sh.setAttribute("x", -r); sh.setAttribute("y", -r);
+        sh.setAttribute("width", r * 2); sh.setAttribute("height", r * 2);
+        sh.setAttribute("rx", 1.5);
+      } else {
+        sh.setAttribute("r", r);
+      }
+      sh.setAttribute("fill", colorOf(d));
+      sh.setAttribute("class", "sh");
+      g.appendChild(sh);
+      if (d.kind === "chapter") {
+        sh.setAttribute("fill", "#f0ece2");
+        sh.setAttribute("stroke", "#d8cfbc");
+      }
+      var tx = document.createElementNS(NS, "text");
+      if (d.kind === "chapter") {
+        tx.setAttribute("x", 0); tx.setAttribute("y", r + 15);
+        tx.setAttribute("text-anchor", "middle");
+        tx.setAttribute("font-size", "10.5");
+      } else {
+        tx.setAttribute("x", r + 5); tx.setAttribute("y", 4);
+      }
+      tx.textContent = labelOf(d);
+      g.appendChild(tx);
+      var showLabel = d.kind !== "term" ||
+        (d.hits || 0) >= (state.view === "all" ? 26 : 8) ||
+        d.deg >= (state.view === "all" ? 7 : 4);
+      if (!showLabel) g.classList.add("hide");
+      g.dataset.id = d.id;
+      g.dataset.r = r;
+      d.el = g; d.labelEl = tx;
+      gNodes.appendChild(g);
+    });
+    applyView();
+  }
+
+  function labelOf(d) {
+    if (d.kind === "chapter") return state.lang === "en" ? d.id.replace("c", "Ch.") : d.zh;
+    if (d.kind === "lecture") return state.lang === "en" ? d.id : "第 " + d.no + " 讲";
+    return state.lang === "en" ? (d.en || d.zh) : d.zh;
+  }
+
+  function applyView() {
+    gRoot.setAttribute("transform", "translate(" + panX + "," + panY + ") scale(" + scaleK + ")");
+  }
+
+  // ---------- 交互
+  var sel = null, tip = $("#tip"), info = $("#info"), infoBody = $("#infoBody");
+
+  function neighborsOf(id) {
+    var out = new Set();
+    links.forEach(function (l) {
+      if (l.s === id) out.add(l.t);
+      if (l.t === id) out.add(l.s);
+    });
+    return out;
+  }
+
+  function highlight(id) {
+    if (!id) { svg.classList.remove("focus"); nodes.forEach(function (d) { d.el.classList.remove("on", "dim"); }); links.forEach(function (l) { l.el.classList.remove("on"); }); return; }
+    var nb = neighborsOf(id);
+    svg.classList.add("focus");
+    nodes.forEach(function (d) {
+      d.el.classList.toggle("dim", d.id !== id && !nb.has(d.id));
+      d.el.classList.toggle("on", d.id === id || nb.has(d.id));
+    });
+    links.forEach(function (l) { l.el.classList.toggle("on", l.s === id || l.t === id); });
+  }
+
+  function showTip(d, ev) {
+    var t = d.kind === "term" ? d : nodeBy[d.id];
+    tip.innerHTML = "<b>" + (t.zh || "") + "</b>" +
+      (t.en ? '<span class="en">' + t.en + "</span>" : "") +
+      '<div class="mt">' + (t.cat || (t.kind === "lecture" ? "讲次" : "章")) +
+      (t.kind === "term" ? " · 命中 " + t.hits + " 次 · 覆盖 " + t.df + " 讲" : "") + "</div>";
+    tip.style.display = "block";
+    var w = 260, x = ev.clientX + 14, y = ev.clientY + 14;
+    if (x + w > window.innerWidth - 10) x = ev.clientX - w - 14;
+    if (y + 90 > window.innerHeight - 10) y = ev.clientY - 90;
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  }
+
+  function showInfo(d) {
+    var nb = neighborsOf(d.id);
+    var rows = [];
+    Array.from(nb).slice(0, 26).forEach(function (id) {
+      var q = nodeBy[id];
+      if (!q) return;
+      rows.push("<a href='" + urlOf(q) + "'>" + (q.zh || q.id) + " <span style='color:var(--muted)'>" +
+        (q.kind === "term" ? (q.en || "") : (q.kind === "lecture" ? "第 " + q.no + " 讲" : "章")) + "</span></a>");
+    });
+    infoBody.innerHTML = "<h3>" + (d.zh || d.id) + "</h3>" +
+      (d.en ? '<div class="en">' + d.en + "</div>" : "") +
+      '<div class="mt">' + (d.cat || (d.kind === "lecture" ? "讲次" : "章")) +
+      (d.kind === "term" ? " · 命中 " + d.hits + " 次 · 覆盖 " + d.df + " 讲" : "") + "</div>" +
+      "<a href='" + urlOf(d) + "' style='color:var(--accent)'>打开" + (d.kind === "term" ? "词条" : "页面") + " →</a>" +
+      '<div class="nb">关联 ' + nb.size + " 项</div>" + rows.join("");
+    info.style.display = "block";
+  }
+
+  function urlOf(d) {
+    if (d.kind === "term") return "glossary.html#" + d.id;
+    if (d.kind === "lecture") return "lecture/" + d.id + ".html";
+    return "chapter/" + d.id.replace("c", "") + ".html";
+  }
+
+  $("#infoClose").onclick = function () { info.style.display = "none"; };
+
+  // hover
+  var hoverId = null;
+  svg.addEventListener("mouseover", function (e) {
+    var g = e.target.closest ? e.target.closest(".nd") : null;
+    if (!g) return;
+    hoverId = g.dataset.id;
+    var d = nodeBy[hoverId];
+    highlight(hoverId);
+    showTip(d, e);
+  });
+  svg.addEventListener("mousemove", function (e) {
+    if (!hoverId) return;
+    var g = e.target.closest ? e.target.closest(".nd") : null;
+    if (g) showTip(nodeBy[g.dataset.id], e);
+  });
+  svg.addEventListener("mouseout", function (e) {
+    if (!e.target.closest || !e.target.closest(".nd")) return;
+    hoverId = null;
+    tip.style.display = "none";
+    highlight(null);
+  });
+
+  // click / drag
+  var down = null, moved = 0;
+  svg.addEventListener("pointerdown", function (e) {
+    var g = e.target.closest ? e.target.closest(".nd") : null;
+    down = { x: e.clientX, y: e.clientY, node: g ? nodeBy[g.dataset.id] : null, id: g ? g.dataset.id : null };
+    moved = 0;
+    svg.setPointerCapture(e.pointerId);
+    svg.classList.add("drag");
+  });
+  svg.addEventListener("pointermove", function (e) {
+    if (!down) return;
+    var dx = e.clientX - down.x, dy = e.clientY - down.y;
+    moved += Math.abs(dx) + Math.abs(dy);
+    if (down.node) {
+      var d = down.node;
+      d.x += dx / scaleK; d.y += dy / scaleK;
+      d.el.setAttribute("transform", "translate(" + d.x + "," + d.y + ")");
+      links.forEach(function (l) {
+        if (l.s === d.id || l.t === d.id) {
+          var a = nodeBy[l.s], b = nodeBy[l.t];
+          l.el.setAttribute("x1", a.x); l.el.setAttribute("y1", a.y);
+          l.el.setAttribute("x2", b.x); l.el.setAttribute("y2", b.y);
+        }
+      });
+    } else {
+      panX += dx; panY += dy; applyView();
+    }
+    down.x = e.clientX; down.y = e.clientY;
+  });
+  svg.addEventListener("pointerup", function () {
+    if (down && down.node && moved < 6) { showInfo(down.node); }
+    down = null;
+    svg.classList.remove("drag");
+  });
+
+  // wheel zoom
+  svg.addEventListener("wheel", function (e) {
+    e.preventDefault();
+    var k = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+    var nk = Math.max(0.35, Math.min(3.2, scaleK * k));
+    var rect = svg.getBoundingClientRect();
+    var mx = e.clientX - rect.left, my = e.clientY - rect.top;
+    panX = mx - (mx - panX) * (nk / scaleK);
+    panY = my - (my - panY) * (nk / scaleK);
+    scaleK = nk;
+    applyView();
+  }, { passive: false });
+
+  // ---------- 控件
+  var timers = [];
+  function fitToView() {
+    if (!nodes.length) return;
+    var minX = 1e9, minY = 1e9, maxX = -1e9, maxY = -1e9;
+    nodes.forEach(function (d) {
+      minX = Math.min(minX, d.x); maxX = Math.max(maxX, d.x);
+      minY = Math.min(minY, d.y); maxY = Math.max(maxY, d.y);
+    });
+    var W = stage.clientWidth, H = stage.clientHeight, padX = 152, padY = 56;
+    var bw = Math.max(1, maxX - minX), bh = Math.max(1, maxY - minY);
+    scaleK = Math.max(0.45, Math.min(2.6, Math.min((W - padX * 2) / bw, (H - padY * 2) / bh)));
+    panX = W / 2 - (minX + maxX) / 2 * scaleK;
+    panY = H / 2 - (minY + maxY) / 2 * scaleK;
+    applyView();
+  }
+
+  function rebuild() {
+    var W = stage.clientWidth, H = stage.clientHeight;
+    build();
+    layout(W, H);
+    render(W, H);
+    fitToView();
+    updateLegend();
+    if (state.q) search(state.q);
+  }
+
+  function updateLegend() {
+    var cats = {};
+    nodes.forEach(function (d) { if (d.kind === "term") cats[d.cat || "其他"] = colorOf(d); });
+    var html = Object.keys(cats).slice(0, 10).map(function (c) {
+      return "<span><i style='background:" + cats[c] + "'></i>" + c + "</span>";
+    }).join("");
+    $("#legend").innerHTML = html + "<span><i style='background:#232b2a;border-radius:1px'></i>讲次</span>";
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll("#viewSeg button"), function (b) {
+    b.onclick = function () {
+      Array.prototype.forEach.call(document.querySelectorAll("#viewSeg button"), function (x) { x.classList.remove("on"); });
+      b.classList.add("on");
+      state.view = b.dataset.view;
+      $("#tAllWrap").style.display = state.view === "all" ? "inline-flex" : "none";
+      chSel.style.opacity = state.view === "chapter" ? "1" : ".4";
+      chSel.disabled = state.view === "all";
+      rebuild();
+    };
+  });
+  chSel.onchange = function () { state.ch = chSel.value; rebuild(); };
+  ["tCo", "tMi", "tCh", "tAll"].forEach(function (id) {
+    $("#" + id).onchange = function () {
+      state.co = $("#tCo").checked; state.mi = $("#tMi").checked; state.child = $("#tCh").checked;
+      state.all = $("#tAll").checked;
+      rebuild();
+    };
+  });
+  $("#langBtn").onclick = function () {
+    state.lang = state.lang === "zh" ? "en" : "zh";
+    this.textContent = state.lang === "zh" ? "EN" : "中";
+    nodes.forEach(function (d) { d.labelEl.textContent = labelOf(d); });
+  };
+  $("#fitBtn").onclick = function () { fitToView(); };
+
+  function search(q) {
+    q = (q || "").trim().toLowerCase();
+    nodes.forEach(function (d) {
+      var hit = q && ((d.zh || "").toLowerCase().indexOf(q) >= 0 || (d.en || "").toLowerCase().indexOf(q) >= 0);
+      d.el.classList.toggle("ring", !!hit);
+      if (hit) d.el.classList.remove("hide");
+    });
+  }
+  var qi = 0;
+  $("#q").addEventListener("input", function (e) {
+    clearTimeout(qi);
+    var v = e.target.value;
+    qi = setTimeout(function () { state.q = v; search(v); }, 120);
+  });
+
+  // ---------- 启动
+  var qs = new URLSearchParams(location.search);
+  if (qs.get("ch") && C["c" + qs.get("ch").replace(/\D/g, "").padStart(2, "0")]) {
+    state.ch = "c" + qs.get("ch").replace(/\D/g, "").padStart(2, "0");
+    chSel.value = state.ch;
+  }
+  if (qs.get("view") === "all") {
+    state.view = "all";
+    Array.prototype.forEach.call(document.querySelectorAll("#viewSeg button"), function (x) {
+      x.classList.toggle("on", x.dataset.view === "all");
+    });
+    chSel.disabled = true; chSel.style.opacity = ".4";
+  }
+  if (qs.get("q")) { $("#q").value = qs.get("q"); state.q = qs.get("q"); }
+  if (qs.get("all") === "1") { state.all = true; $("#tAll").checked = true; }
+  if (state.view !== "all") $("#tAllWrap").style.display = "none";
+  rebuild();
+  if (state.q) search(state.q);
+  window.addEventListener("resize", function () {
+    clearTimeout(timers[0]);
+    timers[0] = setTimeout(function () { rebuild(); }, 220);
+  });
+})();
+</script>
+</body>
+</html>

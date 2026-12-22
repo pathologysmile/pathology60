@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+各位好，今天这份汇报带大家走进病理学的绪论。
+Hello everyone, today's talk walks you through the introduction to pathology.
+
+00:00:05.000 --> 00:00:10.000
+先从一个临床场景说起：一位患者胃部发现占位。
+Let us start with a clinical scenario: a gastric mass is found in a patient.
+
+00:00:10.000 --> 00:00:15.000
+胃镜和影像都提示胃癌可能，但真正拍板的另有其人。
+Endoscopy and imaging both suggest possible gastric cancer, yet someone else decides.
+
+00:00:15.000 --> 00:00:20.000
+决定手术范围与化疗方案的，是一份盖着病理科印章的报告。
+It is the stamped pathology report that fixes the surgical and chemo plan.
+
+00:00:20.000 --> 00:00:25.000
+为什么它被称为最后诊断？这就是本讲要回答的问题。
+Why is it called the final diagnosis? That is today's core question.
+
+00:00:25.000 --> 00:00:30.000
+接下来十几分钟，我们从定义、方法到历史把这门学科的骨架搭起来。
+In the next minutes we will frame the discipline from definition to history.
+
+00:00:30.000 --> 00:00:35.000
+这份汇报的对象是病理学绪论。
+This talk covers the introduction to pathology.
+
+00:00:35.000 --> 00:00:40.000
+课程定位一句话：基础医学与临床医学之间的桥。
+One line frames the course: the bridge between basic and clinical medicine.
+
+00:00:40.000 --> 00:00:45.000
+本讲对应教材绪论部分，两个学时的内容。
+It corresponds to the textbook introduction, two credit hours.
+
+00:00:45.000 --> 00:00:50.000
+封面这句话概括了全篇：定义、地位、方法与历史。
+The cover line summarizes it all: definition, position, methods and history.
+
+00:00:50.000 --> 00:00:55.000
+为什么病理诊断被称为最后诊断，是贯穿的主线。
+Why pathology is the final diagnosis runs through as the main thread.
+
+00:00:55.000 --> 00:01:00.000
+先说学习目标，三个层次。
+Learning objectives come in three tiers.
+
+00:01:00.000 --> 00:01:05.000
+掌握层面：研究对象、任务与三大方法。
+Master level: the subject, tasks and three major methods.
+
+00:01:05.000 --> 00:01:10.000
+熟悉层面：发展简史与现代分支学科。
+Familiar level: the brief history and modern subspecialties.
+
+00:01:10.000 --> 00:01:15.000
+了解层面：数字病理与人工智能病理的前沿。
+Awareness level: frontiers of digital and AI pathology.
+
+00:01:15.000 --> 00:01:20.000
+重点落在定义、方法与桥梁地位。
+Key points lie in definition, methods and the bridge position.
+
+00:01:20.000 --> 00:01:25.000
+难点有两个。
+Difficult points are two.
+
+00:01:25.000 --> 00:01:30.000
+一是人体病理学与实验病理学的区别与联系。
+One: human versus experimental pathology and their links.
+
+00:01:30.000 --> 00:01:35.000
+二是总论与各论的内在逻辑。
+Two: the internal logic between general and systemic pathology.
+
+00:01:35.000 --> 00:01:40.000
+以及病理诊断为何称为最后诊断。
+Plus why pathologic diagnosis is called the final diagnosis.
+
+00:01:40.000 --> 00:01:45.000
+前修课程是解剖、组胚、生理、生化、微生物与免疫。
+Prerequisites are anatomy, histology, physiology, biochemistry, microbiology and immunology.
+
+00:01:45.000 --> 00:01:50.000
+教材依据是人民卫生出版社病理学第十版。
+The textbook basis is Pathology, tenth edition, People's Medical Publishing House.
+
+00:01:50.000 --> 00:01:55.000
+配色与版式沿用浅色学术风，便于系列并列。
+The light academic style matches the rest of the series.
+
+00:01:55.000 --> 00:02:00.000
+下面进入正题，先看一个临床场景。
+Now into the main body, starting with a clinical scenario.
+
+00:02:00.000 --> 00:02:05.000
+这一页把病理学放进真实的诊疗流程里看。
+This page places pathology inside a real clinical workflow.
+
+00:02:05.000 --> 00:02:10.000
+患者因胃部占位入院，临床初判是胃癌可能。
+A patient is admitted for a gastric mass; clinicians suspect cancer.
+
+00:02:10.000 --> 00:02:15.000
+第一步，胃镜发现占位，影像评估浸润范围。
+Step one: endoscopy finds the mass and imaging maps its extent.
+
+00:02:15.000 --> 00:02:20.000
+第二步，活检取材，病理科在镜下明确良恶性。
+Step two: biopsy tissue goes to pathology for a definitive answer.
+
+00:02:20.000 --> 00:02:25.000
+第三步，手术台上做冰冻切片，实时指导方案。
+Step three: frozen sections during surgery guide the plan in real time.
+
+00:02:25.000 --> 00:02:30.000
+第四步，石蜡报告确定类型与分期，化疗方案随之而定。
+Step four: the paraffin report fixes type and stage, and chemotherapy follows.
+
+00:02:30.000 --> 00:02:35.000
+注意，每一步的确定性都在累积。
+Notice how certainty accumulates at every step.
+
+00:02:35.000 --> 00:02:40.000
+反过来看病理学的位置：它是基础与临床之间的桥。
+Seen from the other side, pathology is the bridge between basic and clinical medicine.
+
+00:02:40.000 --> 00:02:45.000
+上游依赖解剖、组胚、生理、生化、微生物和免疫学。
+Upstream, it leans on anatomy, histology, physiology, biochemistry and immunology.
+
+00:02:45.000 --> 00:02:50.000
+下游支撑内外妇儿等临床课程的理解。
+Downstream, it underpins internal medicine, surgery, obstetrics and pediatrics.
+
+00:02:50.000 --> 00:02:55.000
+没有病理基础，临床诊疗规范只能死记硬背。
+Without pathology, clinical standards become rote memorization.
+
+00:02:55.000 --> 00:03:00.000
+Osler 说过：As is our pathology, so is our practice。
+Osler put it this way: as is our pathology, so is our practice.
+
+00:03:00.000 --> 00:03:05.000
+翻译过来就是：病理为医学之本。
+In plain words, pathology is the foundation of medicine.
+
+00:03:05.000 --> 00:03:10.000
+中国老师把它压缩成一句口诀：病理不牢，地动山摇。
+Chinese teachers compress it into one line: shaky pathology shakes everything.
+
+00:03:10.000 --> 00:03:15.000
+病理诊断能力还直接体现医院与地区的医疗质量。
+Diagnostic capability also mirrors the quality of a hospital or region.
+
+00:03:15.000 --> 00:03:20.000
+所以这份报告的分量，来自学科证据链的可靠性。
+So the weight of that report comes from a reliable chain of evidence.
+
+00:03:20.000 --> 00:03:25.000
+形态学证据直接回答病变是什么，这正是临床最需要的确定性。
+Morphology answers directly what the lesion is, which is what clinicians need most.
+
+00:03:25.000 --> 00:03:30.000
+带着这个场景，我们进入下一页的定义部分。
+With this scenario in mind, we move to the definition.
+
+00:03:30.000 --> 00:03:35.000
+病理学的定义一句话：研究疾病本质的医学学科。
+One sentence defines pathology: the discipline that studies the nature of disease.
+
+00:03:35.000 --> 00:03:40.000
+它以形态学方法为主，兼用分子生物学手段。
+It relies primarily on morphology, supplemented by molecular biology.
+
+00:03:40.000 --> 00:03:45.000
+第一个追问：病因，疾病是怎么来的。
+Question one: etiology, where the disease comes from.
+
+00:03:45.000 --> 00:03:50.000
+物理化学因素、病原微生物、遗传与环境都在病因学范围内。
+Physical and chemical agents, microbes, genetics and environment all belong here.
+
+00:03:50.000 --> 00:03:55.000
+第二个追问：发病机制，疾病怎么发展。
+Question two: pathogenesis, how the disease develops.
+
+00:03:55.000 --> 00:04:00.000
+从病因作用于机体，到自稳调节紊乱，全程都是发病学的对象。
+From cause acting on the body to disturbed homeostasis, all is pathogenesis.
+
+00:04:00.000 --> 00:04:05.000
+第三个追问：病理变化，机体发生了什么。
+Question three: pathological changes, what happens in the body.
+
+00:04:05.000 --> 00:04:10.000
+大体观、光镜、电镜层层放大，定位又定性。
+Gross, light-microscopic and electron-microscopic views localize and qualify lesions.
+
+00:04:10.000 --> 00:04:15.000
+形态学观察是病理学的看家本领。
+Morphology is the core craft of this discipline.
+
+00:04:15.000 --> 00:04:20.000
+第四个追问：结局与转归，疾病走向何方。
+Question four: outcome and sequelae, where the disease is heading.
+
+00:04:20.000 --> 00:04:25.000
+修复、迁延还是死亡，决定了临床预后怎么谈。
+Repair, persistence or death frames how we discuss prognosis.
+
+00:04:25.000 --> 00:04:30.000
+四个追问合起来，就是这门学科的任务清单。
+Together these four questions form the task list of pathology.
+
+00:04:30.000 --> 00:04:35.000
+内容上分两大板块：总论与各论。
+Its content splits into two parts: general and systemic pathology.
+
+00:04:35.000 --> 00:04:40.000
+总论研究各种疾病共同的基本病理变化，对应第一到第八章。
+General pathology studies changes common to all diseases, chapters one to eight.
+
+00:04:40.000 --> 00:04:45.000
+适应损伤、修复、循环障碍、炎症、肿瘤都在总论里。
+Adaptation and injury, repair, circulatory disorders, inflammation and neoplasia live here.
+
+00:04:45.000 --> 00:04:50.000
+各论研究各系统疾病的特殊规律，对应第九到第十八章。
+Systemic pathology studies special patterns by organ system, chapters nine to eighteen.
+
+00:04:50.000 --> 00:04:55.000
+一般与特殊的关系，要求两者互相参照着学。
+As general and specific, the two parts must be studied in reference.
+
+00:04:55.000 --> 00:05:00.000
+下一页我们细化这三组框架概念。
+Next we refine three groups of framing concepts.
+
+00:05:00.000 --> 00:05:05.000
+这一页讲三组框架概念，先看总论与各论。
+This page covers three groups of framing concepts, starting with general versus systemic.
+
+00:05:05.000 --> 00:05:10.000
+肝炎、肾炎、肺炎、肠炎，基本病变都是炎症。
+Hepatitis, nephritis, pneumonia and enteritis share one basic lesion: inflammation.
+
+00:05:10.000 --> 00:05:15.000
+这就是总论给的一般规律。
+That is the general law given by general pathology.
+
+00:05:15.000 --> 00:05:20.000
+但四者病因、形态与转归各不相同。
+Yet their causes, morphology and outcomes differ.
+
+00:05:20.000 --> 00:05:25.000
+这就是各论给的特殊规律。
+That is the specific law given by systemic pathology.
+
+00:05:25.000 --> 00:05:30.000
+学各论回总论找原理，学总论用各论做例证。
+When studying systemic chapters, return to general ones for principles.
+
+00:05:30.000 --> 00:05:35.000
+第二组概念：健康与疾病。
+The second group: health and disease.
+
+00:05:35.000 --> 00:05:40.000
+WHO 对健康的定义是三维的。
+WHO defines health in three dimensions.
+
+00:05:40.000 --> 00:05:45.000
+躯体、精神与社会适应，缺一不可。
+Physical, mental and social well-being, none dispensable.
+
+00:05:45.000 --> 00:05:50.000
+化验单正常不等于健康，这是常见误区。
+Normal lab results do not equal health, a common misconception.
+
+00:05:50.000 --> 00:05:55.000
+疾病呢，是病因作用下自稳调节紊乱的异常生命过程。
+Disease is an abnormal life process where homeostasis fails under a cause.
+
+00:05:55.000 --> 00:06:00.000
+关键词自稳：内环境平衡被病因打乱。
+The keyword is homeostasis: internal balance disrupted by the cause.
+
+00:06:00.000 --> 00:06:05.000
+第三组概念：病因学与发病学。
+The third group: etiology and pathogenesis.
+
+00:06:05.000 --> 00:06:10.000
+病因学研究为什么得病，指向预防。
+Etiology asks why the disease occurs, pointing to prevention.
+
+00:06:10.000 --> 00:06:15.000
+发病学研究得病之后怎么发展，指向治疗。
+Pathogenesis asks how it develops, pointing to treatment.
+
+00:06:15.000 --> 00:06:20.000
+一对概念，两种临床行动。
+One pair of concepts, two kinds of clinical action.
+
+00:06:20.000 --> 00:06:25.000
+三组概念合起来就是全书的坐标系。
+Together the three groups form the coordinate system of the whole book.
+
+00:06:25.000 --> 00:06:30.000
+记住它们，后面每一章都挂在坐标系上。
+Every later chapter hangs on this frame.
+
+00:06:30.000 --> 00:06:35.000
+现在看这张诊断链：从临床问题到最后诊断。
+Now look at this diagnostic chain, from clinical question to final diagnosis.
+
+00:06:35.000 --> 00:06:40.000
+起点是临床的疑问：占位、肿块还是积液。
+The start is a clinical doubt: mass, lump or effusion.
+
+00:06:40.000 --> 00:06:45.000
+第二站取材：活检、穿刺或涂片。
+Station two is sampling: biopsy, puncture or smear.
+
+00:06:45.000 --> 00:06:50.000
+活检组织新鲜，最大限度保留病变原貌。
+Biopsy tissue is fresh and best preserves the lesion.
+
+00:06:50.000 --> 00:06:55.000
+第三站制片：固定后做石蜡或冰冻切片。
+Station three is processing: fixation, then paraffin or frozen sections.
+
+00:06:55.000 --> 00:07:00.000
+冰冻切片几十分钟出结果，专为手术台服务。
+Frozen sections return in tens of minutes, built for the operating room.
+
+00:07:00.000 --> 00:07:05.000
+第四站形态观察：大体、光镜到电镜。
+Station four is observation: gross, light and electron microscopy.
+
+00:07:05.000 --> 00:07:10.000
+第五站辅助检测：免疫组化与分子检测补证据。
+Station five adds evidence: immunohistochemistry and molecular tests.
+
+00:07:10.000 --> 00:07:15.000
+终点是病理报告，也就是最后诊断。
+The endpoint is the pathology report, the final diagnosis.
+
+00:07:15.000 --> 00:07:20.000
+用药、手术范围、放疗剂量都依赖这份报告。
+Medication, surgical extent and radiation dose all follow this report.
+
+00:07:20.000 --> 00:07:25.000
+注意两条红色虚线回路。
+Note the two red dashed loops.
+
+00:07:25.000 --> 00:07:30.000
+形态不典型时，回取材站补样本、加做免疫组化。
+When morphology is atypical, sample more and add immunohistochemistry.
+
+00:07:30.000 --> 00:07:35.000
+冰冻诊断存疑时，等石蜡切片最终定论。
+When frozen findings are doubtful, wait for the paraffin verdict.
+
+00:07:35.000 --> 00:07:40.000
+两条回路指向同一个目标：诊断可靠。
+Both loops serve one goal: diagnostic reliability.
+
+00:07:40.000 --> 00:07:45.000
+举一个完整闭环：宫颈细胞学筛查发现异常。
+One full example: cervical cytology screening finds an abnormality.
+
+00:07:45.000 --> 00:07:50.000
+活检确诊，免疫组化分型，报告指导手术。
+Biopsy confirms, IHC subtypes, and the report guides surgery.
+
+00:07:50.000 --> 00:07:55.000
+治疗中定期活检，还能动态评估疗效。
+Serial biopsies during therapy track response dynamically.
+
+00:07:55.000 --> 00:08:00.000
+正向箭头是流程，红色虚线是补证回路。
+Forward arrows are the pipeline; red dashes are the evidence loops.
+
+00:08:00.000 --> 00:08:05.000
+这一页把五种研究方法摆进一张对照表。
+This page lines up five research methods in one table.
+
+00:08:05.000 --> 00:08:10.000
+第一行活检：切取、钳取、穿刺、搔刮四种取材。
+Row one, biopsy: excision, forceps, puncture and curettage.
+
+00:08:10.000 --> 00:08:15.000
+突出优点是组织新鲜、保真，可叠加各种辅助检测。
+Its strengths are fresh, faithful tissue plus add-on tests.
+
+00:08:15.000 --> 00:08:20.000
+它目前是临床最常用、最可靠的方法。
+It remains the most used and most reliable clinical method.
+
+00:08:20.000 --> 00:08:25.000
+第二行细胞学：脱落细胞、分泌物、体液和细针穿刺。
+Row two, cytology: exfoliated cells, secretions, fluids and FNA.
+
+00:08:25.000 --> 00:08:30.000
+设备简单、操作方便、患者痛苦少。
+Simple equipment, easy operation, minimal discomfort.
+
+00:08:30.000 --> 00:08:35.000
+但可靠性不能等同活检，更适合筛查普查。
+But reliability cannot match biopsy; it suits screening.
+
+00:08:35.000 --> 00:08:40.000
+第三行尸检：对死者遗体的病理解剖。
+Row three, autopsy: postmortem dissection of the deceased.
+
+00:08:40.000 --> 00:08:45.000
+它对诊断与死因给出终极回答，还能发现新疾病。
+It gives the ultimate answer on diagnosis and cause of death.
+
+00:08:45.000 --> 00:08:50.000
+现实是我国尸检率偏低且在下降。
+In reality, autopsy rates in China are low and falling.
+
+00:08:50.000 --> 00:08:55.000
+第四行动物实验：在动物身上复制人类疾病。
+Row four, animal experiments: reproducing human disease in animals.
+
+00:08:55.000 --> 00:09:00.000
+能做人体不能做的研究，比如致癌过程。
+They enable studies impossible in humans, such as carcinogenesis.
+
+00:09:00.000 --> 00:09:05.000
+局限是物种差异，结果仅供参考。
+The limit is species difference; results are for reference.
+
+00:09:05.000 --> 00:09:10.000
+第五行组织培养：体外培养组织与类器官。
+Row five, culture: tissues, cells and organoids in vitro.
+
+00:09:10.000 --> 00:09:15.000
+类器官是近年兴起的三维培养模型。
+Organoids are emerging three-dimensional culture models.
+
+00:09:15.000 --> 00:09:20.000
+周期短、条件可控，但体外不等于体内。
+Short cycle, controllable, yet in vitro never equals in vivo.
+
+00:09:20.000 --> 00:09:25.000
+两大分野：人体病理学管诊断，实验病理学管机制。
+Two camps: human pathology for diagnosis, experimental for mechanism.
+
+00:09:25.000 --> 00:09:30.000
+记忆抓手：离活体越近、组织越完整，诊断越可靠。
+Memory hook: the closer to the living body and intact tissue, the more reliable.
+
+00:09:30.000 --> 00:09:35.000
+桥梁学科不是一句空话，它有三个具体角色。
+Being a bridge is concrete: pathology plays three roles.
+
+00:09:35.000 --> 00:09:40.000
+第一个角色在教学：理论课加标本切片实习。
+Role one is teaching: lectures plus specimen and slide practice.
+
+00:09:40.000 --> 00:09:45.000
+还有临床病理讨论，也就是 CPC。
+Add clinical pathologic conferences, or CPC.
+
+00:09:45.000 --> 00:09:50.000
+第二个角色在诊疗：病理诊断是最后诊断。
+Role two is clinical care: the pathologic diagnosis is the final one.
+
+00:09:50.000 --> 00:09:55.000
+手术台上做冰冻切片，帮外科定切缘与范围。
+Frozen sections in surgery help define margins and extent.
+
+00:09:55.000 --> 00:10:00.000
+化疗方案、放疗剂量，同样跟着病理报告走。
+Chemotherapy regimens and radiation doses follow the report too.
+
+00:10:00.000 --> 00:10:05.000
+尸检对诊断和死因给出终极答案。
+Autopsy gives the ultimate answer on diagnosis and cause of death.
+
+00:10:05.000 --> 00:10:10.000
+它是提高医疗质量的重要手段。
+It is an important means of improving medical quality.
+
+00:10:10.000 --> 00:10:15.000
+第三个角色在转化研究。
+Role three is translational research.
+
+00:10:15.000 --> 00:10:20.000
+生命科学的新成果，需要病理实验来验证。
+New findings in life science need pathologic verification.
+
+00:10:20.000 --> 00:10:25.000
+致病因素的损伤机制，靠病理模型来研究。
+Injury mechanisms of pathogenic factors are studied in pathologic models.
+
+00:10:25.000 --> 00:10:30.000
+药物临床前实验与临床试验的评价离不开病理。
+Preclinical and clinical drug evaluation cannot bypass pathology.
+
+00:10:30.000 --> 00:10:35.000
+分子病理学正在兴起，形态与分子开始合流。
+Molecular pathology is rising, merging morphology with molecules.
+
+00:10:35.000 --> 00:10:40.000
+回到那句 Osler 名言，病理为医学之本。
+Recall the Osler dictum: pathology is the foundation of medicine.
+
+00:10:40.000 --> 00:10:45.000
+医院层面也一样：诊断能力直接体现医疗质量。
+At hospital level, diagnostic capability mirrors quality of care.
+
+00:10:45.000 --> 00:10:50.000
+换句话说，桥的价值在于两头都离不开它。
+In other words, a bridge matters because both banks depend on it.
+
+00:10:50.000 --> 00:10:55.000
+基础学科离不开它验证机制，临床科室离不开它定方案。
+Basic sciences need it to verify mechanisms; clinics need it to decide.
+
+00:10:55.000 --> 00:11:00.000
+理解了三重角色，再去看它的历史演进。
+With these roles in mind, look at the historical arc.
+
+00:11:00.000 --> 00:11:05.000
+病理学两百年的演进，本质是观察尺度的下行。
+Two centuries of pathology trace one trend: the scale of observation descending.
+
+00:11:05.000 --> 00:11:10.000
+一七六一年，意大利的 Morgagni 做了七百余例尸检。
+In 1761, Morgagni of Italy performed more than seven hundred autopsies.
+
+00:11:10.000 --> 00:11:15.000
+由此创立器官病理学，病变第一次落在器官上。
+Organ pathology was born, and lesions found their seat in organs.
+
+00:11:15.000 --> 00:11:20.000
+一八五八年，德国的 Virchow 出版巨著。
+In 1858, Virchow of Germany published his magnum opus.
+
+00:11:20.000 --> 00:11:25.000
+细胞病理学诞生，疾病被追溯到细胞层面。
+Cellular pathology emerged, tracing disease to the cell.
+
+00:11:25.000 --> 00:11:30.000
+二十世纪电镜技术普及，超微结构病理学成形。
+In the twentieth century, electron microscopy formed ultrastructural pathology.
+
+00:11:30.000 --> 00:11:35.000
+近几十年，免疫与分子生物学技术渗透进来。
+In recent decades, immunologic and molecular techniques moved in.
+
+00:11:35.000 --> 00:11:40.000
+免疫病理、分子病理、遗传病理、计量病理相继出现。
+Immunopathology, molecular, genetic and quantitative pathology followed.
+
+00:11:40.000 --> 00:11:45.000
+当代的关键词是数字化。
+The contemporary keyword is digitalization.
+
+00:11:45.000 --> 00:11:50.000
+五G加全切片图像，数字病理学落地。
+Five-G networks plus whole-slide imaging grounded digital pathology.
+
+00:11:50.000 --> 00:11:55.000
+二零二一年，FDA 批准首款 AI 病理辅助诊断软件。
+In 2021, the FDA approved the first AI-assisted diagnostic software.
+
+00:11:55.000 --> 00:12:00.000
+对象是前列腺癌，形态判断开始走向规模化。
+It targeted prostate cancer, pushing morphology toward scale.
+
+00:12:00.000 --> 00:12:05.000
+尺度主线：器官、组织、细胞、亚细胞、分子。
+The scale line runs: organ, tissue, cell, subcellular, molecular.
+
+00:12:05.000 --> 00:12:10.000
+形态学观察从定位定性，走向定量。
+Morphology moved from localization and qualification to quantification.
+
+00:12:10.000 --> 00:12:15.000
+更客观、更可重复，这是技术带来的红利。
+More objective and reproducible, a dividend of technology.
+
+00:12:15.000 --> 00:12:20.000
+中国病理学也有自己的足迹。
+Chinese pathology has its own footprints.
+
+00:12:20.000 --> 00:12:25.000
+黄帝内经已有人体解剖记录，一九零一年北洋医学堂开设病理课程。
+The Inner Canon recorded dissection; Beiyang Medical School taught pathology in 1901.
+
+00:12:25.000 --> 00:12:30.000
+徐诵明、胡正详、谷镜汧等老一辈学者奠基，教材体系延续至今。
+Pioneers like Xu Songting and Hu Zhengxiang laid the foundation, and the textbook line continues.
+
+00:12:30.000 --> 00:12:35.000
+最后梳理八个高频混淆点，先记一条铁律。
+Finally, eight frequent confusions, starting with one iron rule.
+
+00:12:35.000 --> 00:12:40.000
+细胞学不等于活检：它看散在细胞，没有组织结构。
+Cytology is not biopsy: it sees scattered cells without tissue architecture.
+
+00:12:40.000 --> 00:12:45.000
+所以细胞学阳性通常仍需活检确认。
+So positive cytology usually still needs biopsy confirmation.
+
+00:12:45.000 --> 00:12:50.000
+第一个概念坑：人体病理学与实验病理学的边界。
+Pitfall one: the boundary between human and experimental pathology.
+
+00:12:50.000 --> 00:12:55.000
+前者直接取材人体管诊断，后者在模型上研究机制。
+The former samples patients for diagnosis; the latter studies mechanisms in models.
+
+00:12:55.000 --> 00:13:00.000
+第二个坑：动物实验结果直接套用于人体。
+Pitfall two: applying animal results directly to humans.
+
+00:13:00.000 --> 00:13:05.000
+物种差异必须牢记，动物数据仅供参考。
+Species differences matter; animal data is reference only.
+
+00:13:05.000 --> 00:13:10.000
+第三个坑：体外培养不等于体内环境。
+Pitfall three: equating in vitro culture with the living body.
+
+00:13:10.000 --> 00:13:15.000
+类器官再逼真，也是体外模型。
+However lifelike, organoids remain in vitro models.
+
+00:13:15.000 --> 00:13:20.000
+第四个坑：健康不等于化验单正常。
+Pitfall four: taking normal labs as health.
+
+00:13:20.000 --> 00:13:25.000
+WHO 的定义是躯体、精神、社会三维。
+WHO defines health in physical, mental and social dimensions.
+
+00:13:25.000 --> 00:13:30.000
+第五个坑：把总论与各论割裂学习。
+Pitfall five: studying general and systemic pathology in isolation.
+
+00:13:30.000 --> 00:13:35.000
+没有总论的炎症原理，就懂不了各论的肝炎。
+Without the general concept of inflammation, hepatitis stays opaque.
+
+00:13:35.000 --> 00:13:40.000
+第六个坑：混淆病因学与发病学。
+Pitfall six: mixing up etiology and pathogenesis.
+
+00:13:40.000 --> 00:13:45.000
+一个管为什么得病，一个管得了怎么发展。
+One asks why disease occurs; the other how it develops.
+
+00:13:45.000 --> 00:13:50.000
+第七个坑：把冰冻切片当最终诊断。
+Pitfall seven: treating frozen sections as the final diagnosis.
+
+00:13:50.000 --> 00:13:55.000
+它快但受限，石蜡切片才是最后定论。
+They are fast but limited; paraffin sections give the last word.
+
+00:13:55.000 --> 00:14:00.000
+解法一句话：方法三加二，框架两板块，互参照。
+The fix in one line: three methods plus two, two framework parts, cross-referenced.
+
+00:14:00.000 --> 00:14:05.000
+收束全讲，四条结论带走。
+Four takeaways close this lecture.
+
+00:14:05.000 --> 00:14:10.000
+第一，病理学是桥梁学科，承基础启临床。
+First, pathology is the bridge: it carries basic science into the clinic.
+
+00:14:10.000 --> 00:14:15.000
+它研究病因、机制、病理变化与转归四大问题。
+It studies etiology, pathogenesis, pathological changes and outcomes.
+
+00:14:15.000 --> 00:14:20.000
+第二，总论与各论互为表里。
+Second, general and systemic pathology mirror each other.
+
+00:14:20.000 --> 00:14:25.000
+总论讲共同规律，各论讲特殊规律，互相参照。
+General gives common laws; systemic gives special ones; cross-reference them.
+
+00:14:25.000 --> 00:14:30.000
+第三，活检是临床最可靠的诊断方法。
+Third, biopsy is the most reliable diagnostic method in the clinic.
+
+00:14:30.000 --> 00:14:35.000
+组织新鲜保真，可叠加免疫组化与分子检测。
+Fresh, faithful tissue supports IHC and molecular add-ons.
+
+00:14:35.000 --> 00:14:40.000
+细胞学长于筛查，但可靠性不及活检。
+Cytology excels at screening but trails biopsy in reliability.
+
+00:14:40.000 --> 00:14:45.000
+第四，尺度演进仍在继续。
+Fourth, the evolution of scale continues.
+
+00:14:45.000 --> 00:14:50.000
+从器官病理到数字病理与 AI 辅助，观察走向定量。
+From organ pathology to digital and AI support, observation turns quantitative.
+
+00:14:50.000 --> 00:14:55.000
+也要坦白两点局限。
+Two limits must be admitted.
+
+00:14:55.000 --> 00:15:00.000
+形态学观察有主观性，同一张切片可能有不同判断。
+Morphology carries subjectivity; one slide may draw different judgments.
+
+00:15:00.000 --> 00:15:05.000
+免疫组化与分子检测正是来补这个位的。
+IHC and molecular tests exist to fill exactly that gap.
+
+00:15:05.000 --> 00:15:10.000
+我国尸检率偏低，AI 病理仍是辅助地位。
+Autopsy rates in China remain low, and AI pathology stays assistive.
+
+00:15:10.000 --> 00:15:15.000
+本讲画出了全课程的坐标系。
+This lecture drew the coordinate system for the whole course.
+
+00:15:15.000 --> 00:15:20.000
+总论四把钥匙将在后面各讲逐一展开。
+The four keys of general pathology will unfold in later lectures.
+
+00:15:20.000 --> 00:15:25.000
+适应损伤、修复、循环障碍、炎症与肿瘤，一路推进到各论。
+Adaptation and injury, repair, circulatory disorders, inflammation and neoplasia, onward to systemic chapters.
+
+00:15:25.000 --> 00:15:30.000
+感谢大家，绪论部分到此结束。
+Thank you; that concludes the introduction.
+
+00:15:30.000 --> 00:15:35.000
+简单回顾：定义四问、桥梁地位、方法三加二。
+A quick recap: four defining questions, the bridge role, three methods plus two.
+
+00:15:35.000 --> 00:15:40.000
+尺度从器官走到分子，最后诊断的分量来自证据链。
+The scale ran from organs to molecules; the final diagnosis weighs its evidence chain.
+
+00:15:40.000 --> 00:15:45.000
+课后建议对照思考题，把活检、细胞学、尸检再比一遍。
+After class, revisit the review questions and compare the three sampling methods.
+
+00:15:45.000 --> 00:15:50.000
+下次课进入第一章，细胞和组织的适应与损伤。
+Next time we enter chapter one: adaptation and injury of cells and tissues.
+
+00:15:50.000 --> 00:15:55.000
+带着总论的坐标系去听，收获会完全不同。
+Listen with this coordinate system in mind and the payoff differs completely.
+
+00:15:55.000 --> 00:15:59.000
+谢谢大家，我们下节课见。
+Thank you, and see you next lecture.

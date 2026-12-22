@@ -1,0 +1,195 @@
+[ti:比较基因组杂交、生物芯片、基因测序及组学技术与人工智能病理]
+[by:WorkBuddy]
+
+[00:00.00] Hello everyone, this lecture widens the view from one gene to a whole genome.
+[00:05.00] From CGH to microarrays, from sequencing to omics.
+[00:10.00] And finally to artificial intelligence in pathology.
+[00:15.00] One thread: scan, parallelise, read, integrate.
+[00:20.00] What changes is throughput, not logic.
+[00:25.00] Let us begin.
+[00:30.00] This lecture widens the view from one gene to a whole genome.
+[00:35.00] Earlier lectures looked at one locus at a time.
+[00:40.00] Today we look at the whole picture at once.
+[00:45.00] The short version: what changes is throughput, not logic.
+[00:50.00] CGH scans copy number across the genome.
+[00:55.00] Microarrays place thousands of targets side by side.
+[01:00.00] Sequencing reads the sequence base by base.
+[01:05.00] RNA-seq and methylation add expression and epigenetics.
+[01:10.00] Bioinformatics turns data into annotation.
+[01:15.00] AI pathology turns a slide into an image a model can read.
+[01:20.00] One thread: scan, parallelise, read, then integrate.
+[01:25.00] Scanning answers where something is gained or lost.
+[01:30.00] Parallelising answers the state of thousands of targets at once.
+[01:35.00] Reading answers what that stretch actually says.
+[01:40.00] These steps replace nothing; they trade.
+[01:45.00] They trade resolution, throughput and cost.
+[01:50.00] Every trade has a price.
+[01:55.00] This lecture is about those prices and what they buy.
+[02:00.00] Start with a patient who has advanced lung cancer.
+[02:05.00] The doctor did not test EGFR alone.
+[02:10.00] A panel covering more than five hundred genes was ordered.
+[02:15.00] It reads EGFR, ALK, ROS1, KRAS, BRAF and MET together.
+[02:20.00] It also reports TMB, MSI and PD-L1.
+[02:25.00] These results decide the treatment together.
+[02:30.00] If a target is found, a targeted drug follows.
+[02:35.00] If not, but the markers fit, immunotherapy is considered.
+[02:40.00] So the question is not whether to test.
+[02:45.00] The question is how much to test at once.
+[02:50.00] Single-gene testing knocks on one door at a time.
+[02:55.00] A large panel opens all the doors at once.
+[03:00.00] The price is data volume and interpretive difficulty.
+[03:05.00] There are also cost and ethical questions.
+[03:10.00] This is pathology in the era of precision medicine.
+[03:15.00] The report is no longer one conclusion.
+[03:20.00] It is a set of conditions that can be combined.
+[03:25.00] This lecture explains how the techniques make that possible.
+[03:30.00] Three views correspond to three families of techniques.
+[03:35.00] The first is scanning: CGH reads copy number genome-wide.
+[03:40.00] Tumour DNA is labelled green, normal DNA red.
+[03:45.00] More green means gain, more red means loss.
+[03:50.00] It needs no prior knowledge of where the lesion is.
+[03:55.00] Its resolution is about five to ten megabases.
+[04:00.00] Array CGH fixes probes on a chip and reaches kilobase level.
+[04:05.00] The second is parallelising: a chip tests thousands of targets at once.
+[04:10.00] Gene chips read expression, protein chips read proteins and antibodies.
+[04:15.00] Parallelising buys breadth.
+[04:20.00] The third is reading: sequencing reads the order base by base.
+[04:25.00] Sanger is accurate but reads one molecule at a time.
+[04:30.00] NGS reads hundreds of thousands to millions in parallel.
+[04:35.00] Third-generation sequencing is single-molecule with long reads.
+[04:40.00] These three views do not replace one another.
+[04:45.00] They sit at three different resolutions.
+[04:50.00] Scanning sees the pattern, parallelising sees the profile, reading sees the letters.
+[04:55.00] Hold these three sentences and the rest stays clear.
+[05:00.00] The picture is clearer when the techniques are arranged as a chain.
+[05:05.00] The first segment is scanning.
+[05:10.00] CGH and array CGH give the pattern of copy number.
+[05:15.00] They tell you which region is gained and which is lost.
+[05:20.00] The second segment is parallelising.
+[05:25.00] A chip reads the state of thousands of targets at once.
+[05:30.00] Expression profiles and protein profiles live here.
+[05:35.00] The third segment is reading.
+[05:40.00] Sanger, NGS and third-generation platforms read the sequence.
+[05:45.00] Mutations, fusions and indels live here.
+[05:50.00] The fourth segment is interpretation.
+[05:55.00] Bioinformatics annotates, integrates and visualises.
+[06:00.00] Artificial intelligence turns images into measurable features.
+[06:05.00] The four segments are continuous.
+[06:10.00] The earlier one gives scope, the later one gives detail.
+[06:15.00] Remove any segment and the conclusion collapses.
+[06:20.00] One sentence on the report rests on all four.
+[06:25.00] That is how molecular pathology works.
+[06:30.00] This slide draws CGH as a pipeline.
+[06:35.00] Genomic DNA is first extracted from the tumour.
+[06:40.00] It is labelled with a green fluorophore.
+[06:45.00] DNA is then extracted from a normal control.
+[06:50.00] That is labelled red.
+[06:55.00] The two are mixed in equal amounts.
+[07:00.00] The mixture is applied to normal metaphase chromosomes.
+[07:05.00] Competitive in situ hybridisation follows.
+[07:10.00] At each locus the two DNA populations compete.
+[07:15.00] Whichever is more abundant gives the stronger colour.
+[07:20.00] Every chromosome is scanned under the fluorescence microscope.
+[07:25.00] The green to red intensity ratio is calculated.
+[07:30.00] Green above red means gain.
+[07:35.00] Red above green means loss.
+[07:40.00] Equal red and green means normal.
+[07:45.00] One experiment covers the whole genome.
+[07:50.00] The price is a resolution of only five to ten megabases.
+[07:55.00] Point mutations and balanced translocations stay invisible.
+[08:00.00] This table lists seven techniques for comparison.
+[08:05.00] CGH and array CGH read copy number.
+[08:10.00] Gene chips read expression profiles.
+[08:15.00] Protein chips read proteins and antibodies.
+[08:20.00] Sanger reads a single sequence.
+[08:25.00] NGS reads hundreds of genes up to a whole genome.
+[08:30.00] RNA-seq reads the transcriptome.
+[08:35.00] AI pathology reads image features.
+[08:40.00] Resolution runs from megabases down to single bases.
+[08:45.00] Throughput runs from one sequence to millions.
+[08:50.00] Cost fell from three billion dollars to about one thousand.
+[08:55.00] That happened in twenty years.
+[09:00.00] Choosing a technique starts with the question.
+[09:05.00] Ask about copy number and choose CGH.
+[09:10.00] Ask about expression and choose a chip or RNA-seq.
+[09:15.00] Ask about sequence and choose Sanger or NGS.
+[09:20.00] Ask about images and choose AI.
+[09:25.00] The question decides the tool.
+[09:30.00] A readout is not a number, it is the language of treatment.
+[09:35.00] Co-deletion of 1p/19q in glioma.
+[09:40.00] It points to oligodendroglioma and to chemosensitivity.
+[09:45.00] EGFR amplification points to glioblastoma.
+[09:50.00] HER2 amplification in breast cancer sits at 17q12.
+[09:55.00] Gain of 8q24 points to MYC.
+[10:00.00] Loss of 3p in renal cell carcinoma.
+[10:05.00] That is where the VHL gene lies.
+[10:10.00] The 22q11.2 microdeletion seen in prenatal testing.
+[10:15.00] It defines DiGeorge syndrome.
+[10:20.00] Characteristic translocations in soft tissue tumours.
+[10:25.00] They often cast the deciding vote in differential diagnosis.
+[10:30.00] Liquid biopsy looks for ctDNA in peripheral blood.
+[10:35.00] When tissue is unavailable, it is the alternative.
+[10:40.00] Septin9 methylation is used to screen for colorectal cancer.
+[10:45.00] Methylation inhibitors are used in myelodysplastic syndrome.
+[10:50.00] Every readout must return to a decision.
+[10:55.00] A readout that cannot is just data.
+[11:00.00] Molecular testing is also a chain.
+[11:05.00] Step one: clinical context and morphology set the direction.
+[11:10.00] Step two: choose the level of technique.
+[11:15.00] Copy number uses CGH, expression uses a chip or RNA-seq.
+[11:20.00] Sequence uses Sanger or NGS.
+[11:25.00] Step three: sample and nucleic acid quality control.
+[11:30.00] Degraded nucleic acid cannot give a reliable result.
+[11:35.00] Step four: run the assay.
+[11:40.00] Step five: bioinformatic analysis.
+[11:45.00] Alignment, variant annotation and filtering.
+[11:50.00] Step six: multi-omics integration.
+[11:55.00] Step seven: the report and treatment recommendations.
+[12:00.00] Step eight: archiving and review.
+[12:05.00] Every step has a quality control point.
+[12:10.00] Positive and negative controls are not a formality.
+[12:15.00] The annotation version must be traceable.
+[12:20.00] Otherwise the conclusion cannot be reviewed.
+[12:25.00] One broken link and the report is unreliable.
+[12:30.00] This slide lists eight points most easily confused.
+[12:35.00] First, CGH reads copy number, not point mutations.
+[12:40.00] Second, more green means gain of tumour DNA.
+[12:45.00] Reverse the direction and the whole conclusion flips.
+[12:50.00] Third, aCGH differs from CGH in carrier and resolution.
+[12:55.00] Fourth, a chip reads an expression profile, not a sequence.
+[13:00.00] High expression does not mean a mutation is present.
+[13:05.00] Fifth, Sanger is accurate and NGS is fast; that is a division of labour.
+[13:10.00] Sixth, third-generation reads are long but slightly less accurate.
+[13:15.00] Seventh, methylation does not change the DNA sequence.
+[13:20.00] It belongs to the epigenetic layer and is not a mutation.
+[13:25.00] Eighth, AI is an assistive tool.
+[13:30.00] The final diagnosis remains the pathologist's responsibility.
+[13:35.00] These eight are examination favourites.
+[13:40.00] They also cause real clinical errors.
+[13:45.00] Method: first ask whether it reads copy number, expression or sequence.
+[13:50.00] Then ask whether it scans, parallelises or reads.
+[13:55.00] Two questions and you rarely go wrong.
+[14:00.00] Let us close on the main thread of this lecture.
+[14:05.00] First, CGH widens the view to the whole genome.
+[14:10.00] It gives the pattern, not the detail.
+[14:15.00] Second, chips raise throughput to tens of thousands.
+[14:20.00] One experiment yields a whole profile.
+[14:25.00] Third, sequencing pushes resolution to a single base.
+[14:30.00] The three generations divide the work rather than replace each other.
+[14:35.00] Fourth, omics stacks the layers.
+[14:40.00] Genome, transcriptome, epigenome and proteome.
+[14:45.00] Plus radiomics and clinical information.
+[14:50.00] Bioinformatics stitches them together.
+[14:55.00] Artificial intelligence adds power at the image layer.
+[15:00.00] But AI remains an assistant.
+[15:05.00] Diagnostic responsibility stays with the pathologist.
+[15:10.00] Four lectures of technique end here.
+[15:15.00] From preparation to molecules, from molecules to panorama.
+[15:20.00] Next, put these tools back into disease.
+[15:25.00] Re-read every system through integrated diagnosis.
+[15:30.00] Recap: scan, parallelise, read, integrate.
+[15:35.00] CGH competes two colours; more green means gain.
+[15:40.00] A chip reads thousands of targets at once.
+[15:45.00] The three sequencing generations divide the work.
+[15:50.00] After class, write out the similarities and differences between CGH and FISH.
+[15:55.00] From the next lecture, use these tools to re-read specific diseases.

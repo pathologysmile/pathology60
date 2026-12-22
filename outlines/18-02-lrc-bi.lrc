@@ -1,0 +1,387 @@
+[ti:电子显微镜、显微切割、激光扫描共聚焦与超分辨显微成像]
+[by:WorkBuddy]
+
+[00:00.00] 各位好，这一讲把尺度再推小一层。
+[00:00.00] Hello everyone, this lecture pushes the scale down one more level.
+[00:05.00] 从微米走到纳米，看细胞里的零件。
+[00:05.00] From micrometres to nanometres, into the parts of the cell.
+[00:10.00] 四种技术：电镜、显微切割、共聚焦、超分辨。
+[00:10.00] Four techniques: electron microscopy, microdissection, confocal, super-resolution.
+[00:15.00] 电镜看内部与表面，切割把细胞挑出来。
+[00:15.00] EM looks inside and outside; microdissection picks cells out.
+[00:20.00] 共聚焦做光学切片，超分辨挑战衍射极限。
+[00:20.00] Confocal gives optical sections; super-resolution challenges the diffraction limit.
+[00:25.00] 分辨率每进一步，诊断就多一层证据。
+[00:25.00] Every step in resolution adds a layer of diagnostic evidence.
+[00:30.00] 这一讲把尺度再推小一层。
+[00:30.00] This lecture pushes the scale down one more level.
+[00:35.00] 从微米走到纳米。
+[00:35.00] From micrometres into nanometres.
+[00:40.00] 四种技术：电镜、显微切割、共聚焦、超分辨。
+[00:40.00] Four techniques: EM, microdissection, confocal and super-resolution.
+[00:45.00] 电镜看细胞里的零件。
+[00:45.00] Electron microscopy looks at the parts inside a cell.
+[00:50.00] 显微切割把想要的细胞挑出来。
+[00:50.00] Microdissection picks out exactly the cells you want.
+[00:55.00] 共聚焦把厚标本切成光学薄片。
+[00:55.00] Confocal turns a thick specimen into optical slices.
+[01:00.00] 超分辨则直接挑战衍射极限。
+[01:00.00] Super-resolution takes on the diffraction limit directly.
+[01:05.00] 本讲对应教材第十九章第三到五节。
+[01:05.00] The lecture covers Chapter Nineteen, sections three to five.
+[01:10.00] 掌握透射电镜和扫描电镜的原理。
+[01:10.00] Master the principles of transmission and scanning EM.
+[01:15.00] 还有共聚焦的针孔成像。
+[01:15.00] And the pinhole imaging of confocal microscopy.
+[01:20.00] 熟悉显微切割和超分辨的概念。
+[01:20.00] Be familiar with microdissection and the idea of super-resolution.
+[01:25.00] 重点是四种技术各看什么。
+[01:25.00] The key point is what each technique can see.
+[01:30.00] 难点是阿贝极限为什么不可越。
+[01:30.00] The difficulty is why the Abbe limit cannot be crossed.
+[01:35.00] 以及超分辨是怎么绕过去的。
+[01:35.00] And how super-resolution gets around it.
+[01:40.00] 一句话先放在这里。
+[01:40.00] One sentence to keep in mind.
+[01:45.00] 分辨率每进一步，诊断就多一层证据。
+[01:45.00] Every gain in resolution adds a layer of diagnostic evidence.
+[01:50.00] 下面从一例肾活检说起。
+[01:50.00] Let us begin with one renal biopsy.
+[01:55.00] 那一例，光镜真的说不清。
+[01:55.00] That case was truly unclear under the light microscope.
+[02:00.00] 一位肾病患者做了肾活检。
+[02:00.00] A patient with kidney disease undergoes renal biopsy.
+[02:05.00] 光镜下肾小球病变不典型。
+[02:05.00] Under the light microscope the glomerular changes are atypical.
+[02:10.00] 系膜细胞略增多，诊断拿不准。
+[02:10.00] There is slight mesangial hypercellularity and the diagnosis hesitates.
+[02:15.00] 送电镜，结果很快回来。
+[02:15.00] The sample goes to electron microscopy and the answer returns quickly.
+[02:20.00] 上皮侧见到驼峰样电子致密物。
+[02:20.00] Subepithelial hump-like electron-dense deposits are seen.
+[02:25.00] 诊断立刻明确：急性弥漫性增生性肾炎。
+[02:25.00] The diagnosis is immediate: acute diffuse proliferative glomerulonephritis.
+[02:30.00] 为什么光镜看不到，电镜能看到。
+[02:30.00] Why could light microscopy not see what EM saw?
+[02:35.00] 因为致密物的大小在纳米级。
+[02:35.00] Because the deposits are nanometre-sized.
+[02:40.00] 光镜的分辨率极限约二百纳米。
+[02:40.00] The resolution limit of light microscopy is about two hundred nanometres.
+[02:45.00] 电子束波长只有零点零零四纳米。
+[02:45.00] The electron beam wavelength is only zero point zero zero four nanometres.
+[02:50.00] 电镜分辨率能到零点一到零点二纳米。
+[02:50.00] EM resolution reaches zero point one to zero point two nanometres.
+[02:55.00] 提高了一千到一万倍。
+[02:55.00] That is a thousand to ten thousand fold improvement.
+[03:00.00] 这就是这一讲的起点。
+[03:00.00] This is where the lecture starts.
+[03:05.00] 不是设备更贵，是物理尺度不同。
+[03:05.00] Not a costlier machine, but a different physical scale.
+[03:10.00] 看得见什么，取决于用什么看。
+[03:10.00] What you can see depends on what you look with.
+[03:15.00] 这句话贯穿后面四种技术。
+[03:15.00] That sentence runs through all four techniques.
+[03:20.00] 先记住这一个病例。
+[03:20.00] Keep this case in mind.
+[03:25.00] 后面所有技术都为它服务。
+[03:25.00] Every technique that follows serves it.
+[03:30.00] 分辨率不是放大倍数，是能分开两点。
+[03:30.00] Resolution is the smallest distance at which two points stay separate.
+[03:35.00] 光镜受可见光波长限制。
+[03:35.00] Light microscopy is limited by the wavelength of visible light.
+[03:40.00] 波长四百到七百纳米。
+[03:40.00] That wavelength runs from four hundred to seven hundred nanometres.
+[03:45.00] 最佳分辨率约二百纳米。
+[03:45.00] The best resolution is therefore about two hundred nanometres.
+[03:50.00] 这就是阿贝极限。
+[03:50.00] This is the Abbe limit.
+[03:55.00] 公式是 d 等于零点六一乘波长除以数值孔径。
+[03:55.00] The formula is d equals zero point six one lambda over NA.
+[04:00.00] 想提高分辨率，只有两条路。
+[04:00.00] There are only two ways to improve resolution.
+[04:05.00] 一是缩短波长，于是有了电子束。
+[04:05.00] One is to shorten the wavelength, which brings the electron beam.
+[04:10.00] 二是绕过衍射，于是有了超分辨。
+[04:10.00] The other is to bypass diffraction, which brings super-resolution.
+[04:15.00] 电镜走的是第一条路。
+[04:15.00] Electron microscopy takes the first road.
+[04:20.00] 电子束波长极短，分辨率到零点一纳米。
+[04:20.00] The electron wavelength is tiny, reaching zero point one nanometres.
+[04:25.00] 超分辨走的是第二条路。
+[04:25.00] Super-resolution takes the second road.
+[04:30.00] 分辨率做到十到一百纳米。
+[04:30.00] Resolution reaches ten to one hundred nanometres.
+[04:35.00] 细胞内很多结构小于二百纳米。
+[04:35.00] Many intracellular structures are smaller than two hundred nanometres.
+[04:40.00] 突触囊泡、细胞骨架、染色质纤维。
+[04:40.00] Synaptic vesicles, cytoskeletal fibres, chromatin fibres.
+[04:45.00] 光镜下它们只是一团模糊。
+[04:45.00] Under the light microscope they are only a blur.
+[04:50.00] 所以不是看得不够大，是分不开。
+[04:50.00] So the problem is not magnification but separation.
+[04:55.00] 记住这一点，四种技术就串起来了。
+[04:55.00] Hold that and the four techniques connect.
+[05:00.00] 四条技术路线，回答四个不同问题。
+[05:00.00] Four technical routes answer four different questions.
+[05:05.00] 第一条看内部：透射电镜。
+[05:05.00] The first looks inside: transmission electron microscopy.
+[05:10.00] 电子束穿透超薄切片，看细胞器与致密物。
+[05:10.00] The beam crosses ultra-thin sections and reveals organelles and deposits.
+[05:15.00] 第二条看表面：扫描电镜。
+[05:15.00] The second looks at surfaces: scanning electron microscopy.
+[05:20.00] 二次电子成像，立体感强。
+[05:20.00] Secondary electrons give a strong three-dimensional impression.
+[05:25.00] 第三条取细胞：激光捕获显微切割。
+[05:25.00] The third picks cells out: laser capture microdissection.
+[05:30.00] 它不提高分辨率，它解决异质性。
+[05:30.00] It does not raise resolution; it solves heterogeneity.
+[05:35.00] 第四条破极限：超分辨。
+[05:35.00] The fourth breaks the limit: super-resolution.
+[05:40.00] STED、SIM、PALM 与 STORM。
+[05:40.00] STED, SIM, PALM and STORM.
+[05:45.00] 四条路线不是替代，是互补。
+[05:45.00] The four routes complement rather than replace each other.
+[05:50.00] 看内部用 TEM，看表面用 SEM。
+[05:50.00] Use TEM for the inside, SEM for the surface.
+[05:55.00] 要做分子分析，先 LCM 取材。
+[05:55.00] For molecular work, sample first by LCM.
+[06:00.00] 要看活细胞与三维，用共聚焦。
+[06:00.00] For live cells and three dimensions, use confocal.
+[06:05.00] 要看纳米结构，用超分辨。
+[06:05.00] For nanoscale structure, use super-resolution.
+[06:10.00] 一句话：先问要看什么，再选技术。
+[06:10.00] One rule: ask what you need to see, then choose.
+[06:15.00] 反过来选，往往白花钱。
+[06:15.00] Chosen the other way round, money is wasted.
+[06:20.00] 这一页是整讲的坐标系。
+[06:20.00] This slide is the coordinate system of the lecture.
+[06:25.00] 后面逐条展开。
+[06:25.00] The rest unfolds route by route.
+[06:30.00] 电镜制样是一条不能回头的链。
+[06:30.00] EM preparation is a chain with no way back.
+[06:35.00] 第一步取材，离体后数分钟内完成。
+[06:35.00] Step one is sampling, within minutes of removal.
+[06:40.00] 第二步戊二醛前固定，保存膜结构。
+[06:40.00] Step two is glutaraldehyde prefixation, preserving membranes.
+[06:45.00] 第三步锇酸后固定，固定脂质。
+[06:45.00] Step three is osmium tetroxide postfixation, stabilising lipids.
+[06:50.00] 第四步脱水，梯度乙醇或丙酮。
+[06:50.00] Step four is dehydration in graded ethanol or acetone.
+[06:55.00] 第五步环氧树脂包埋，Epon 812。
+[06:55.00] Step five is epoxy embedding with Epon 812.
+[07:00.00] 第六步超薄切片，五十到七十纳米。
+[07:00.00] Step six is ultra-thin sectioning at fifty to seventy nanometres.
+[07:05.00] 捞在铜网上，这一步极易破片。
+[07:05.00] Sections are picked up on copper grids, easily torn at this stage.
+[07:10.00] 第七步醋酸铀与柠檬酸铅双染。
+[07:10.00] Step seven is double staining with uranyl acetate and lead citrate.
+[07:15.00] 加速电压一般六十到一百千伏。
+[07:15.00] Accelerating voltage is usually sixty to one hundred kilovolts.
+[07:20.00] 红虚线是回头路，也是死路。
+[07:20.00] The red dashed line is a return path that leads nowhere.
+[07:25.00] 取材延误，结构自溶，无法补救。
+[07:25.00] Delay sampling and autolysis makes rescue impossible.
+[07:30.00] 所以电镜标本要现取现固定。
+[07:30.00] So EM specimens must be fixed the moment they are taken.
+[07:35.00] 这一点和石蜡标本完全不同。
+[07:35.00] This differs completely from paraffin specimens.
+[07:40.00] 石蜡可以晚一点，电镜不行。
+[07:40.00] Paraffin can wait a little; EM cannot.
+[07:45.00] 因为超微结构经不起等待。
+[07:45.00] Ultrastructure does not tolerate delay.
+[07:50.00] 一句话：电镜的成败在头五分钟。
+[07:50.00] In one line: EM is won or lost in the first five minutes.
+[07:55.00] 后面所有步骤只是把它固定下来。
+[07:55.00] Every later step only preserves that moment.
+[08:00.00] 这张表把五种技术放在一起。
+[08:00.00] This table puts five techniques side by side.
+[08:05.00] 四列：技术、原理、尺度、应用。
+[08:05.00] Four columns: technique, principle, scale, application.
+[08:10.00] 透射电镜靠电子束穿透超薄切片。
+[08:10.00] Transmission EM sends a beam through ultra-thin sections.
+[08:15.00] 分辨率零点一到零点二纳米。
+[08:15.00] Resolution is zero point one to zero point two nanometres.
+[08:20.00] 用于肾活检、肿瘤鉴别和淀粉样变。
+[08:20.00] It serves renal biopsy, tumour typing and amyloidosis.
+[08:25.00] 扫描电镜靠二次电子，看表面形貌。
+[08:25.00] Scanning EM uses secondary electrons to show surface form.
+[08:30.00] 用于细胞表面、足突和血管铸型。
+[08:30.00] It serves cell surfaces, foot processes and vascular casts.
+[08:35.00] 显微切割靠激光熔膜捕获细胞。
+[08:35.00] Microdissection uses a laser to melt a film and capture cells.
+[08:40.00] 它不提高分辨率，解决的是异质性。
+[08:40.00] It does not raise resolution; it solves heterogeneity.
+[08:45.00] 共聚焦靠双针孔共轭聚焦。
+[08:45.00] Confocal relies on two conjugate pinholes.
+[08:50.00] 分辨率比普通荧光提高约一点四倍。
+[08:50.00] Resolution improves about one point four fold over fluorescence.
+[08:55.00] 得到光学切片和三维重建。
+[08:55.00] It yields optical sections and three-dimensional reconstruction.
+[09:00.00] 超分辨有 STED、SIM、PALM 三条路线。
+[09:00.00] Super-resolution runs through STED, SIM and PALM.
+[09:05.00] 分辨率十到一百纳米。
+[09:05.00] Resolution spans ten to one hundred nanometres.
+[09:10.00] 用于纳米结构与膜蛋白聚集。
+[09:10.00] It serves nanoscale structure and membrane protein clustering.
+[09:15.00] 五种技术，五种尺度。
+[09:15.00] Five techniques, five scales.
+[09:20.00] 横着读是区别，竖着读是用途。
+[09:20.00] Read across for differences, down for uses.
+[09:25.00] 记住尺度，就不会选错。
+[09:25.00] Know the scale and you will not choose wrongly.
+[09:30.00] 超微标志，是把诊断钉死的钉子。
+[09:30.00] Ultrastructural markers are the nails that fix a diagnosis.
+[09:35.00] 肾小球上皮侧的驼峰，指向急性弥漫性增生性肾炎。
+[09:35.00] Subepithelial humps point to acute diffuse proliferative glomerulonephritis.
+[09:40.00] 基膜增厚，提示糖尿病肾病。
+[09:40.00] Basement membrane thickening suggests diabetic nephropathy.
+[09:45.00] 基膜内条带状高密度沉积，是致密物沉积病。
+[09:45.00] Ribbon-like dense deposits within the membrane mean dense-deposit disease.
+[09:50.00] 足细胞足突融合，要在扫描电镜下看。
+[09:50.00] Podocyte foot-process effacement is read on scanning EM.
+[09:55.00] 淀粉样变是七到十纳米无分支原纤维。
+[09:55.00] Amyloidosis shows seven to ten nanometre non-branching fibrils.
+[10:00.00] 杂乱排列，这是它的形态签名。
+[10:00.00] Their haphazard arrangement is the morphological signature.
+[10:05.00] 肿瘤鉴别更依赖超微结构。
+[10:05.00] Tumour typing depends even more on ultrastructure.
+[10:10.00] 鳞癌有张力原纤维和桥粒。
+[10:10.00] Squamous carcinoma shows tonofilaments and desmosomes.
+[10:15.00] 腺癌有微绒毛和紧密连接。
+[10:15.00] Adenocarcinoma shows microvilli and tight junctions.
+[10:20.00] 黑色素瘤有前黑色素小体和黑色素小体。
+[10:20.00] Melanoma shows premelanosomes and melanosomes.
+[10:25.00] 横纹肌肉瘤有肌节和 Z 带。
+[10:25.00] Rhabdomyosarcoma shows sarcomeres and Z bands.
+[10:30.00] 神经内分泌肿瘤有核心致密颗粒。
+[10:30.00] Neuroendocrine tumours show core-dense granules.
+[10:35.00] 直径一百到二百纳米，很典型。
+[10:35.00] They measure one hundred to two hundred nanometres, very typical.
+[10:40.00] 血管肉瘤有 Weibel-Palade 小体。
+[10:40.00] Angiosarcoma shows Weibel-Palade bodies.
+[10:45.00] 一个结构，一个诊断方向。
+[10:45.00] One structure, one diagnostic direction.
+[10:50.00] 这就是电镜至今不可替代的原因。
+[10:50.00] That is why EM remains irreplaceable.
+[10:55.00] 它看的是细胞的身份证明。
+[10:55.00] It reads the identity card of the cell.
+[11:00.00] 这一页讲技术的演进，尺度一路下行。
+[11:00.00] This slide traces the evolution, with the scale falling steadily.
+[11:05.00] 起点是光镜，分辨率约二百纳米。
+[11:05.00] It starts with light microscopy at about two hundred nanometres.
+[11:10.00] 二十世纪中叶，透射电镜登场。
+[11:10.00] In the mid twentieth century transmission EM arrived.
+[11:15.00] 分辨率进入零点一纳米，病理进入超微时代。
+[11:15.00] Resolution entered zero point one nanometres and pathology entered the ultrastructural era.
+[11:20.00] 电镜一度是诊断的金标准。
+[11:20.00] EM was once the gold standard of diagnosis.
+[11:25.00] 随后免疫组化与分子病理兴起。
+[11:25.00] Then immunohistochemistry and molecular pathology rose.
+[11:30.00] 电镜的常规应用减少了。
+[11:30.00] Routine use of EM declined.
+[11:35.00] 但肾活检和少见肿瘤仍离不开它。
+[11:35.00] But renal biopsy and uncommon tumours still depend on it.
+[11:40.00] 共聚焦带来光学切片和三维重建。
+[11:40.00] Confocal brought optical sections and three-dimensional reconstruction.
+[11:45.00] 厚标本也能逐层看。
+[11:45.00] Thick specimens could now be read layer by layer.
+[11:50.00] 超分辨再往前一步，十到一百纳米。
+[11:50.00] Super-resolution went further, to ten or one hundred nanometres.
+[11:55.00] 二零一四年，诺贝尔化学奖颁给三位先驱。
+[11:55.00] In twenty fourteen the Nobel Prize in Chemistry went to three pioneers.
+[12:00.00] 贝齐格、赫尔和默纳。
+[12:00.00] Betzig, Hell and Moerner.
+[12:05.00] 红虚线是关联显微，CLEM。
+[12:05.00] The red dashed line is correlative microscopy, CLEM.
+[12:10.00] 先荧光定位，再回电镜看超微结构。
+[12:10.00] Localise by fluorescence first, then return to EM for ultrastructure.
+[12:15.00] 两条路合起来，才看得又准又细。
+[12:15.00] Only both roads together give precision and detail.
+[12:20.00] 这就是今天的形态学。
+[12:20.00] That is morphology today.
+[12:25.00] 尺度与特异性同时提高。
+[12:25.00] Scale and specificity rise together.
+[12:30.00] 这一页列八条最容易混的地方。
+[12:30.00] This slide lists eight points most often confused.
+[12:35.00] 第一，透射电镜看内部，扫描电镜看表面。
+[12:35.00] First, transmission EM reads the inside, scanning EM the surface.
+[12:40.00] 两者原理不同，不能互换。
+[12:40.00] Their principles differ and they cannot be swapped.
+[12:45.00] 第二，电镜固定必须几分钟内完成。
+[12:45.00] Second, EM fixation must be completed within minutes.
+[12:50.00] 晚了就是自溶，无法补救。
+[12:50.00] Later means autolysis, and nothing can rescue it.
+[12:55.00] 第三，共聚焦提高的是对比和景深。
+[12:55.00] Third, confocal improves contrast and depth of field.
+[13:00.00] 它并没有突破衍射极限。
+[13:00.00] It does not break the diffraction limit.
+[13:05.00] 第四，光学切片不是切出来的。
+[13:05.00] Fourth, the optical section is not cut out.
+[13:10.00] 是逐层扫描得到的。
+[13:10.00] It is obtained by scanning layer by layer.
+[13:15.00] 第五，超分辨才真正突破阿贝极限。
+[13:15.00] Fifth, super-resolution genuinely crosses the Abbe limit.
+[13:20.00] 分辨率十到一百纳米，因技术而异。
+[13:20.00] Resolution runs ten to one hundred nanometres by method.
+[13:25.00] 第六，显微切割解决异质性。
+[13:25.00] Sixth, microdissection solves heterogeneity.
+[13:30.00] 它不提高分辨率，别搞混。
+[13:30.00] It does not raise resolution, so do not conflate them.
+[13:35.00] 第七，淀粉样变电镜下是原纤维。
+[13:35.00] Seventh, amyloidosis under EM means fibrils.
+[13:40.00] 直径七到十纳米，无分支。
+[13:40.00] Seven to ten nanometres, non-branching.
+[13:45.00] 第八，电镜已不是常规金标准。
+[13:45.00] Eighth, EM is no longer a routine gold standard.
+[13:50.00] 但肾活检和少见肿瘤仍首选。
+[13:50.00] Yet renal biopsy and uncommon tumours still prefer it.
+[13:55.00] 八条记牢，选择技术不会错。
+[13:55.00] Remember these eight and technique selection stays sound.
+[14:00.00] 最后收一下这一讲的主线。
+[14:00.00] Let us close on the main thread of this lecture.
+[14:05.00] 第一，看什么取决于用什么看。
+[14:05.00] First, what you see depends on what you look with.
+[14:10.00] 光镜二百纳米，电镜零点一纳米。
+[14:10.00] Light microscopy two hundred nanometres, EM zero point one.
+[14:15.00] 超分辨十到一百纳米。
+[14:15.00] Super-resolution ten to one hundred nanometres.
+[14:20.00] 第二，四种技术各有分工。
+[14:20.00] Second, the four techniques each have a job.
+[14:25.00] 电镜看内部与表面，切割取细胞。
+[14:25.00] EM reads inside and outside, microdissection takes cells.
+[14:30.00] 共聚焦做光学切片，超分辨破极限。
+[14:30.00] Confocal makes optical sections, super-resolution breaks the limit.
+[14:35.00] 第三，超微标志是诊断的钉子。
+[14:35.00] Third, ultrastructural markers are diagnostic nails.
+[14:40.00] 驼峰、足突、桥粒、肌节、致密颗粒。
+[14:40.00] Humps, foot processes, desmosomes, sarcomeres, dense granules.
+[14:45.00] 每一个都指向一类病。
+[14:45.00] Each points to a class of disease.
+[14:50.00] 第四，技术演进没有终点。
+[14:50.00] Fourth, technical evolution has no endpoint.
+[14:55.00] 从光镜到电镜，从共聚焦到超分辨。
+[14:55.00] From light to electron, from confocal to super-resolution.
+[15:00.00] 再到关联显微，光与电结合。
+[15:00.00] Then correlative microscopy, combining light and electron.
+[15:05.00] 但也要承认局限。
+[15:05.00] But the limits must be admitted.
+[15:10.00] 电镜制样繁琐，取样小，代表性有限。
+[15:10.00] EM preparation is laborious, samples are small and may misrepresent.
+[15:15.00] 超分辨设备昂贵，活细胞成像仍受限。
+[15:15.00] Super-resolution is costly and live imaging remains constrained.
+[15:20.00] 所以选择技术，先问要回答什么问题。
+[15:20.00] So before choosing a technique, ask what question it must answer.
+[15:25.00] 下一讲进入核酸与细胞群。
+[15:25.00] Next lecture moves to nucleic acids and cell populations.
+[15:30.00] 回顾一下：四条路线，三个尺度。
+[15:30.00] Recap: four routes, three scales.
+[15:35.00] 电镜看内部与表面，切割取细胞。
+[15:35.00] EM reads inside and outside; microdissection takes the cells.
+[15:40.00] 共聚焦做光学切片，超分辨破极限。
+[15:40.00] Confocal makes optical sections; super-resolution breaks the limit.
+[15:45.00] 超微标志——驼峰、桥粒、肌节、致密颗粒。
+[15:45.00] Ultrastructural markers: humps, desmosomes, sarcomeres, dense granules.
+[15:50.00] 课后请把 TEM 与 SEM 的区别默写一遍。
+[15:50.00] After class, write out the difference between TEM and SEM.
+[15:55.00] 下次课讲原位杂交、PCR、流式与图像分析。
+[15:55.00] Next time: in situ hybridisation, PCR, flow cytometry and image analysis.

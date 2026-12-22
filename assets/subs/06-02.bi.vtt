@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+各位好，这一讲我们讲肿瘤的生长和扩散。
+Hello everyone, today we discuss how tumors grow and spread.
+
+00:00:05.000 --> 00:00:10.000
+古人把恶性肿瘤叫作癌，字形像岩石，也像蟹足。
+The ancients called malignancy cancer: hard as rock, crawling like a crab.
+
+00:00:10.000 --> 00:00:15.000
+良性肿瘤像个皮球，推得动；恶性像螃蟹，抓得住。
+Benign tumors are like balls you can push; malignant ones grip like crabs.
+
+00:00:15.000 --> 00:00:20.000
+为什么肺癌先到肺门淋巴结，骨肉瘤却直奔肺？
+Why does lung cancer reach hilar nodes first, while osteosarcoma goes straight to lung?
+
+00:00:20.000 --> 00:00:25.000
+这一讲回答两个问题：肿瘤怎么长，又怎么跑。
+This lecture answers two questions: how a tumor grows, and how it travels.
+
+00:00:25.000 --> 00:00:30.000
+十几分钟，把三种生长方式与三条转移途径讲透。
+In fifteen minutes we will cover three growth patterns and three metastatic routes.
+
+00:00:30.000 --> 00:00:35.000
+这一讲对应教材第六章第四节，肿瘤的生长和扩散。
+This lecture covers Chapter Six, Section Four: tumor growth and spread.
+
+00:00:35.000 --> 00:00:40.000
+两个学时，是肿瘤生物学行为最核心的一节。
+Two credit hours, and the core of tumor biology.
+
+00:00:40.000 --> 00:00:45.000
+前修内容是概念、形态、命名与分类三节。
+Prerequisites are the sections on concept, morphology, nomenclature and classification.
+
+00:00:45.000 --> 00:00:50.000
+掌握层面有四块，第一块是三种生长方式。
+Four things to master; the first is the three growth patterns.
+
+00:00:50.000 --> 00:00:55.000
+第二块是影响生长速度的三个因素。
+The second is the three factors governing growth rate.
+
+00:00:55.000 --> 00:01:00.000
+第三块是演进、异质性与肿瘤干细胞。
+The third is progression, heterogeneity and cancer stem cells.
+
+00:01:00.000 --> 00:01:05.000
+第四块是三条转移途径与前哨淋巴结。
+The fourth is the three metastatic routes and the sentinel node.
+
+00:01:05.000 --> 00:01:10.000
+熟悉层面是癌与肉瘤转移途径的差异。
+Be familiar with how carcinoma and sarcoma differ in metastatic route.
+
+00:01:10.000 --> 00:01:15.000
+还有Krukenberg瘤和癌脐这两个名词。
+Also the terms Krukenberg tumor and cancer umbilication.
+
+00:01:15.000 --> 00:01:20.000
+了解层面是肿瘤干细胞、跳跃式与逆行转移。
+Understand cancer stem cells, plus skip and retrograde metastasis.
+
+00:01:20.000 --> 00:01:25.000
+重点是三种生长方式的形态学特点。
+The key point is the morphology of the three growth patterns.
+
+00:01:25.000 --> 00:01:30.000
+以及三条转移途径的机制与好发部位。
+And the mechanisms and sites of the three metastatic routes.
+
+00:01:30.000 --> 00:01:35.000
+难点第一个，生长分数与化疗敏感性的关系。
+First difficulty: growth fraction and chemosensitivity.
+
+00:01:35.000 --> 00:01:40.000
+第二个，前哨淋巴结的临床意义。
+Second: the clinical meaning of the sentinel lymph node.
+
+00:01:40.000 --> 00:01:45.000
+第三个，血道转移的器官亲和性。
+Third: organ tropism in hematogenous metastasis.
+
+00:01:45.000 --> 00:01:50.000
+为什么骨肉瘤去肺，前列腺癌却去脊椎。
+Why osteosarcoma targets lung, while prostate cancer targets spine.
+
+00:01:50.000 --> 00:01:55.000
+这些问题的答案，都在今天的机制图里。
+All answers sit in today's mechanism diagram.
+
+00:01:55.000 --> 00:02:00.000
+先从癌这个字的隐喻说起。
+Let us begin with the metaphor hidden in the character for cancer.
+
+00:02:00.000 --> 00:02:05.000
+这一页先把问题放进真实的标本与病房里。
+This page places the question inside a real specimen and a real ward.
+
+00:02:05.000 --> 00:02:10.000
+乳腺癌切除标本上，能看到蟹足状的白色条纹。
+On a resected breast specimen you can see crab-like white streaks.
+
+00:02:10.000 --> 00:02:15.000
+条纹说明肿瘤已经浸润到胸壁的肌肉与脂肪。
+Those streaks mean the tumor has invaded chest wall muscle and fat.
+
+00:02:15.000 --> 00:02:20.000
+古人造癌字，取的就是岩石般坚硬、向外爬行之意。
+The ancient character for cancer meant rock-hard and crawling outward.
+
+00:02:20.000 --> 00:02:25.000
+良性肿瘤却像一个皮球，边界清楚，推得动。
+A benign tumor, by contrast, is a ball with clear borders you can move.
+
+00:02:25.000 --> 00:02:30.000
+形态差别从哪里来？答案首先是生长方式。
+Where does the difference come from? First, the pattern of growth.
+
+00:02:30.000 --> 00:02:35.000
+第二个追问指向转移：为什么路线如此固定。
+The second question points to spread: why are the routes so fixed?
+
+00:02:35.000 --> 00:02:40.000
+肺癌常先到同侧肺门淋巴结，再谈远处。
+Lung cancer usually reaches the ipsilateral hilar nodes first.
+
+00:02:40.000 --> 00:02:45.000
+骨肉瘤却几乎直奔肺，很少先走淋巴结。
+Osteosarcoma heads almost straight to the lung, rarely via nodes.
+
+00:02:45.000 --> 00:02:50.000
+这不是偶然，解剖结构与血流方向已经写好答案。
+That is no accident; anatomy and blood flow have already answered.
+
+00:02:50.000 --> 00:02:55.000
+所以这一讲其实只回答两个问题。
+So this lecture really answers just two questions.
+
+00:02:55.000 --> 00:03:00.000
+第一，肿瘤以什么方式生长。
+First, in what pattern does a tumor grow?
+
+00:03:00.000 --> 00:03:05.000
+第二，肿瘤沿什么路径扩散。
+Second, along what route does a tumor spread?
+
+00:03:05.000 --> 00:03:10.000
+生长方式决定良恶性的形态学判断。
+Growth pattern determines the morphological judgment of benign versus malignant.
+
+00:03:10.000 --> 00:03:15.000
+扩散路径决定分期、手术范围与随访部位。
+Spread route determines staging, surgical extent and follow-up sites.
+
+00:03:15.000 --> 00:03:20.000
+两者合起来，就是所谓肿瘤的生物学行为。
+Together they make up what we call tumor biologic behavior.
+
+00:03:20.000 --> 00:03:25.000
+病理报告上每一句描述，都在回答这两问。
+Every line of a pathology report answers one of these two questions.
+
+00:03:25.000 --> 00:03:30.000
+下面进入第一块，三种生长方式。
+Now the first block: the three growth patterns.
+
+00:03:30.000 --> 00:03:35.000
+膨胀性生长是实质器官良性肿瘤的典型方式。
+Expansile growth is typical of benign tumors in solid organs.
+
+00:03:35.000 --> 00:03:40.000
+它生长较慢，体积增大时只是推挤周围组织。
+It grows slowly and only pushes surrounding tissue aside.
+
+00:03:40.000 --> 00:03:45.000
+边界清楚，常能形成完整的纤维性包膜。
+Borders are clear, and a complete fibrous capsule often forms.
+
+00:03:45.000 --> 00:03:50.000
+触诊可以推动，手术容易摘除，术后不易复发。
+It is mobile on palpation, easy to remove, and rarely recurs.
+
+00:03:50.000 --> 00:03:55.000
+对局部的影响，主要是挤压而不是破坏。
+Its local effect is compression rather than destruction.
+
+00:03:55.000 --> 00:04:00.000
+外生性生长发生在体表、体腔和管道器官的腔面。
+Exophytic growth occurs on body surfaces, cavities and luminal organs.
+
+00:04:00.000 --> 00:04:05.000
+形态上呈乳头状、息肉状、蕈状或菜花状。
+It looks papillary, polypoid, fungating or cauliflower-like.
+
+00:04:05.000 --> 00:04:10.000
+良性和恶性肿瘤都可以有外生性生长。
+Both benign and malignant tumors can grow exophytically.
+
+00:04:10.000 --> 00:04:15.000
+但恶性者在外生的同时，基底部还在向深部侵袭。
+But a malignant one also invades deeply at its base.
+
+00:04:15.000 --> 00:04:20.000
+中央血供不足导致坏死脱落，形成恶性溃疡。
+Poor central blood supply causes necrosis and shedding, forming a malignant ulcer.
+
+00:04:20.000 --> 00:04:25.000
+溃疡底部高低不平，边缘隆起，这是它的标志。
+An uneven floor with a raised edge is the hallmark.
+
+00:04:25.000 --> 00:04:30.000
+浸润性生长是恶性肿瘤最常见的方式。
+Invasive growth is the commonest pattern of malignant tumors.
+
+00:04:30.000 --> 00:04:35.000
+癌细胞浸润并破坏周围组织，没有包膜。
+Cancer cells infiltrate and destroy surrounding tissue, with no capsule.
+
+00:04:35.000 --> 00:04:40.000
+与邻近正常组织之间，看不到明显界限。
+No clear border can be seen against adjacent normal tissue.
+
+00:04:40.000 --> 00:04:45.000
+触诊固定、活动度小，这是它最实用的体征。
+Fixity and limited mobility on palpation are its most useful signs.
+
+00:04:45.000 --> 00:04:50.000
+手术要把较大范围的周围组织一并切除。
+Surgery must remove a wide margin of surrounding tissue.
+
+00:04:50.000 --> 00:04:55.000
+术中冰冻切片看切缘，帮助决定是否扩大切除。
+Frozen sections of the margin decide whether to extend the resection.
+
+00:04:55.000 --> 00:05:00.000
+一个字记住：良性推、恶性突、浸润抓。
+One line to remember: benign pushes, malignant protrudes, invasive grips.
+
+00:05:00.000 --> 00:05:05.000
+第二块讲速度，为什么有的肿瘤几年不动，有的几个月成块。
+Second block is speed: why some tumors sit still for years while others grow in months.
+
+00:05:05.000 --> 00:05:10.000
+第一个变量是倍增时间，细胞一分为二所需的时间。
+The first variable is doubling time, the time one cell needs to become two.
+
+00:05:10.000 --> 00:05:15.000
+原文有一个反直觉的结论，必须记住。
+The textbook offers a counterintuitive conclusion worth remembering.
+
+00:05:15.000 --> 00:05:20.000
+多数恶性肿瘤细胞的倍增时间，并不比正常细胞更短。
+Most malignant cells do not double faster than normal cells.
+
+00:05:20.000 --> 00:05:25.000
+所以生长迅速，主要不是倍增时间缩短造成的。
+So rapid growth is mainly not caused by a shortened doubling time.
+
+00:05:25.000 --> 00:05:30.000
+第二个变量是生长分数，处于增殖状态的细胞比例。
+The second variable is growth fraction, the share of proliferating cells.
+
+00:05:30.000 --> 00:05:35.000
+细胞周期分G1、S、G2、M四期，DNA复制在S期。
+The cycle has G1, S, G2 and M phases; DNA replicates in S.
+
+00:05:35.000 --> 00:05:40.000
+肿瘤形成初期分裂活跃，生长分数高。
+Early tumors divide actively, so the growth fraction is high.
+
+00:05:40.000 --> 00:05:45.000
+化疗药物干扰细胞增殖，所以生长分数高者敏感。
+Chemotherapy interferes with proliferation, so high growth fraction means sensitivity.
+
+00:05:45.000 --> 00:05:50.000
+非增殖期的G0细胞多，对化疗就不敏感。
+Many resting G0 cells make a tumor chemoresistant.
+
+00:05:50.000 --> 00:05:55.000
+可以先用放疗或手术缩小瘤体，让G0细胞进入周期。
+Shrink the tumor first by radiotherapy or surgery, letting G0 cells re-enter the cycle.
+
+00:05:55.000 --> 00:06:00.000
+第三个变量是肿瘤细胞的生成与死亡比例。
+The third variable is the ratio of cell birth to cell death.
+
+00:06:00.000 --> 00:06:05.000
+营养不足与机体抗肿瘤反应，会让部分细胞凋亡。
+Poor nutrition and host anti-tumor responses kill some cells by apoptosis.
+
+00:06:05.000 --> 00:06:10.000
+生成大于死亡，肿瘤才能持续长大。
+Only when birth exceeds death can a tumor keep growing.
+
+00:06:10.000 --> 00:06:15.000
+促死亡、抑增殖，是治疗的两条基本思路。
+Promoting death and blocking proliferation are the two therapeutic strands.
+
+00:06:15.000 --> 00:06:20.000
+另一个维度是演进，侵袭性随时间增加。
+The other dimension is progression: invasiveness rises over time.
+
+00:06:20.000 --> 00:06:25.000
+演进经数月至数年，表现为生长加快与远处转移。
+Progression spans months to years, with faster growth and distant spread.
+
+00:06:25.000 --> 00:06:30.000
+异质性由此产生，亚克隆在治疗中被筛选出来。
+Heterogeneity follows, as subclones are selected by treatment.
+
+00:06:30.000 --> 00:06:35.000
+扩散分两种，直接蔓延和转移，先分清这两个词。
+Spread has two forms, direct extension and metastasis; separate the words first.
+
+00:06:35.000 --> 00:06:40.000
+局部侵袭是沿组织间隙或神经束膜连续生长。
+Local invasion means continuous growth along tissue spaces or perineural sheaths.
+
+00:06:40.000 --> 00:06:45.000
+直接蔓延破坏邻近器官，瘤体增大，但仍属原发瘤。
+Direct extension destroys adjacent organs and enlarges the mass, still part of the primary.
+
+00:06:45.000 --> 00:06:50.000
+转移是另一回事，癌细胞到达远处，长出同样类型的肿瘤。
+Metastasis is different: cells reach a distant site and grow a tumor of the same type.
+
+00:06:50.000 --> 00:06:55.000
+第一条途径是淋巴道，癌最常走这条路。
+Route one is lymphatic, the commonest path for carcinoma.
+
+00:06:55.000 --> 00:07:00.000
+癌细胞侵入淋巴管，随淋巴流到区域淋巴结。
+Cancer cells enter lymphatics and travel to regional nodes.
+
+00:07:00.000 --> 00:07:05.000
+镜下先聚集在边缘窦，再累及整个淋巴结。
+Microscopically they first collect in the marginal sinus, then involve the whole node.
+
+00:07:05.000 --> 00:07:10.000
+淋巴结因而肿大、变硬，侵出包膜后相邻淋巴结融合。
+The node enlarges and hardens; extracapsular spread fuses adjacent nodes.
+
+00:07:10.000 --> 00:07:15.000
+区域淋巴结之后是下一站，最后经胸导管入血。
+From regional nodes to the next station, finally via the thoracic duct into blood.
+
+00:07:15.000 --> 00:07:20.000
+前哨淋巴结是引流的第一站，阴性者其余转移概率很低。
+The sentinel node is the first station; if negative, other nodes are rarely involved.
+
+00:07:20.000 --> 00:07:25.000
+这就是乳腺癌可以免于腋窝清扫的依据。
+That is why some breast cancer patients avoid axillary dissection.
+
+00:07:25.000 --> 00:07:30.000
+第二条途径是血道，肉瘤多走这条路。
+Route two is hematogenous, the commonest path for sarcoma.
+
+00:07:30.000 --> 00:07:35.000
+静脉壁薄、压力低，癌细胞多经静脉入血。
+Vein walls are thin and pressures low, so tumor cells mostly enter veins.
+
+00:07:35.000 --> 00:07:40.000
+体循环静脉经右心到肺，骨肉瘤肺转移就是这样。
+Systemic veins via the right heart reach the lung, as in osteosarcoma.
+
+00:07:40.000 --> 00:07:45.000
+门静脉系统先到肝，胃肠道癌肝转移就是这样。
+The portal system reaches the liver first, as in gastrointestinal cancer.
+
+00:07:45.000 --> 00:07:50.000
+肺静脉经左心到全身，脑、骨、肾、肾上腺都可受累。
+Pulmonary veins via the left heart reach brain, bone, kidney and adrenal.
+
+00:07:50.000 --> 00:07:55.000
+胸腰骨盆静脉经吻合支入脊椎静脉丛，前列腺癌典型。
+Thoracic, lumbar and pelvic veins connect to the vertebral plexus, typical for prostate cancer.
+
+00:07:55.000 --> 00:08:00.000
+第三条是种植性转移，像播种落在体腔表面。
+Route three is transcoelomic, seeding across body cavity surfaces like seeds.
+
+00:08:00.000 --> 00:08:05.000
+这一页把生长方式与转移途径并成两张小表。
+This page sets growth patterns and metastatic routes side by side.
+
+00:08:05.000 --> 00:08:10.000
+膨胀性以良性为主，有包膜，边界清，可推动。
+Expansile: mostly benign, encapsulated, clear borders, mobile.
+
+00:08:10.000 --> 00:08:15.000
+外生性良恶性均可，向腔面突起，恶性伴基底浸润。
+Exophytic: both types, projecting into a lumen; malignant ones invade at the base.
+
+00:08:15.000 --> 00:08:20.000
+浸润性以恶性为主，无包膜，固定，需扩大切除。
+Invasive: mostly malignant, no capsule, fixed, requiring wide excision.
+
+00:08:20.000 --> 00:08:25.000
+判断生长方式，本质是判断肿瘤与周围组织的关系。
+Judging growth pattern means judging the tumor's relation to surrounding tissue.
+
+00:08:25.000 --> 00:08:30.000
+第二张表只有两行，却最容易考。
+The second table has only two rows, yet it is examined most often.
+
+00:08:30.000 --> 00:08:35.000
+癌来源于上皮组织，多为淋巴道转移。
+Carcinoma arises from epithelium and metastasizes mostly via lymphatics.
+
+00:08:35.000 --> 00:08:40.000
+肉瘤来源于间叶组织，多为血行转移。
+Sarcoma arises from mesenchyme and metastasizes mostly via blood.
+
+00:08:40.000 --> 00:08:45.000
+口诀四个字，癌淋、肉瘤血。
+The mnemonic is four words: carcinoma lymph, sarcoma blood.
+
+00:08:45.000 --> 00:08:50.000
+为什么？癌巢与间质分界清，淋巴管丰富。
+Why? Carcinoma nests are sharply demarcated and lymphatics are abundant.
+
+00:08:50.000 --> 00:08:55.000
+肉瘤细胞弥漫分布，间质血管丰富，容易入血。
+Sarcoma cells spread diffusely in a vascular stroma, so they enter blood easily.
+
+00:08:55.000 --> 00:09:00.000
+记住这条，就能解释很多转移部位的差异。
+Remember this and many metastatic patterns explain themselves.
+
+00:09:00.000 --> 00:09:05.000
+乳腺癌腋窝淋巴结转移，是癌的规律。
+Axillary node spread in breast cancer follows the carcinoma rule.
+
+00:09:05.000 --> 00:09:10.000
+骨肉瘤肺转移，是肉瘤的规律。
+Lung metastasis in osteosarcoma follows the sarcoma rule.
+
+00:09:10.000 --> 00:09:15.000
+但规律总有例外，不能绝对化。
+But every rule has exceptions, so never absolutize.
+
+00:09:15.000 --> 00:09:20.000
+皮肤基底细胞癌是恶性，却很少转移。
+Basal cell carcinoma is malignant yet rarely metastasizes.
+
+00:09:20.000 --> 00:09:25.000
+所以判断要靠形态、生长方式与随访综合。
+Judgment therefore combines morphology, growth pattern and follow-up.
+
+00:09:25.000 --> 00:09:30.000
+表格只是路标，不是判决书。
+A table is a signpost, not a verdict.
+
+00:09:30.000 --> 00:09:35.000
+这一页把机制落到四个临床上常见的名词。
+This page turns mechanisms into four familiar clinical terms.
+
+00:09:35.000 --> 00:09:40.000
+第一个是前哨淋巴结，乳腺癌手术方案的支点。
+First, the sentinel node, the pivot of breast cancer surgery.
+
+00:09:40.000 --> 00:09:45.000
+前哨淋巴结阴性，可避免腋窝清扫，减少淋巴水肿。
+A negative sentinel node allows axillary dissection to be skipped, avoiding lymphedema.
+
+00:09:45.000 --> 00:09:50.000
+第二个是癌脐，血道转移瘤的形态标志。
+Second, cancer umbilication, the morphological marker of hematogenous deposits.
+
+00:09:50.000 --> 00:09:55.000
+瘤结节中央出血坏死下陷，形成脐样的凹陷。
+Central hemorrhage and necrosis make the nodule sink into an umbilicus.
+
+00:09:55.000 --> 00:10:00.000
+血道转移瘤常多发、散在、靠近器官表面。
+Hematogenous deposits are often multiple, scattered and near the organ surface.
+
+00:10:00.000 --> 00:10:05.000
+第三个是Krukenberg瘤，卵巢双侧长大。
+Third, Krukenberg tumor: bilateral ovarian enlargement.
+
+00:10:05.000 --> 00:10:10.000
+镜下是富于黏液的印戒细胞癌弥漫浸润。
+Microscopically, mucin-rich signet ring cells infiltrate diffusely.
+
+00:10:10.000 --> 00:10:15.000
+多来自胃肠道黏液癌，尤其是胃印戒细胞癌。
+It usually comes from gastrointestinal mucinous cancer, especially gastric signet ring carcinoma.
+
+00:10:15.000 --> 00:10:20.000
+要注意，它不一定只经种植性转移形成。
+Note that it does not always arise by transcoelomic seeding.
+
+00:10:20.000 --> 00:10:25.000
+第四个是器官亲和性，血行转移不是随机分布。
+Fourth, organ tropism: hematogenous spread is not random.
+
+00:10:25.000 --> 00:10:30.000
+肺癌去肾上腺和脑，前列腺癌去骨。
+Lung cancer goes to adrenal and brain; prostate cancer goes to bone.
+
+00:10:30.000 --> 00:10:35.000
+胃肠道癌去肝，骨肉瘤去肺，乳腺癌去处最多。
+Gastrointestinal cancer to liver, osteosarcoma to lung, breast cancer to many sites.
+
+00:10:35.000 --> 00:10:40.000
+机制有三条，内皮配体识别、趋化吸引、种子与土壤。
+Three mechanisms: endothelial ligand recognition, chemokine attraction, seed and soil.
+
+00:10:40.000 --> 00:10:45.000
+临床上判断有无血行转移，常规查肺和肝。
+Clinically, chest and liver imaging screen for hematogenous spread.
+
+00:10:45.000 --> 00:10:50.000
+前列腺癌患者腰背痛，先想脊椎骨转移。
+Back pain in a prostate cancer patient should first suggest spinal metastasis.
+
+00:10:50.000 --> 00:10:55.000
+浆膜腔种植常伴积液，积液细胞学很有价值。
+Serosal seeding often brings effusion, and effusion cytology is valuable.
+
+00:10:55.000 --> 00:11:00.000
+四个名词，四把打开临床思维的钥匙。
+Four terms, four keys that open clinical thinking.
+
+00:11:00.000 --> 00:11:05.000
+这一页把前面的内容整理成一条处理流程。
+This page arranges the earlier content into one working pathway.
+
+00:11:05.000 --> 00:11:10.000
+起点是临床发现的肿块，或者影像上的异常。
+The start is a palpable mass or an imaging abnormality.
+
+00:11:10.000 --> 00:11:15.000
+第二步影像评估，看大小、边界与邻近器官关系。
+Step two is imaging: size, borders, relation to adjacent organs.
+
+00:11:15.000 --> 00:11:20.000
+第三步活检取材，取得有代表性的组织。
+Step three is biopsy, obtaining representative tissue.
+
+00:11:20.000 --> 00:11:25.000
+第四步镜下判断，看生长方式、分化程度与组织学类型。
+Step four is microscopy: growth pattern, differentiation, histologic type.
+
+00:11:25.000 --> 00:11:30.000
+膨胀性、外生性还是浸润性，直接指向良恶性。
+Expansile, exophytic or invasive points directly to benign or malignant.
+
+00:11:30.000 --> 00:11:35.000
+第五步评估区域淋巴结，必要时做前哨淋巴结活检。
+Step five assesses regional nodes, with sentinel node biopsy when needed.
+
+00:11:35.000 --> 00:11:40.000
+第六步评估远处转移，常规做肺与肝的影像。
+Step six assesses distant spread, routinely imaging lung and liver.
+
+00:11:40.000 --> 00:11:45.000
+第七步结合TNM确定分期，写进病理报告。
+Step seven combines TNM into a stage written into the report.
+
+00:11:45.000 --> 00:11:50.000
+报告决定手术范围、是否清扫淋巴结、是否化疗。
+The report decides surgical extent, nodal dissection and chemotherapy.
+
+00:11:50.000 --> 00:11:55.000
+这里有两条回路，第一条关于切缘。
+Two loops appear here; the first concerns margins.
+
+00:11:55.000 --> 00:12:00.000
+切缘阳性或可疑，回手术台扩大切除。
+A positive or doubtful margin sends the patient back for wider excision.
+
+00:12:00.000 --> 00:12:05.000
+第二条回路关于影像与随访。
+The second loop concerns imaging and follow-up.
+
+00:12:05.000 --> 00:12:10.000
+影像暂时未见转移，不等于以后不出现。
+No metastasis on imaging does not mean none will appear.
+
+00:12:10.000 --> 00:12:15.000
+所以按期随访，重复影像与必要的活检。
+So follow-up repeats imaging and, when needed, biopsy.
+
+00:12:15.000 --> 00:12:20.000
+直接蔓延与转移的区分，也在这条链上完成。
+Separating direct extension from metastasis also happens along this chain.
+
+00:12:20.000 --> 00:12:25.000
+原发瘤的延续是蔓延，远处同样类型才是转移。
+Continuity of the primary is extension; a same-type tumor far away is metastasis.
+
+00:12:25.000 --> 00:12:30.000
+流程走完，才有一份可以执行的病理报告。
+Only when the pathway closes do we have an executable pathology report.
+
+00:12:30.000 --> 00:12:35.000
+最后梳理七个易错点，先记一条铁律。
+We close with seven pitfalls, starting from one iron rule.
+
+00:12:35.000 --> 00:12:40.000
+转移一定是恶性，但恶性不一定都转移。
+Metastasis always means malignant, but malignant does not always metastasize.
+
+00:12:40.000 --> 00:12:45.000
+皮肤基底细胞癌就是那个经典例外。
+Basal cell carcinoma of the skin is the classic exception.
+
+00:12:45.000 --> 00:12:50.000
+第一个坑，把生长迅速归因于倍增时间缩短。
+Pitfall one: blaming rapid growth on a shortened doubling time.
+
+00:12:50.000 --> 00:12:55.000
+原文明确说，多数恶性肿瘤的倍增时间并不缩短。
+The textbook states clearly that most malignant doubling times are not shorter.
+
+00:12:55.000 --> 00:13:00.000
+第二个坑，认为外生性生长就是良性。
+Pitfall two: assuming exophytic growth means benign.
+
+00:13:00.000 --> 00:13:05.000
+良恶性都能外生，恶性者基底部有浸润。
+Both types grow exophytically; malignant ones invade at the base.
+
+00:13:05.000 --> 00:13:10.000
+第三个坑，把直接蔓延当成转移。
+Pitfall three: calling direct extension metastasis.
+
+00:13:10.000 --> 00:13:15.000
+它仍然是原发瘤的一部分或者延续。
+It remains part of, or a continuation of, the primary tumor.
+
+00:13:15.000 --> 00:13:20.000
+第四个坑，说Krukenberg瘤只经种植性转移。
+Pitfall four: saying Krukenberg tumor arises only by transcoelomic seeding.
+
+00:13:20.000 --> 00:13:25.000
+它也可以经淋巴道或者血道形成。
+It can also form through lymphatic or hematogenous spread.
+
+00:13:25.000 --> 00:13:30.000
+第五个坑，混淆跳跃式转移与逆行转移。
+Pitfall five: confusing skip metastasis with retrograde metastasis.
+
+00:13:30.000 --> 00:13:35.000
+一个越过引流淋巴结，一个方向逆行。
+One bypasses draining nodes; the other runs against the flow.
+
+00:13:35.000 --> 00:13:40.000
+第六个坑，只背癌淋肉瘤血，不会用。
+Pitfall six: reciting the mnemonic without applying it.
+
+00:13:40.000 --> 00:13:45.000
+前列腺癌患者腰背痛，应先想脊椎骨转移。
+Back pain in prostate cancer should first suggest spinal metastasis.
+
+00:13:45.000 --> 00:13:50.000
+第七个坑，忘了生长分数决定化疗敏感性。
+Pitfall seven: forgetting that growth fraction determines chemosensitivity.
+
+00:13:50.000 --> 00:13:55.000
+解法是，先分长法与跑法，再看部位与血流。
+The fix: separate how it grows from how it travels, then check site and flow.
+
+00:13:55.000 --> 00:14:00.000
+长法看边界与包膜，跑法看淋巴、血道与体腔。
+Growth means borders and capsule; travel means lymphatics, blood and cavities.
+
+00:14:00.000 --> 00:14:05.000
+收束全讲，四条结论带走。
+Four conclusions close this lecture.
+
+00:14:05.000 --> 00:14:10.000
+第一，三种生长方式对应三种生物学行为。
+First, the three growth patterns correspond to three biologic behaviors.
+
+00:14:10.000 --> 00:14:15.000
+膨胀性推挤，外生性突起，浸润性破坏。
+Expansile pushes, exophytic protrudes, invasive destroys.
+
+00:14:15.000 --> 00:14:20.000
+第二，生长速度看三个变量，不看倍增时间。
+Second, growth rate depends on three variables, not on doubling time.
+
+00:14:20.000 --> 00:14:25.000
+生长分数高者对化疗敏感，这是治疗策略的基础。
+A high growth fraction predicts chemosensitivity, which shapes treatment strategy.
+
+00:14:25.000 --> 00:14:30.000
+第三，扩散要分清直接蔓延与转移。
+Third, spread must be split into direct extension and metastasis.
+
+00:14:30.000 --> 00:14:35.000
+三条途径，淋巴道、血道、种植性。
+Three routes: lymphatic, hematogenous, transcoelomic.
+
+00:14:35.000 --> 00:14:40.000
+癌多淋巴道，肉瘤多血道，这是最省力的记忆。
+Carcinoma lymph, sarcoma blood is the most economical memory.
+
+00:14:40.000 --> 00:14:45.000
+第四，转移有器官亲和性，随访要有针对性。
+Fourth, organ tropism exists, so follow-up should be targeted.
+
+00:14:45.000 --> 00:14:50.000
+也要坦白两点局限。
+Two limitations must be admitted.
+
+00:14:50.000 --> 00:14:55.000
+器官亲和性的机制仍未完全阐明，种子与土壤只是学说。
+The mechanism of organ tropism is still unclear; seed and soil remains a theory.
+
+00:14:55.000 --> 00:15:00.000
+前哨淋巴结阴性，仍不能排除微转移的存在。
+A negative sentinel node cannot exclude micrometastasis.
+
+00:15:00.000 --> 00:15:05.000
+本讲的定位，是把生物学行为讲成可判断的形态。
+This lecture's role is to turn biologic behavior into judgeable morphology.
+
+00:15:05.000 --> 00:15:10.000
+下一步是分级与分期，把这些形态转成数字。
+Next comes grading and staging, converting morphology into numbers.
+
+00:15:10.000 --> 00:15:15.000
+再往后是常见肿瘤举例，把规律落到具体病种。
+Then common tumor examples, grounding rules in specific entities.
+
+00:15:15.000 --> 00:15:20.000
+然后是癌前病变与原位癌，讲早诊早治。
+After that, precancerous lesions and carcinoma in situ for early detection.
+
+00:15:20.000 --> 00:15:25.000
+最后是分子基础与环境致瘤因素，回到病因。
+Finally molecular basis and environmental carcinogens, returning to causes.
+
+00:15:25.000 --> 00:15:30.000
+感谢大家，这一讲到此结束。
+Thank you; this lecture ends here.
+
+00:15:30.000 --> 00:15:35.000
+简单回顾：三种生长方式，三条转移途径。
+A quick recap: three growth patterns, three metastatic routes.
+
+00:15:35.000 --> 00:15:40.000
+良性推、恶性突、浸润抓，一句话记住形态。
+Benign pushes, malignant protrudes, invasive grips, one line for morphology.
+
+00:15:40.000 --> 00:15:45.000
+癌淋肉瘤血，再补一句前哨淋巴结。
+Carcinoma lymph, sarcoma blood, plus the sentinel node.
+
+00:15:45.000 --> 00:15:50.000
+课后建议对照思考题，把癌脐与Krukenberg瘤再写一遍。
+After class, rewrite the definitions of cancer umbilication and Krukenberg tumor.
+
+00:15:50.000 --> 00:15:55.000
+下一讲进入分级与分期，看T2N1M0怎么读。
+Next lecture covers grading and staging, and how to read T2N1M0.
+
+00:15:55.000 --> 00:15:59.000
+谢谢大家，我们下节课见。
+Thank you, and see you next time.

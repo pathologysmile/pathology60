@@ -1,0 +1,387 @@
+[ti:肿瘤的分子基础与环境致瘤因素：两次打击与三类致癌物]
+[by:WorkBuddy]
+
+[00:00.00] 各位好，这一讲我们进入肿瘤的分子层面。
+[00:00.00] Hello everyone, today we move to the molecular level of cancer.
+[00:05.00] 前面讲的是形态、生长、扩散和癌前病变。
+[00:05.00] We have covered morphology, growth, spread and precancerous lesions.
+[00:10.00] 这一讲要回答：细胞里到底发生了什么改变。
+[00:10.00] This lecture asks what actually changes inside the cell.
+[00:15.00] 以及环境中的哪些因素在推动这些改变。
+[00:15.00] And which environmental factors drive those changes.
+[00:20.00] 先从一个临床问题开始。
+[00:20.00] Let us begin with a clinical question.
+[00:25.00] 为什么有的孩子双眼同时长视网膜母细胞瘤？
+[00:25.00] Why do some children develop bilateral retinoblastoma?
+[00:30.00] 这一讲对应教材第六章第十到十二节。
+[00:30.00] This lecture covers Chapter Six, Sections Ten to Twelve.
+[00:35.00] 内容是肿瘤的分子基础、环境致瘤因素和肿瘤与遗传。
+[00:35.00] The content is the molecular basis, environmental carcinogens, and heredity.
+[00:40.00] 两个学时，把肿瘤发生拆到基因与环境两个层面。
+[00:40.00] Two credit hours, splitting carcinogenesis into genes and environment.
+[00:45.00] 掌握层面有四块，第一是癌基因与原癌基因。
+[00:45.00] Four things to master; first, oncogenes and proto-oncogenes.
+[00:50.00] 第二是原癌基因激活的三种方式。
+[00:50.00] Second, the three mechanisms of proto-oncogene activation.
+[00:55.00] 第三是肿瘤抑制基因，重点是RB与TP53。
+[00:55.00] Third, tumor suppressor genes, especially RB and TP53.
+[01:00.00] 第四是化学、物理、生物三类致瘤因素。
+[01:00.00] Fourth, chemical, physical and biologic carcinogens.
+[01:05.00] 熟悉层面是凋亡调节、端粒酶与永生化。
+[01:05.00] Be familiar with apoptosis regulation, telomerase and immortalization.
+[01:10.00] 还有血管生成、免疫逃逸和遗传性肿瘤综合征。
+[01:10.00] Also angiogenesis, immune escape and hereditary tumor syndromes.
+[01:15.00] 了解层面是代谢重编程与肿瘤微环境。
+[01:15.00] Understand metabolic reprogramming and the tumor microenvironment.
+[01:20.00] 以及结直肠癌的多步骤发生模型。
+[01:20.00] And the multi-step model of colorectal cancer.
+[01:25.00] 重点是原癌基因激活的三种方式。
+[01:25.00] The key point is the three activation mechanisms.
+[01:30.00] 还有两次打击假说与TP53的基因组守护者功能。
+[01:30.00] Plus the two-hit hypothesis and the guardian-of-the-genome role of TP53.
+[01:35.00] 难点第一个，显性激活与隐性失活的区别。
+[01:35.00] First difficulty: dominant activation versus recessive inactivation.
+[01:40.00] 癌基因一个等位基因改变就够，抑癌基因要两个都失活。
+[01:40.00] One allele is enough for an oncogene, but two for a suppressor.
+[01:45.00] 第二个难点，两次打击如何解释家族性与散发性视网膜母细胞瘤。
+[01:45.00] Second: how two hits explain familial versus sporadic retinoblastoma.
+[01:50.00] 第三个难点，Ras-MAPK通路的先后次序。
+[01:50.00] Third: the order of the Ras-MAPK cascade.
+[01:55.00] 下面从一个临床问题说起。
+[01:55.00] Let us start with a clinical question.
+[02:00.00] 先看一个临床现象。
+[02:00.00] Consider a clinical observation first.
+[02:05.00] 有的孩子很早就出现双眼视网膜母细胞瘤。
+[02:05.00] Some children develop bilateral retinoblastoma very early.
+[02:10.00] 有的成人只在单侧长一个。
+[02:10.00] Some adults develop a single tumor on one side.
+[02:15.00] 同样是RB基因的问题，为什么表现差这么远？
+[02:15.00] Both involve RB, so why such different behavior?
+[02:20.00] Knudson在1974年给出解释，叫两次打击假说。
+[02:20.00] Knudson explained it in 1974 with the two-hit hypothesis.
+[02:25.00] 家族性患者出生时已经中了一枪。
+[02:25.00] Familial patients are born with one hit already.
+[02:30.00] 他从父母继承了一个缺陷的RB等位基因。
+[02:30.00] They inherit one defective RB allele from a parent.
+[02:35.00] 所有体细胞都带着这个缺陷。
+[02:35.00] Every somatic cell carries that defect.
+[02:40.00] 只要另一个正常拷贝再灭活，肿瘤就发生。
+[02:40.00] Only the remaining normal copy must be inactivated, and tumor follows.
+[02:45.00] 所以发病年龄小，双侧多见。
+[02:45.00] Hence early onset and frequent bilateral disease.
+[02:50.00] 散发性患者出生时两个等位基因都是正常的。
+[02:50.00] Sporadic patients are born with two normal alleles.
+[02:55.00] 必须在同一个细胞里连续中两枪。
+[02:55.00] Two hits must occur in the same cell.
+[03:00.00] 两次体细胞突变落在同一个细胞，概率低得多。
+[03:00.00] Two somatic mutations landing in one cell is far less likely.
+[03:05.00] 所以发病晚，多为单侧。
+[03:05.00] Hence later onset and mostly unilateral disease.
+[03:10.00] 一个假说，把遗传与散发的差异统一起来。
+[03:10.00] One hypothesis unifies hereditary and sporadic forms.
+[03:15.00] 它也开启了肿瘤的分子时代。
+[03:15.00] It also opened the molecular era of oncology.
+[03:20.00] 本讲要回答的是：肿瘤细胞带了哪些基因改变。
+[03:20.00] This lecture asks which gene changes a tumor cell carries.
+[03:25.00] 环境因素又如何启动这些改变。
+[03:25.00] And how environmental factors set those changes in motion.
+[03:30.00] 先厘清最基本的一对概念。
+[03:30.00] Let us first clarify a basic pair of concepts.
+[03:35.00] 癌基因最早在研究肿瘤病毒时发现。
+[03:35.00] Oncogenes were first found while studying tumor viruses.
+[03:40.00] 病毒基因组里致瘤必需的RNA序列，叫病毒癌基因。
+[03:40.00] The tumor-causing RNA sequence in a viral genome is the viral oncogene.
+[03:45.00] 正常细胞基因组里与之相似的DNA序列，叫原癌基因。
+[03:45.00] A similar DNA sequence in normal cells is the proto-oncogene.
+[03:50.00] 原癌基因正常时不致肿瘤。
+[03:50.00] A proto-oncogene does not cause tumors when normal.
+[03:55.00] 它编码的是促进细胞生长增殖的蛋白质。
+[03:55.00] It encodes proteins that promote cell growth and proliferation.
+[04:00.00] 包括生长因子、受体、信号转导蛋白和转录因子。
+[04:00.00] These include growth factors, receptors, signal transducers and transcription factors.
+[04:05.00] 原癌基因异常激活，使细胞恶性转化。
+[04:05.00] Abnormal activation drives malignant transformation.
+[04:10.00] 这时它被称为细胞癌基因，例如KRAS、CMYC。
+[04:10.00] It is then called a cellular oncogene, such as KRAS or CMYC.
+[04:15.00] 它编码的产物叫癌蛋白。
+[04:15.00] Its protein product is the oncoprotein.
+[04:20.00] 癌蛋白持续刺激细胞自主生长。
+[04:20.00] The oncoprotein drives autonomous growth continuously.
+[04:25.00] 抑癌基因的作用方向相反。
+[04:25.00] Tumor suppressor genes act in the opposite direction.
+[04:30.00] 它的产物是生长抑制信号。
+[04:30.00] Their products are growth-inhibitory signals.
+[04:35.00] 关键在剂量：必须两个等位基因都失活。
+[04:35.00] Dose matters: both alleles must be inactivated.
+[04:40.00] 纯合型丢失，生长抑制信号才完全丢失。
+[04:40.00] Only homozygous loss abolishes growth suppression completely.
+[04:45.00] 启动子高甲基化也能导致表达障碍。
+[04:45.00] Promoter hypermethylation can also silence expression.
+[04:50.00] 所以癌基因是显性，抑癌基因是隐性。
+[04:50.00] So oncogenes are dominant and suppressors are recessive.
+[04:55.00] 一个踩油门，一个踩刹车，这是全讲的主线。
+[04:55.00] One is the accelerator, the other the brake; that is our main line.
+[05:00.00] 把分子机制分成三组，框架就清楚了。
+[05:00.00] Group the molecular mechanisms into three sets and the frame becomes clear.
+[05:05.00] 第一组是癌基因激活，方向是获得功能。
+[05:05.00] Set one is oncogene activation, a gain of function.
+[05:10.00] 遗传学性质是显性。
+[05:10.00] Its genetic nature is dominant.
+[05:15.00] 一个等位基因改变就足以推动增殖。
+[05:15.00] One altered allele is enough to drive proliferation.
+[05:20.00] 三类方式：点突变、基因扩增、染色体重排。
+[05:20.00] Three routes: point mutation, gene amplification, chromosomal rearrangement.
+[05:25.00] 第二组是抑癌基因失活，方向是失去功能。
+[05:25.00] Set two is tumor suppressor loss, a loss of function.
+[05:30.00] 遗传学性质是隐性。
+[05:30.00] Its genetic nature is recessive.
+[05:35.00] 两个等位基因都要失活，刹车才真正失灵。
+[05:35.00] Both alleles must be lost before the brake truly fails.
+[05:40.00] 代表是RB与TP53。
+[05:40.00] RB and TP53 are the representatives.
+[05:45.00] 第三组是DNA修复基因缺陷。
+[05:45.00] Set three is defective DNA repair genes.
+[05:50.00] 它不直接推动增殖，而是让突变加速累积。
+[05:50.00] They do not drive proliferation directly; they accelerate mutation accumulation.
+[05:55.00] 着色性干皮病就是典型。
+[05:55.00] Xeroderma pigmentosum is the classic example.
+[06:00.00] 患者不能修复紫外线造成的DNA损伤。
+[06:00.00] Patients cannot repair ultraviolet-induced DNA damage.
+[06:05.00] 皮肤癌发生率极高。
+[06:05.00] Skin cancer incidence is extremely high.
+[06:10.00] 三组机制不是并列的清单，而是互相加速。
+[06:10.00] The three sets are not a flat list; they accelerate one another.
+[06:15.00] 修复缺陷让前两组改变更容易发生。
+[06:15.00] Repair defects make the first two sets more likely.
+[06:20.00] 累积到一定程度，细胞就跨过那道门槛。
+[06:20.00] Once damage accumulates past a threshold, the cell crosses the line.
+[06:25.00] 记住这条主线，后面的细节才有位置。
+[06:25.00] Hold this main line, and the details will find their place.
+[06:30.00] 这张图把三条激活路径画在一起。
+[06:30.00] This diagram puts the three activation routes together.
+[06:35.00] 起点是原癌基因，正常状态下受严格调控。
+[06:35.00] The starting point is a proto-oncogene, tightly controlled when normal.
+[06:40.00] 第一条路是点突变。
+[06:40.00] The first route is point mutation.
+[06:45.00] RAS的12号密码子由GGC变成GTC。
+[06:45.00] RAS codon twelve changes from GGC to GTC.
+[06:50.00] 甘氨酸变成缬氨酸。
+[06:50.00] Glycine becomes valine.
+[06:55.00] 突变Ras不能把GTP水解为GDP。
+[06:55.00] Mutant Ras cannot hydrolyze GTP to GDP.
+[07:00.00] 于是它一直停在活性状态。
+[07:00.00] So it stays locked in the active state.
+[07:05.00] 不受上游信号控制，持续促进增殖。
+[07:05.00] Free of upstream control, it drives proliferation continuously.
+[07:10.00] 第二条路是基因扩增。
+[07:10.00] The second route is gene amplification.
+[07:15.00] 拷贝数增加，基因产物过量表达。
+[07:15.00] Copy number rises and the product is overexpressed.
+[07:20.00] 神经母细胞瘤有NMYC扩增。
+[07:20.00] Neuroblastoma shows NMYC amplification.
+[07:25.00] 乳腺癌和胃癌有HER2扩增。
+[07:25.00] Breast and gastric cancer show HER2 amplification.
+[07:30.00] 第三条路是染色体重排。
+[07:30.00] The third route is chromosomal rearrangement.
+[07:35.00] Burkitt淋巴瘤的CMYC易位到14号染色体免疫球蛋白重链位点。
+[07:35.00] In Burkitt lymphoma, CMYC moves to the immunoglobulin heavy chain locus on chromosome fourteen.
+[07:40.00] CML的t(9;22)形成BCR-ABL1融合基因，即费城染色体。
+[07:40.00] In CML, t(9;22) creates the BCR-ABL1 fusion gene, the Philadelphia chromosome.
+[07:45.00] 三条路的终点都一样：癌蛋白持续输出生长信号。
+[07:45.00] All three routes end the same way: oncoprotein output of growth signals.
+[07:50.00] 图下方这条红色虚线是抑癌基因的刹车。
+[07:50.00] The red dashed line below is the suppressor brake.
+[07:55.00] RB与TP53要两个等位基因都失活，刹车才真正失灵。
+[07:55.00] RB and TP53 need both alleles lost before the brake truly fails.
+[08:00.00] 环境致瘤因素分三类，化学、物理、生物。
+[08:00.00] Environmental carcinogens fall into three classes: chemical, physical, biologic.
+[08:05.00] 化学因素分间接与直接，多数是间接的。
+[08:05.00] Chemical agents are indirect or direct; most are indirect.
+[08:10.00] 间接致癌物需要体内代谢活化才起作用。
+[08:10.00] Indirect carcinogens require metabolic activation in the body.
+[08:15.00] 多环芳烃在石油和煤焦油中，最强的是3,4-苯并芘。
+[08:15.00] Polycyclic aromatic hydrocarbons occur in petroleum and coal tar; the strongest is 3,4-benzopyrene.
+[08:20.00] 它在煤烟、烟草烟雾和烟熏烧烤食品里都有。
+[08:20.00] It is present in coal smoke, tobacco smoke and smoked or grilled food.
+[08:25.00] 肺癌增加与吸烟和大气污染密切相关，胃癌与烟熏食品有关。
+[08:25.00] Lung cancer tracks smoking and air pollution; gastric cancer tracks smoked food.
+[08:30.00] 芳香胺类如乙萘胺、联苯胺，与印染和橡胶工人的膀胱癌有关。
+[08:30.00] Aromatic amines such as beta-naphthylamine and benzidine cause bladder cancer in dye and rubber workers.
+[08:35.00] 亚硝胺由亚硝酸盐与二级胺在胃内合成，与食管癌高发有关。
+[08:35.00] Nitrosamines form in the stomach from nitrite and secondary amines, and relate to esophageal cancer.
+[08:40.00] 黄曲霉毒素B1在霉变花生玉米中，肝内代谢为环氧化物。
+[08:40.00] Aflatoxin B1 occurs in moldy peanuts and corn and is metabolized to an epoxide in the liver.
+[08:45.00] 它使TP53点突变，诱发肝细胞癌，并与HBV协同。
+[08:45.00] It causes TP53 point mutation, inducing hepatocellular carcinoma, synergistically with HBV.
+[08:50.00] 直接致癌物较少，环磷酰胺可诱发粒细胞性白血病。
+[08:50.00] Direct carcinogens are fewer; cyclophosphamide can induce granulocytic leukemia.
+[08:55.00] 物理因素第一位是紫外线，形成嘧啶二聚体。
+[08:55.00] Ultraviolet light ranks first among physical agents, forming pyrimidine dimers.
+[09:00.00] 皮肤鳞癌、基底细胞癌和黑色素瘤都与之相关。
+[09:00.00] Cutaneous squamous cell carcinoma, basal cell carcinoma and melanoma are all related.
+[09:05.00] 电离辐射引起染色体断裂、易位和点突变。
+[09:05.00] Ionizing radiation causes chromosome breaks, translocations and point mutations.
+[09:10.00] 生物因素里，HPV-16、18的E6和E7结合p53与Rb。
+[09:10.00] Among biologic agents, HPV-16 and 18 use E6 and E7 to bind p53 and Rb.
+[09:15.00] EBV与Burkitt淋巴瘤和鼻咽癌有关。
+[09:15.00] EBV is linked to Burkitt lymphoma and nasopharyngeal carcinoma.
+[09:20.00] HBV感染者肝癌概率是未感染者的200倍。
+[09:20.00] HBV carriers have a two-hundred-fold higher risk of hepatocellular carcinoma.
+[09:25.00] 此外HTLV-1致成人T细胞白血病，幽门螺杆菌致胃MALT淋巴瘤。
+[09:25.00] HTLV-1 causes adult T-cell leukemia; Helicobacter pylori causes gastric MALT lymphoma.
+[09:30.00] 分子改变不是纸面上的概念。
+[09:30.00] Molecular changes are not paper concepts.
+[09:35.00] 它直接变成病理报告里的检测项目。
+[09:35.00] They become assays written into pathology reports.
+[09:40.00] 左栏是可检测的分子标志。
+[09:40.00] The left column lists detectable molecular markers.
+[09:45.00] CML看费城染色体和BCR-ABL1融合基因。
+[09:45.00] CML is defined by the Philadelphia chromosome and the BCR-ABL1 fusion gene.
+[09:50.00] 乳腺癌和胃癌看HER2扩增。
+[09:50.00] Breast and gastric cancer are read for HER2 amplification.
+[09:55.00] 肺腺癌看ALK，胃肠间质肿瘤看KIT。
+[09:55.00] Lung adenocarcinoma is read for ALK; gastrointestinal stromal tumor for KIT.
+[10:00.00] Burkitt淋巴瘤看CMYC易位。
+[10:00.00] Burkitt lymphoma is read for CMYC translocation.
+[10:05.00] 右栏是可干预的环境环节。
+[10:05.00] The right column lists modifiable environmental links.
+[10:10.00] 肺癌要控烟，也要改善大气污染。
+[10:10.00] For lung cancer, tobacco control and cleaner air.
+[10:15.00] 肝癌要防霉，也要控制HBV感染。
+[10:15.00] For liver cancer, avoiding mold and controlling HBV.
+[10:20.00] 两者协同，是我国肝癌高发地区的重要致肝癌因素。
+[10:20.00] The two act together and drive hepatocellular carcinoma in high-risk areas of China.
+[10:25.00] 宫颈癌要盯住HPV-16和18。
+[10:25.00] For cervical cancer, HPV-16 and 18 are the targets.
+[10:30.00] 胃MALT淋巴瘤和胃腺癌要盯住幽门螺杆菌。
+[10:30.00] For gastric MALT lymphoma and adenocarcinoma, Helicobacter pylori.
+[10:35.00] 还有一类分子改变已经进入治疗。
+[10:35.00] One more class of molecular change has entered treatment.
+[10:40.00] PD-1与PD-L1是重要的免疫检查点。
+[10:40.00] PD-1 and PD-L1 are key immune checkpoints.
+[10:45.00] 阻断两者相互作用的药物已用于多种肿瘤。
+[10:45.00] Drugs blocking their interaction are already used in many tumors.
+[10:50.00] 所以分子病理不只解释发病。
+[10:50.00] So molecular pathology does more than explain causation.
+[10:55.00] 它同时给出诊断标志、预后信息和治疗靶点。
+[10:55.00] It supplies diagnostic markers, prognostic information and therapeutic targets.
+[11:00.00] 最后看肿瘤发生的整体图景。
+[11:00.00] Finally, the whole picture of carcinogenesis.
+[11:05.00] 教材用结直肠癌模型来说明多步骤过程。
+[11:05.00] The textbook uses the colorectal cancer model to show a multi-step process.
+[11:10.00] 第一站是正常黏膜。
+[11:10.00] Station one is normal mucosa.
+[11:15.00] 第二站是增生，出现了APC突变。
+[11:15.00] Station two is hyperplasia, with APC mutation.
+[11:20.00] APC促进β-catenin降解，失活是较早的一步。
+[11:20.00] APC promotes beta-catenin degradation; its loss is an early step.
+[11:25.00] 第三站是早期腺瘤，伴DNA甲基化异常。
+[11:25.00] Station three is early adenoma, with abnormal DNA methylation.
+[11:30.00] 第四站是中期腺瘤，出现RAS突变。
+[11:30.00] Station four is intermediate adenoma, with RAS mutation.
+[11:35.00] 第五站是晚期腺瘤，DCC丢失。
+[11:35.00] Station five is late adenoma, with DCC loss.
+[11:40.00] 第六站是癌，出现TP53突变。
+[11:40.00] Station six is carcinoma, with TP53 mutation.
+[11:45.00] 第七站是转移瘤，还有其他突变累积。
+[11:45.00] Station seven is metastasis, with further mutations.
+[11:50.00] 七个站点，对应一串基因事件的先后顺序。
+[11:50.00] Seven stations correspond to an ordered chain of gene events.
+[11:55.00] 顺序不是随意的。
+[11:55.00] The order is not random.
+[12:00.00] APC在前，RAS居中，TP53在后。
+[12:00.00] APC comes first, RAS in the middle, TP53 late.
+[12:05.00] 这与腺瘤从小到大、从良性到恶性的过程一致。
+[12:05.00] This matches the adenoma growing from small to large, from benign to malignant.
+[12:10.00] 也解释了为什么腺瘤要切除。
+[12:10.00] It also explains why adenomas are removed.
+[12:15.00] 因为链条还没走完，中间任何一站都还能打断。
+[12:15.00] The chain is unfinished, and any station along it can still be interrupted.
+[12:20.00] 肿瘤发生不是单个分子事件。
+[12:20.00] Carcinogenesis is not a single molecular event.
+[12:25.00] 而是多个基因改变累积的结果。
+[12:25.00] It is the accumulation of multiple gene changes.
+[12:30.00] 这一页把最容易错的地方集中起来。
+[12:30.00] This page gathers the places most easily confused.
+[12:35.00] 一条铁律：癌基因是显性，抑癌基因是隐性。
+[12:35.00] One iron rule: oncogenes are dominant, suppressors are recessive.
+[12:40.00] 左栏是概念坑。
+[12:40.00] The left column holds conceptual traps.
+[12:45.00] 第一个，把癌基因与抑癌基因混为一谈。
+[12:45.00] First, conflating oncogenes with tumor suppressors.
+[12:50.00] 癌基因一个等位基因改变就够，抑癌基因要两个都失活。
+[12:50.00] One allele suffices for an oncogene; two must be lost for a suppressor.
+[12:55.00] 第二个，以为抑癌基因失活一次就够。
+[12:55.00] Second, assuming one suppressor hit is enough.
+[13:00.00] 纯合型丢失，生长抑制信号才完全丢失。
+[13:00.00] Only homozygous loss abolishes growth inhibition completely.
+[13:05.00] 第三个，把原癌基因当成致癌基因。
+[13:05.00] Third, treating a proto-oncogene as a carcinogen.
+[13:10.00] 正常时它编码生长调控蛋白，异常激活后才致癌。
+[13:10.00] It normally encodes growth regulators and only acts when abnormally activated.
+[13:15.00] 第四个，忘记p53的定位与比例。
+[13:15.00] Fourth, forgetting p53 location and frequency.
+[13:20.00] 17p13.1，50%以上人类肿瘤有TP53突变。
+[13:20.00] 17p13.1, and over fifty percent of human tumors carry TP53 mutation.
+[13:25.00] 右栏是数字坑。
+[13:25.00] The right column holds numerical traps.
+[13:30.00] 第五个，记错Ras的突变细节。
+[13:30.00] Fifth, misremembering the Ras mutation.
+[13:35.00] 12号密码子GGC变GTC，甘氨酸变缬氨酸，不能水解GTP。
+[13:35.00] Codon twelve GGC to GTC, glycine to valine, with no GTP hydrolysis.
+[13:40.00] 第六个，记错HPV型别。
+[13:40.00] Sixth, mixing up HPV types.
+[13:45.00] HPV-6、11致乳头状瘤，HPV-16、18致宫颈癌。
+[13:45.00] HPV-6 and 11 cause papillomas; HPV-16 and 18 cause cervical cancer.
+[13:50.00] 第七个，记错黄曲霉毒素的分子后果，是TP53点突变。
+[13:50.00] Seventh, misstating the aflatoxin effect: it is a TP53 point mutation.
+[13:55.00] 第八个，记错HBV的数字，肝癌概率是200倍。
+[13:55.00] Eighth, misstating the HBV figure: a two-hundred-fold risk.
+[14:00.00] 这一讲可以收成四句话。
+[14:00.00] This lecture can be reduced to four sentences.
+[14:05.00] 第一，癌基因是显性激活，一条路就够。
+[14:05.00] First, oncogenes are activated dominantly; one route is enough.
+[14:10.00] 点突变、扩增、重排，三条路都通向癌蛋白。
+[14:10.00] Point mutation, amplification, rearrangement all converge on oncoproteins.
+[14:15.00] 第二，抑癌基因是隐性失活，要两次打击。
+[14:15.00] Second, suppressors are inactivated recessively; two hits are needed.
+[14:20.00] RB解释了家族性与散发性的差异，TP53是基因组守护者。
+[14:20.00] RB explains familial versus sporadic disease; TP53 guards the genome.
+[14:25.00] 第三，分子机制不止这两组。
+[14:25.00] Third, the molecular mechanisms go beyond these two sets.
+[14:30.00] 代谢重编程、凋亡抵抗、端粒酶、血管生成都在其中。
+[14:30.00] Metabolic reprogramming, apoptosis resistance, telomerase and angiogenesis all belong here.
+[14:35.00] 侵袭转移分四步，免疫逃逸靠检查点。
+[14:35.00] Invasion and metastasis take four steps; immune escape works through checkpoints.
+[14:40.00] 第四，环境因素分三类，各有对应的肿瘤。
+[14:40.00] Fourth, environmental agents fall into three classes, each with its tumors.
+[14:45.00] 化学、物理、生物，条条都能落到具体瘤种。
+[14:45.00] Chemical, physical and biologic, each maps onto specific tumor types.
+[14:50.00] 把这些放回结直肠癌模型，就是一条累积的链。
+[14:50.00] Put these back into the colorectal model and you get an accumulating chain.
+[14:55.00] 正常黏膜到转移瘤，七个站点，一串基因事件。
+[14:55.00] Normal mucosa to metastasis, seven stations, one string of gene events.
+[15:00.00] 需要承认的局限是：模型只是模型。
+[15:00.00] The limitation to admit is that a model is only a model.
+[15:05.00] 不同肿瘤的基因事件顺序并不相同。
+[15:05.00] The order of events differs among tumor types.
+[15:10.00] 同一肿瘤在不同患者身上也有差异。
+[15:10.00] The same tumor differs among patients.
+[15:15.00] 所以分子分型才显得重要。
+[15:15.00] That is why molecular classification matters.
+[15:20.00] 下一步进入各论，看规律在器官里怎么表现。
+[15:20.00] Next we move to organ systems and see how these rules appear there.
+[15:25.00] 谢谢大家。
+[15:25.00] Thank you.
+[15:30.00] 这一讲的重点不是记住所有基因名字。
+[15:30.00] The point is not to memorize every gene name.
+[15:35.00] 而是记住两类逻辑：显性激活与隐性失活。
+[15:35.00] It is to remember two logics: dominant activation and recessive loss.
+[15:40.00] 再把环境因素挂到这条逻辑上。
+[15:40.00] Then attach environmental factors to that logic.
+[15:45.00] 肿瘤发生就成了一条可解释的链。
+[15:45.00] Carcinogenesis becomes an explainable chain.
+[15:50.00] 复习时对照五道思考题。
+[15:50.00] Review against the five questions.
+[15:55.00] 下一次课进入各论。
+[15:55.00] Next time we enter organ-specific pathology.

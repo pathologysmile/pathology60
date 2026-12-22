@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第01讲 适应 · 教学流程思维导图</title>
+<style>
+  :root{
+    --bg:#f4f6f8;
+    --card:#ffffff;
+    --ink:#111827;
+    --ink2:#374151;
+    --muted:#6b7280;
+    --line:#e5e7eb;
+    --t1:#2563eb;
+    --t2:#0d9488;
+    --t3:#7c3aed;
+    --t4:#b45309;
+    --t5:#be123c;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Source Han Sans SC",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    padding:28px 32px 48px;
+  }
+  .wrap{max-width:1120px;margin:0 auto;}
+
+  /* ---------- 页头 ---------- */
+  header{border-bottom:2px solid #d7dbe2;padding-bottom:16px;margin-bottom:18px;}
+  .eyebrow{font-size:14px;color:var(--muted);letter-spacing:.08em;}
+  h1{font-size:26px;line-height:1.35;margin:6px 0 10px;font-weight:700;}
+  h1 small{font-size:15px;font-weight:400;color:var(--muted);margin-left:10px;}
+  .metas{display:flex;flex-wrap:wrap;gap:8px 10px;}
+  .tag{
+    font-size:14px;color:var(--ink2);background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:4px 12px;
+  }
+  .tag b{color:var(--ink);font-weight:600;}
+
+  /* ---------- 时间轴 ---------- */
+  .ribbon-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px 10px;margin:18px 0 6px;}
+  .ribbon-title{font-size:14px;color:var(--muted);margin-bottom:9px;}
+  .ribbon{display:flex;gap:3px;align-items:stretch;}
+  .ribbon .half{display:flex;gap:3px;flex:1;}
+  .ribbon .half + .half{padding-left:12px;border-left:1px dashed #cfd5dd;margin-left:9px;}
+  .seg{
+    border-radius:6px;height:34px;display:flex;align-items:center;justify-content:center;
+    font-size:14px;font-weight:600;color:#fff;cursor:default;transition:filter .15s;
+    min-width:22px;overflow:hidden;
+  }
+  .seg:hover{filter:brightness(1.08);}
+  .seg.h1{background:var(--t1);}
+  .seg.h2{background:var(--t2);}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);margin-top:9px;}
+  .legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;background:currentColor;}
+
+  /* ---------- 画布 ---------- */
+  .canvas-scroll{overflow-x:auto;padding:8px 0 4px;}
+  #stage{position:relative;margin:0 auto;}
+  #edges{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;}
+
+  .node{
+    position:absolute;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:9px 12px;
+    box-shadow:0 1px 2px rgba(16,24,40,.04);
+    transition:box-shadow .18s,transform .18s,border-color .18s;
+  }
+  @media (hover:hover){
+    .node:hover{box-shadow:0 6px 16px rgba(16,24,40,.10);transform:translateY(-1px);}
+  }
+
+  /* 根节点 */
+  .node.lv0{
+    background:#1f2937;border-color:#1f2937;color:#fff;padding:14px 16px;border-radius:12px;
+    box-shadow:0 8px 20px rgba(15,23,42,.22);
+  }
+  .rt{font-size:20px;font-weight:700;letter-spacing:.02em;}
+  .rm{font-size:14px;color:#c9d2e0;margin-top:4px;}
+
+  /* 一级分支 */
+  .node.lv1{border-left:4px solid var(--tone);padding:10px 14px;}
+  .bt{font-size:17px;font-weight:700;}
+  .bm{font-size:14px;color:var(--muted);margin-top:2px;}
+
+  /* 二级环节 */
+  .node.lv2{border-left:3px solid var(--tone);background:#fcfdff;}
+  .pt{font-size:15px;font-weight:600;color:var(--ink);display:flex;gap:8px;align-items:baseline;line-height:1.45;}
+  .pt em{
+    font-style:normal;font-size:14px;font-weight:700;color:#fff;background:var(--tone);
+    border-radius:5px;padding:1px 7px;flex:0 0 auto;
+  }
+  .pm{font-size:14px;color:var(--muted);margin-top:3px;padding-left:2px;}
+
+  /* 末级要点 */
+  .node.lv3{border-left:2px solid var(--tone-soft);padding:8px 11px;}
+  .lt{font-size:14px;line-height:1.5;color:var(--ink2);}
+
+  footer{margin-top:26px;padding-top:14px;border-top:1px solid #dfe3e9;font-size:13.5px;color:var(--muted);line-height:1.7;}
+  footer b{color:var(--ink2);}
+  @media print{
+    body{background:#fff;padding:0;}
+    .canvas-scroll{overflow:visible;}
+    header,footer{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">《病理学》第 10 版 · 第一章 细胞和组织的适应与损伤 · 第一节 适应</div>
+    <h1>第01讲 适应 · 教学流程思维导图<small>90 分钟 / 2 学时 / 11 个环节</small></h1>
+    <div class="metas">
+      <span class="tag">课程：<b>病理学</b></span>
+      <span class="tag">学时：<b>2 学时（90 分钟）</b></span>
+      <span class="tag">知识点：<b>56 项</b>（掌握 40 / 熟悉 15 / 了解 1）</span>
+      <span class="tag">形态学表现：<b>四种主要应答 + 细胞老化</b></span>
+    </div>
+  </header>
+
+  <div class="ribbon-box">
+    <div class="ribbon-title">课堂时间轴（宽度 = 实际时长，合计 90 分钟；课间不计入）</div>
+    <div class="ribbon">
+      <div class="half">
+        <div class="seg h1" style="flex:8"  title="A 情境导入与核心问题 8 分钟">A 8′</div>
+        <div class="seg h1" style="flex:2"  title="B 目标与重难点交代 2 分钟">B 2′</div>
+        <div class="seg h1" style="flex:10" title="C 适应的概念与本质 10 分钟">C 10′</div>
+        <div class="seg h1" style="flex:13" title="D 萎缩 13 分钟">D 13′</div>
+        <div class="seg h1" style="flex:11" title="E 肥大 11 分钟">E 11′</div>
+        <div class="seg h1" style="flex:1"  title="F 学时小结与过渡 1 分钟">F</div>
+      </div>
+      <div class="half">
+        <div class="seg h2" style="flex:9"  title="G 增生 9 分钟">G 9′</div>
+        <div class="seg h2" style="flex:13" title="H 化生 13 分钟">H 13′</div>
+        <div class="seg h2" style="flex:5"  title="I 细胞老化 5 分钟">I 5′</div>
+        <div class="seg h2" style="flex:10" title="J 三步识别法与八易错点辨析 10 分钟">J 10′</div>
+        <div class="seg h2" style="flex:8"  title="K 小结、随堂测与作业 8 分钟">K 8′</div>
+      </div>
+    </div>
+    <div class="legend">
+      <span style="color:var(--t1)">第 1 学时 · 45 分钟</span>
+      <span style="color:var(--t2)">第 2 学时 · 45 分钟</span>
+      <span style="color:var(--t3)">知识骨架</span>
+      <span style="color:var(--t4)">重难点</span>
+      <span style="color:var(--t5)">评价证据</span>
+    </div>
+  </div>
+
+  <div class="canvas-scroll">
+    <div id="stage">
+      <svg id="edges" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+  </div>
+
+  <footer>
+    <b>读图方式</b>：自左向右 —— 根节点（本讲）→ 学时 → 环节（含时长）→ 要点；上表为同一流程的时间轴视图，两图环节一一对应。<br>
+    <b>贯穿主线</b>：A3 提出「适应能扛多久」，经 C3 连续谱、E4 失代偿、H5 癌前病变，至 K1 以「代偿有限，越过即损伤」收束。<br>
+    <b>依据</b>：《第01讲_适应_详细教学大纲_v1.0_20261114.md》第七节教学过程设计（7.1 时间分配总表、7.2 逐环节教学设计表）。
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var TONES = {t1:'#2563eb', t2:'#0d9488', t3:'#7c3aed', t4:'#b45309', t5:'#be123c'};
+
+  var DATA = {
+    t:'第01讲 适应', m:'2 学时 · 90 分钟', children:[
+
+      { t:'第1学时', m:'45 分钟', tone:'t1', children:[
+        { code:'A', t:'情境导入与核心问题', m:'8 分钟', children:[
+          {t:'四临床场景：卧床患肢变细 · 左心室壁增厚 · 支气管壁增厚 · 胃黏膜肠化'},
+          {t:'归纳三方向：缩小 / 增大 / 换类型'},
+          {t:'主线问题：适应能扛多久？何时转为损伤？'}
+        ]},
+        { code:'B', t:'目标与重难点交代', m:'2 分钟', children:[
+          {t:'三个层级 · 三条重点 · 三条难点'},
+          {t:'带着评价预期进入本讲'}
+        ]},
+        { code:'C', t:'适应的概念与本质', m:'10 分钟', children:[
+          {t:'定义四要素：持续刺激 · 非损伤性 · 功能与形态 · 避免受损'},
+          {t:'四条调整路径 + 三个作用环节'},
+          {t:'连续谱：正常—适应—可逆—不可逆'}
+        ]},
+        { code:'D', t:'萎缩', m:'13 分钟', children:[
+          {t:'前提「已发育正常」，先排除发育不全'},
+          {t:'病理性六型：营养 · 压迫 · 失用 · 去神经 · 内分泌 · 老化损伤'},
+          {t:'大体色深、镜下脂褐素颗粒'},
+          {t:'转归：去因可恢复 / 持续则凋亡'}
+        ]},
+        { code:'E', t:'肥大', m:'11 分钟', children:[
+          {t:'2×2 分类：性质 × 原因'},
+          {t:'妊娠子宫：肥大与增生并存'},
+          {t:'向心性肥大 → 血供不足 → 失代偿'},
+          {t:'假性肥大：实质缩小 + 间质脂肪增生'}
+        ]},
+        { code:'F', t:'学时小结与过渡', m:'1 分钟', children:[
+          {t:'体积轴收束：缩小即萎缩，增大即肥大（警惕假性）'}
+        ]}
+      ]},
+
+      { t:'第2学时', m:'45 分钟', tone:'t2', children:[
+        { code:'G', t:'增生', m:'9 分钟', children:[
+          {t:'数目轴：有丝分裂活跃'},
+          {t:'生理 / 病理 × 代偿性 / 内分泌性'},
+          {t:'弥漫性 vs 局限性'},
+          {t:'与肥大：组织增殖能力决定能否并存'},
+          {t:'与肿瘤性增生：原因去除是否停止'}
+        ]},
+        { code:'H', t:'化生', m:'13 分钟', children:[
+          {t:'边界：仅见于增殖活跃的细胞类型'},
+          {t:'本质：干细胞转分化 → 基因重编程'},
+          {t:'鳞化最常见 / 肠化 / 子宫颈糜烂'},
+          {t:'间叶化生大多不可逆'},
+          {t:'两重性：强化防御 · 削弱自净 · 癌前病变'},
+          {t:'EMT 拓展（了解层级）'}
+        ]},
+        { code:'I', t:'细胞老化', m:'5 分钟', children:[
+          {t:'四特征：普遍 · 进行性 · 内因性 · 有害性'},
+          {t:'形态：体积缩小 · 脂褐素 · 重量减轻'},
+          {t:'与生理性萎缩形态重合'}
+        ]},
+        { code:'J', t:'三步识别法与易错辨析', m:'10 分钟', children:[
+          {t:'看体积 → 看数目 → 看分化'},
+          {t:'两看：看间质辨假性、看可逆性分上皮与间叶'},
+          {t:'八条易错点分组认领：判断 + 理由 + 反例'},
+          {t:'即时反馈：错误率前二现场重讲'}
+        ]},
+        { code:'K', t:'小结、随堂测与作业', m:'8 分钟', children:[
+          {t:'结论四句，收束句「代偿有限，越过即损伤」'},
+          {t:'随堂测 5 题，限时 3 分钟'},
+          {t:'分层作业：基础 / 提高 / 拓展'}
+        ]}
+      ]},
+
+      { t:'知识骨架', m:'三条轴', tone:'t3', children:[
+        { code:'①', t:'体积轴', m:'萎缩 ↓ / 肥大 ↑', children:[
+          {t:'萎缩看体积缩小与脂褐素'},
+          {t:'肥大看实质细胞体积，警惕假性'}
+        ]},
+        { code:'②', t:'数目轴', m:'增生 ↑', children:[
+          {t:'增生看细胞数量，分弥漫 / 局限'}
+        ]},
+        { code:'③', t:'分化轴', m:'化生 ⇄', children:[
+          {t:'化生看类型被取代，上皮 / 间叶'}
+        ]}
+      ]},
+
+      { t:'重点与难点', m:'各 3 条', tone:'t4', children:[
+        { code:'重', t:'三条重点', m:'落实于 D / E·G / H', children:[
+          {t:'病理性萎缩六型及各型举例'},
+          {t:'肥大与增生的区别与联系'},
+          {t:'鳞化与肠化的临床意义（癌前）'}
+        ]},
+        { code:'难', t:'三条难点', m:'对应突破策略', children:[
+          {t:'假性肥大：器官大 ≠ 功能强'},
+          {t:'化生本质：干细胞转分化，非「变身」'},
+          {t:'良性增生 vs 肿瘤性增生的界限'}
+        ]}
+      ]},
+
+      { t:'评价证据', m:'形成性闭环', tone:'t5', children:[
+        { code:'测', t:'课堂检测', m:'对应 T1–T6', children:[
+          {t:'随堂测 5 题 · 病例辨析单 · 六型表'}
+        ]},
+        { code:'标', t:'达成阈值', m:'教研室确认', children:[
+          {t:'正确率 ≥75%–85%，理由完整率 ≥70%'}
+        ]},
+        { code:'馈', t:'反馈回路', m:'当堂到下一讲', children:[
+          {t:'J3 讲评 → 错题归集 → 下讲复测 → 回写反思'}
+        ]}
+      ]}
+    ]
+  };
+
+  var WIDTH = {0:214, 1:158, 2:218, 3:278};
+  var XPOS  = {0:0,   1:262, 2:472, 3:740};
+  var GAP   = 13;
+  var stage = document.getElementById('stage');
+  var svg   = document.getElementById('edges');
+
+  function el(tag, cls, html){
+    var e = document.createElement(tag);
+    if(cls) e.className = cls;
+    if(html != null) e.innerHTML = html;
+    return e;
+  }
+
+  var EDGES = [];
+
+  function render(node, level, tone){
+    var t = node.tone || tone;   // 以节点自身色调优先，否则继承父级
+    node.level = level;
+    node.tone  = t;
+
+    var d = el('div', 'node lv' + level);
+    d.style.width = WIDTH[level] + 'px';
+    d.style.left  = XPOS[level] + 'px';
+    d.style.setProperty('--tone', TONES[t] || '#64748b');
+    d.style.setProperty('--tone-soft', hexA(TONES[t] || '#64748b', .38));
+
+    if(level === 0){
+      d.appendChild(el('div','rt', node.t));
+      d.appendChild(el('div','rm', node.m));
+    } else if(level === 1){
+      d.appendChild(el('div','bt', node.t));
+      d.appendChild(el('div','bm', node.m));
+    } else if(level === 2){
+      var head = el('div','pt','');
+      head.appendChild(el('em','', node.code || '·'));
+      head.appendChild(el('span','', node.t));
+      d.appendChild(head);
+      if(node.m) d.appendChild(el('div','pm', node.m));
+    } else {
+      d.appendChild(el('div','lt', node.t));
+    }
+
+    stage.appendChild(d);
+    node.el = d;
+
+    if(node.children){
+      node.children.forEach(function(c){ render(c, level + 1, t); });
+    }
+  }
+
+  function hexA(hex, a){
+    var h = hex.replace('#','');
+    var r = parseInt(h.slice(0,2),16), g = parseInt(h.slice(2,4),16), b = parseInt(h.slice(4,6),16);
+    return 'rgba(' + r + ',' + g + ',' + b + ',' + a + ')';
+  }
+
+  function measure(node){
+    node.h = node.el.offsetHeight;
+    if(!node.children || !node.children.length){ node.sub = node.h; return node.sub; }
+    var s = 0;
+    node.children.forEach(function(c){ s += measure(c); });
+    s += GAP * (node.children.length - 1);
+    node.sub = Math.max(node.h, s);
+    return node.sub;
+  }
+
+  function assign(node, top){
+    node.y = top + (node.sub - node.h) / 2;
+    node.el.style.top = Math.round(node.y) + 'px';
+    if(node.children && node.children.length){
+      var s = 0, i;
+      for(i=0;i<node.children.length;i++) s += node.children[i].sub;
+      s += GAP * (node.children.length - 1);
+      var cy = top + (node.sub - s) / 2;
+      for(i=0;i<node.children.length;i++){
+        assign(node.children[i], cy);
+        cy += node.children[i].sub + GAP;
+      }
+    }
+    if(node.children){
+      node.children.forEach(function(c){ EDGES.push([node, c]); });
+    }
+  }
+
+  function draw(){
+    var maxRight = 0, maxBottom = 0;
+    (function walk(n){
+      maxRight  = Math.max(maxRight,  XPOS[n.level] + WIDTH[n.level]);
+      maxBottom = Math.max(maxBottom, n.y + n.h);
+      if(n.children) n.children.forEach(walk);
+    })(DATA);
+
+    var W = maxRight + 6, H = Math.ceil(maxBottom) + 10;
+    stage.style.width  = W + 'px';
+    stage.style.height = H + 'px';
+    svg.setAttribute('width', W);
+    svg.setAttribute('height', H);
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.innerHTML = '';
+
+    EDGES.forEach(function(pair){
+      var p = pair[0], c = pair[1];
+      var x1 = XPOS[p.level] + WIDTH[p.level], y1 = p.y + p.h / 2;
+      var x2 = XPOS[c.level], y2 = c.y + c.h / 2;
+      var mx = (x1 + x2) / 2;
+      var path = document.createElementNS('http://www.w3.org/2000/svg','path');
+      path.setAttribute('d', 'M' + x1 + ',' + y1 + ' C' + mx + ',' + y1 + ' ' + mx + ',' + y2 + ' ' + x2 + ',' + y2);
+      path.setAttribute('fill','none');
+      path.setAttribute('stroke', TONES[c.tone] || '#94a3b8');
+      path.setAttribute('stroke-width', c.level === 1 ? 2.2 : (c.level === 2 ? 1.6 : 1.2));
+      path.setAttribute('stroke-opacity', c.level === 3 ? 0.45 : 0.8);
+      path.setAttribute('stroke-linecap','round');
+      svg.appendChild(path);
+    });
+  }
+
+  render(DATA, 0, 't1');
+  measure(DATA);
+  assign(DATA, 0);
+  draw();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,387 @@
+[ti:原位杂交、聚合酶链反应、流式细胞术与图像采集分析]
+[by:WorkBuddy]
+
+[00:00.00] 各位好，这一讲把形态换成信号。
+[00:00.00] Hello everyone, this lecture turns morphology into signal.
+[00:05.00] 看见分子，放大信号，数清细胞。
+[00:05.00] See the molecule, amplify the signal, count the cells.
+[00:10.00] 三种能力，对应四种技术。
+[00:10.00] Three capabilities, delivered by four techniques.
+[00:15.00] 原位杂交告诉我们分子在哪里。
+[00:15.00] In situ hybridization tells us where the molecule is.
+[00:20.00] PCR 把一小段核酸放大到能检测。
+[00:20.00] PCR amplifies a short stretch of nucleic acid until it is detectable.
+[00:25.00] 流式与图像分析，则把细胞变成数字。
+[00:25.00] Flow cytometry and image analysis turn cells into numbers.
+[00:30.00] 这一讲把形态换成信号。
+[00:30.00] This lecture turns morphology into signal.
+[00:35.00] 看见分子，放大信号，数清细胞。
+[00:35.00] See the molecule, amplify the signal, count the cells.
+[00:40.00] 三种能力，四种技术。
+[00:40.00] Three capabilities, four techniques.
+[00:45.00] 原位杂交告诉我们分子在哪里。
+[00:45.00] In situ hybridization tells us where the molecule sits.
+[00:50.00] PCR 把一小段 DNA 放大到能检测。
+[00:50.00] PCR amplifies a short DNA stretch until it can be detected.
+[00:55.00] 流式细胞术把细胞一个一个数过去。
+[00:55.00] Flow cytometry counts cells one by one.
+[01:00.00] 图像分析则把整张切片变成数据。
+[01:00.00] Image analysis turns a whole slide into data.
+[01:05.00] 本讲对应教材第十九章第六到九节。
+[01:05.00] The lecture covers Chapter Nineteen, sections six to nine.
+[01:10.00] 掌握 ISH、FISH 和 PCR 的原理。
+[01:10.00] Master the principles of ISH, FISH and PCR.
+[01:15.00] 还有流式细胞术的细胞周期与表型。
+[01:15.00] Plus cell cycle and immunophenotyping by flow cytometry.
+[01:20.00] 熟悉数字病理与全切片图像。
+[01:20.00] Be familiar with digital pathology and whole slide imaging.
+[01:25.00] 重点是 HER2、ALK 与 1p/19q 的判读。
+[01:25.00] Key points are HER2, ALK and 1p/19q interpretation.
+[01:30.00] 难点是 FISH 信号怎么读。
+[01:30.00] The difficulty is reading FISH signals.
+[01:35.00] 融合还是分离，差一个字，结论完全不同。
+[01:35.00] Fusion versus break-apart changes the whole conclusion.
+[01:40.00] 还有流式的直方图与散点图。
+[01:40.00] Also histograms and scatter plots in flow cytometry.
+[01:45.00] 以及 DNA 倍体与恶性程度的关系。
+[01:45.00] And the link between DNA ploidy and malignancy.
+[01:50.00] 一句话先记住。
+[01:50.00] One sentence to hold on to.
+[01:55.00] 把看见，变成可测量。
+[01:55.00] Turn what is seen into what can be measured.
+[02:00.00] 先看一张乳腺癌的病理报告。
+[02:00.00] Start with a breast cancer pathology report.
+[02:05.00] 免疫组化写着 HER2 两个加号。
+[02:05.00] Immunohistochemistry reports HER2 as two plus.
+[02:10.00] 报告后面还有一行：FISH 显示基因扩增。
+[02:10.00] A further line reads: FISH shows gene amplification.
+[02:15.00] 病人因此可以用曲妥珠单抗。
+[02:15.00] The patient is therefore eligible for trastuzumab.
+[02:20.00] 为什么两个加号还要再做 FISH。
+[02:20.00] Why repeat the test when two plus is already reported?
+[02:25.00] 因为两个加号是「不确定」。
+[02:25.00] Because two plus is an equivocal result.
+[02:30.00] 三个加号才直接判阳性。
+[02:30.00] Three plus is directly positive.
+[02:35.00] 一个加号或零，判阴性。
+[02:35.00] One plus or zero is negative.
+[02:40.00] 只有两个加号需要 FISH 验证。
+[02:40.00] Only the two-plus cases need FISH confirmation.
+[02:45.00] 这就是「先筛查，后确认」。
+[02:45.00] This is the screen-then-confirm strategy.
+[02:50.00] 第二个问题，FISH 怎么看见扩增。
+[02:50.00] The second question: how does FISH see amplification?
+[02:55.00] 用红色探针标 HER2 基因。
+[02:55.00] A red probe marks the HER2 gene.
+[03:00.00] 用绿色探针标十七号染色体着丝粒。
+[03:00.00] A green probe marks the chromosome seventeen centromere.
+[03:05.00] 正常细胞红绿比例约一比一。
+[03:05.00] Normal cells show a red to green ratio near one to one.
+[03:10.00] 扩增时红色远多于绿色。
+[03:10.00] With amplification red far outnumbers green.
+[03:15.00] 或者出现成簇的红色信号。
+[03:15.00] Or clustered red signals appear.
+[03:20.00] 比值大于二，就判扩增。
+[03:20.00] A ratio above two point zero defines amplification.
+[03:25.00] 一个比值，决定一种药。
+[03:25.00] One ratio decides one drug.
+[03:30.00] 杂交的本质，是碱基互补配对。
+[03:30.00] Hybridisation rests on complementary base pairing.
+[03:35.00] 腺嘌呤配胸腺嘧啶，鸟嘌呤配胞嘧啶。
+[03:35.00] Adenine pairs with thymine, guanine with cytosine.
+[03:40.00] 探针是一段已知序列的核酸。
+[03:40.00] A probe is a nucleic acid of known sequence.
+[03:45.00] 标记之后，它去哪里，信号就在哪里。
+[03:45.00] Once labelled, wherever it binds the signal appears.
+[03:50.00] 这就是「原位」两个字的含义。
+[03:50.00] That is exactly what in situ means.
+[03:55.00] 它既定位，又保住形态。
+[03:55.00] It localises and preserves morphology at the same time.
+[04:00.00] 这一点是它和 PCR 最大的不同。
+[04:00.00] This is its greatest difference from PCR.
+[04:05.00] PCR 要把核酸提出来，形态就没了。
+[04:05.00] PCR extracts the nucleic acid and morphology is lost.
+[04:10.00] 标记方法有两类。
+[04:10.00] There are two families of labelling.
+[04:15.00] 放射性标记灵敏度高，但有污染风险。
+[04:15.00] Radioactive labels are highly sensitive but hazardous.
+[04:20.00] 非放射性有生物素和地高辛。
+[04:20.00] Non-radioactive labels include biotin and digoxigenin.
+[04:25.00] 再用酶显色，或者直接上荧光。
+[04:25.00] They are read by enzyme chromogen or directly by fluorescence.
+[04:30.00] 上了荧光，就是 FISH。
+[04:30.00] With fluorescence the method becomes FISH.
+[04:35.00] FISH 快、安全、还能多色。
+[04:35.00] FISH is fast, safe and multicolour.
+[04:40.00] 所以它成了临床的主力。
+[04:40.00] So it became the clinical workhorse.
+[04:45.00] 记住一句话：探针找到谁，信号就亮在哪。
+[04:45.00] One line: wherever the probe finds its target, the signal glows.
+[04:50.00] 位置本身就是诊断信息。
+[04:50.00] Position itself is diagnostic information.
+[04:55.00] 这就是原位杂交的分量。
+[04:55.00] That is the weight of in situ hybridisation.
+[05:00.00] 四种技术，其实回答四个问题。
+[05:00.00] Four techniques actually answer four questions.
+[05:05.00] 第一问：分子在哪里。
+[05:05.00] First: where is the molecule?
+[05:10.00] 答者是原位杂交与 FISH。
+[05:10.00] ISH and FISH answer that.
+[05:15.00] 第二问：这段序列有没有、有多少。
+[05:15.00] Second: is this sequence present, and how much?
+[05:20.00] 答者是 PCR 与 qPCR。
+[05:20.00] PCR and qPCR answer that.
+[05:25.00] 第三问：这群细胞各是什么。
+[05:25.00] Third: what are these cells, individually?
+[05:30.00] 答者是流式细胞术。
+[05:30.00] Flow cytometry answers that.
+[05:35.00] 第四问：整张切片能不能量化。
+[05:35.00] Fourth: can a whole slide be quantified?
+[05:40.00] 答者是图像采集与分析。
+[05:40.00] Image acquisition and analysis answer that.
+[05:45.00] 四个问题，从定位到定量。
+[05:45.00] Four questions, from localisation to quantification.
+[05:50.00] 前三问在分子层面，第四问在图像层面。
+[05:50.00] Three sit at the molecular level, one at the image level.
+[05:55.00] 但目标一致：把描述变成数据。
+[05:55.00] All share one aim: turn description into data.
+[06:00.00] 原位给位置，扩增给有无。
+[06:00.00] In situ gives position, amplification gives presence.
+[06:05.00] 流式给比例，图像给面积与计数。
+[06:05.00] Flow gives proportions, imaging gives area and counts.
+[06:10.00] 四者常常联合使用。
+[06:10.00] They are often combined.
+[06:15.00] 比如淋巴瘤：形态加流式加 PCR 克隆性。
+[06:15.00] Take lymphoma: morphology plus flow plus PCR clonality.
+[06:20.00] 一句话：先问要回答什么。
+[06:20.00] One rule: ask what question must be answered.
+[06:25.00] 再选技术，不要反过来。
+[06:25.00] Then choose the technique, never the reverse.
+[06:30.00] 这一页把 PCR 画成一条循环。
+[06:30.00] This slide draws PCR as a loop.
+[06:35.00] 起点是模板 DNA，双链。
+[06:35.00] It begins with double-stranded template DNA.
+[06:40.00] 第一步变性，九十五度。
+[06:40.00] Step one is denaturation at ninety-five degrees.
+[06:45.00] 氢键断开，双链变成单链。
+[06:45.00] Hydrogen bonds break and the strands separate.
+[06:50.00] 第二步退火，五十五到六十五度。
+[06:50.00] Step two is annealing at fifty-five to sixty-five degrees.
+[06:55.00] 引物找到互补序列，结合上去。
+[06:55.00] Primers find their complementary sequence and bind.
+[07:00.00] 第三步延伸，七十二度。
+[07:00.00] Step three is extension at seventy-two degrees.
+[07:05.00] Taq 酶从引物开始，合成新链。
+[07:05.00] Taq polymerase builds a new strand from the primer.
+[07:10.00] 三步一个循环，DNA 就翻一倍。
+[07:10.00] Three steps make one cycle and the DNA doubles.
+[07:15.00] 三十到四十个循环，扩增数百万倍。
+[07:15.00] Thirty to forty cycles amplify it millions of fold.
+[07:20.00] 红虚线就是回到变性，继续下一轮。
+[07:20.00] The red dashed line returns to denaturation for the next round.
+[07:25.00] 每循环乘二，所以叫指数扩增。
+[07:25.00] Each cycle multiplies by two, hence exponential amplification.
+[07:30.00] 指数增长的好处是灵敏。
+[07:30.00] The advantage of exponential growth is sensitivity.
+[07:35.00] 坏处是污染也会被放大。
+[07:35.00] The disadvantage is that contamination is amplified too.
+[07:40.00] 所以 PCR 实验室最怕气溶胶。
+[07:40.00] So PCR laboratories fear aerosols above all.
+[07:45.00] 分区操作、阴阳性对照，都是必须的。
+[07:45.00] Separate work areas and positive and negative controls are mandatory.
+[07:50.00] 一句话：PCR 是复印机，也是放大器。
+[07:50.00] One line: PCR is a photocopier and an amplifier.
+[07:55.00] 它把「痕量」变成「可测」。
+[07:55.00] It turns the trace into the measurable.
+[08:00.00] 这张表列五种技术，逐个对照。
+[08:00.00] This table compares five techniques one by one.
+[08:05.00] 四列：技术、原理、读出、应用。
+[08:05.00] Four columns: technique, principle, readout, application.
+[08:10.00] FISH 用荧光探针原位杂交。
+[08:10.00] FISH hybridises fluorescent probes in situ.
+[08:15.00] 读出信号数目和位置。
+[08:15.00] It reads signal number and position.
+[08:20.00] 用于 HER2、ALK、1p/19q 和 EBER。
+[08:20.00] It serves HER2, ALK, 1p/19q and EBER testing.
+[08:25.00] PCR 靠变性、退火、延伸循环。
+[08:25.00] PCR runs denaturation, annealing and extension cycles.
+[08:30.00] 读出有没有特定片段。
+[08:30.00] It reads whether a specific fragment is present.
+[08:35.00] 用于病原、突变和基因重排。
+[08:35.00] It serves pathogens, mutations and gene rearrangements.
+[08:40.00] qPCR 实时监测荧光。
+[08:40.00] qPCR monitors fluorescence in real time.
+[08:45.00] 读出起始模板量。
+[08:45.00] It reads the starting template quantity.
+[08:50.00] 用于病毒载量和基因表达。
+[08:50.00] It serves viral load and gene expression.
+[08:55.00] 流式靠单细胞激光检测。
+[08:55.00] Flow cytometry detects single cells by laser.
+[09:00.00] 读出大小、颗粒度和荧光。
+[09:00.00] It reads size, granularity and fluorescence.
+[09:05.00] 用于细胞周期、倍体与免疫表型。
+[09:05.00] It serves cell cycle, ploidy and immunophenotype.
+[09:10.00] WSI 把整张切片扫成数字图像。
+[09:10.00] WSI scans a whole slide into a digital image.
+[09:15.00] 读出可量化的图像。
+[09:15.00] It reads quantifiable images.
+[09:20.00] 用于远程会诊与 AI 辅助。
+[09:20.00] It serves remote consultation and AI support.
+[09:25.00] 五种技术，五个问句。
+[09:25.00] Five techniques, five questions.
+[09:30.00] 读数不是数字，是诊断语言。
+[09:30.00] A readout is not a number but a diagnostic language.
+[09:35.00] HER2 红绿比一比一是正常。
+[09:35.00] A HER2 red to green ratio of one is normal.
+[09:40.00] 比值大于二，或者成簇红色，就是扩增。
+[09:40.00] A ratio above two, or clustered red, means amplification.
+[09:45.00] 扩增意味着曲妥珠单抗可能有效。
+[09:45.00] Amplification suggests trastuzumab may work.
+[09:50.00] ALK 正常是红绿融合。
+[09:50.00] Normal ALK shows fused red and green signals.
+[09:55.00] 易位时红绿分开，叫分离信号。
+[09:55.00] On translocation the colours separate: a break-apart signal.
+[10:00.00] 分离阳性，可以用克唑替尼。
+[10:00.00] A positive break-apart allows crizotinib.
+[10:05.00] 1p/19q 共缺失，提示少突胶质细胞瘤。
+[10:05.00] 1p/19q co-deletion points to oligodendroglioma.
+[10:10.00] 也提示对化疗敏感。
+[10:10.00] It also predicts chemosensitivity.
+[10:15.00] 流式的 CD4 计数，是艾滋病的免疫指标。
+[10:15.00] The flow cytometric CD4 count is an immune index in AIDS.
+[10:20.00] 低于阈值，就要启动抗病毒治疗。
+[10:20.00] Below the threshold, antiviral therapy should start.
+[10:25.00] 直方图上 G0/G1 是二倍体主峰。
+[10:25.00] On the histogram G0/G1 forms the diploid main peak.
+[10:30.00] S 期在二倍体与四倍体之间。
+[10:30.00] S phase lies between diploid and tetraploid.
+[10:35.00] G2/M 是四倍体。
+[10:35.00] G2/M is tetraploid.
+[10:40.00] 出现非整倍体峰，提示肿瘤。
+[10:40.00] An aneuploid peak suggests tumour.
+[10:45.00] 高 S 期分数，预后偏紧。
+[10:45.00] A high S-phase fraction tightens the prognosis.
+[10:50.00] 一条原则：先看对照，再看样本。
+[10:50.00] One principle: read the controls before the sample.
+[10:55.00] 没有对照的读数，不能作数。
+[10:55.00] A readout without controls does not count.
+[11:00.00] 分子检测也是一条链。
+[11:00.00] Molecular testing is also a chain.
+[11:05.00] 第一步形态初筛，先看 HE 和免疫组化。
+[11:05.00] Step one is morphological triage with HE and immunohistochemistry.
+[11:10.00] 第二步选方法：原位、扩增还是分群。
+[11:10.00] Step two chooses the method: in situ, amplification or phenotyping.
+[11:15.00] 第三步取材与核酸提取。
+[11:15.00] Step three is sampling and nucleic acid extraction.
+[11:20.00] 原位杂交不需要提取，保住形态。
+[11:20.00] In situ hybridisation needs no extraction and keeps morphology.
+[11:25.00] PCR 必须提取，还要防降解。
+[11:25.00] PCR must extract, and must avoid degradation.
+[11:30.00] 第四步杂交或扩增。
+[11:30.00] Step four is hybridisation or amplification.
+[11:35.00] 第五步信号判读，计数细胞、辨融合分离。
+[11:35.00] Step five reads the signal, counts cells and separates fusion from break-apart.
+[11:40.00] 判读要看对照，也要看背景。
+[11:40.00] Reading needs controls and attention to background.
+[11:45.00] 第六步出报告，写清方法与结果。
+[11:45.00] Step six reports the method and the result.
+[11:50.00] 红虚线是回头路：结果不确定就换方法验证。
+[11:50.00] The red dashed line is orthogonal verification when results are uncertain.
+[11:55.00] IHC 两个加号，用 FISH 确认。
+[11:55.00] Two-plus IHC goes to FISH confirmation.
+[12:00.00] ALK 免疫组化阳性，也要 FISH 确认。
+[12:00.00] ALK-positive immunohistochemistry also goes to FISH.
+[12:05.00] 这叫正交验证。
+[12:05.00] This is orthogonal validation.
+[12:10.00] 两种方法都指向同一结论，才可靠。
+[12:10.00] Only agreement between methods makes the conclusion solid.
+[12:15.00] 顺序不能乱，乱了就白做。
+[12:15.00] The order cannot be shuffled without wasting the work.
+[12:20.00] 一条链，六步。
+[12:20.00] One chain, six steps.
+[12:25.00] 每一步都在为结论减噪。
+[12:25.00] Each step removes noise from the conclusion.
+[12:30.00] 这一页列八条最容易混的。
+[12:30.00] This slide lists eight points most easily confused.
+[12:35.00] 第一，ISH 测核酸，IHC 测蛋白。
+[12:35.00] First, ISH detects nucleic acid while IHC detects protein.
+[12:40.00] 原理不同，不能混着说。
+[12:40.00] The principles differ and must not be conflated.
+[12:45.00] 第二，HER2 两个加号必须做 FISH。
+[12:45.00] Second, HER2 two plus requires FISH.
+[12:50.00] 不能直接判阳性。
+[12:50.00] It cannot be reported positive directly.
+[12:55.00] 第三，ALK 正常是融合，易位是分离。
+[12:55.00] Third, normal ALK is fused and translocation is break-apart.
+[13:00.00] 方向记反，结论就反了。
+[13:00.00] Reverse the direction and the conclusion reverses.
+[13:05.00] 第四，PCR 扩增的是片段，不是整个基因。
+[13:05.00] Fourth, PCR amplifies a fragment, not the whole gene.
+[13:10.00] 第五，PCR 最怕污染。
+[13:10.00] Fifth, PCR fears contamination above all.
+[13:15.00] 阴阳性对照和分区操作不能省。
+[13:15.00] Controls and separated work areas are essential.
+[13:20.00] 第六，流式测的是单细胞悬液。
+[13:20.00] Sixth, flow cytometry analyses single-cell suspensions.
+[13:25.00] 它没有组织结构，不能代替切片。
+[13:25.00] It has no tissue architecture and cannot replace a section.
+[13:30.00] 第七，G2/M 是四倍体，S 期在中间。
+[13:30.00] Seventh, G2/M is tetraploid and S phase lies between.
+[13:35.00] 第八，二倍体不能排除恶性。
+[13:35.00] Eighth, a diploid result does not exclude malignancy.
+[13:40.00] 非整倍体提示肿瘤，但反之不成立。
+[13:40.00] Aneuploidy suggests tumour, but the converse fails.
+[13:45.00] 八条记牢，判读不会翻车。
+[13:45.00] Remember these eight and interpretation stays safe.
+[13:50.00] 尤其是前三条，几乎年年考。
+[13:50.00] The first three appear in almost every examination.
+[13:55.00] 记住它们，比背定义有用。
+[13:55.00] They are worth more than memorised definitions.
+[14:00.00] 最后收一下这一讲的主线。
+[14:00.00] Let us close on the main thread of this lecture.
+[14:05.00] 第一，四种技术回答四个问题。
+[14:05.00] First, four techniques answer four questions.
+[14:10.00] 原位给位置，扩增给有无。
+[14:10.00] In situ gives position, amplification gives presence.
+[14:15.00] 流式给比例，图像给量化。
+[14:15.00] Flow gives proportions, imaging gives quantification.
+[14:20.00] 第二，原位与提取是两条路。
+[14:20.00] Second, in situ and extraction are two different roads.
+[14:25.00] 原位保形态，提取求纯度。
+[14:25.00] In situ preserves morphology, extraction seeks purity.
+[14:30.00] 所以 ISH 与 PCR 不能互相替代。
+[14:30.00] So ISH and PCR cannot replace each other.
+[14:35.00] 第三，判读依赖对照。
+[14:35.00] Third, interpretation depends on controls.
+[14:40.00] 没有对照的 FISH 和 PCR，不算结果。
+[14:40.00] FISH and PCR without controls are not results.
+[14:45.00] 流式没有同型对照，圈门就是猜。
+[14:45.00] Flow cytometry without isotype controls is guesswork.
+[14:50.00] 第四，分子结果要回到形态。
+[14:50.00] Fourth, molecular findings must return to morphology.
+[14:55.00] 基因扩增要对应到细胞，才有意义。
+[14:55.00] Amplification must be tied to cells to mean anything.
+[15:00.00] 这也是分子病理与临床的结合点。
+[15:00.00] That is where molecular pathology meets the clinic.
+[15:05.00] 但也要承认局限。
+[15:05.00] But the limits must be admitted.
+[15:10.00] 原位杂交灵敏度受固定影响。
+[15:10.00] In situ sensitivity depends on fixation quality.
+[15:15.00] PCR 易污染，流式丢失结构。
+[15:15.00] PCR is prone to contamination, flow cytometry loses architecture.
+[15:20.00] 所以要多方法互证。
+[15:20.00] So methods must confirm one another.
+[15:25.00] 下一讲进入基因组全景。
+[15:25.00] Next lecture opens the genomic panorama.
+[15:30.00] 回顾一下：定位、有无、分群、量化。
+[15:30.00] Recap: localisation, presence, phenotyping, quantification.
+[15:35.00] 探针找到谁，信号就亮在哪。
+[15:35.00] Wherever the probe finds its target, the signal glows.
+[15:40.00] PCR 三个温度，每循环翻一倍。
+[15:40.00] PCR runs three temperatures and doubles each cycle.
+[15:45.00] 流式看周期、倍体与表型。
+[15:45.00] Flow cytometry reads cycle, ploidy and phenotype.
+[15:50.00] 课后请把 HER2 与 ALK 的判读标准默一遍。
+[15:50.00] After class, rehearse the HER2 and ALK interpretation criteria.
+[15:55.00] 下次课讲 CGH、生物芯片、测序与组学。
+[15:55.00] Next time: CGH, microarrays, sequencing and omics.

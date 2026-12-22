@@ -1,0 +1,195 @@
+[ti:肿瘤的分子基础与环境致瘤因素：两次打击与三类致癌物]
+[by:WorkBuddy]
+
+[00:00.00] Hello everyone, today we move to the molecular level of cancer.
+[00:05.00] We have covered morphology, growth, spread and precancerous lesions.
+[00:10.00] This lecture asks what actually changes inside the cell.
+[00:15.00] And which environmental factors drive those changes.
+[00:20.00] Let us begin with a clinical question.
+[00:25.00] Why do some children develop bilateral retinoblastoma?
+[00:30.00] This lecture covers Chapter Six, Sections Ten to Twelve.
+[00:35.00] The content is the molecular basis, environmental carcinogens, and heredity.
+[00:40.00] Two credit hours, splitting carcinogenesis into genes and environment.
+[00:45.00] Four things to master; first, oncogenes and proto-oncogenes.
+[00:50.00] Second, the three mechanisms of proto-oncogene activation.
+[00:55.00] Third, tumor suppressor genes, especially RB and TP53.
+[01:00.00] Fourth, chemical, physical and biologic carcinogens.
+[01:05.00] Be familiar with apoptosis regulation, telomerase and immortalization.
+[01:10.00] Also angiogenesis, immune escape and hereditary tumor syndromes.
+[01:15.00] Understand metabolic reprogramming and the tumor microenvironment.
+[01:20.00] And the multi-step model of colorectal cancer.
+[01:25.00] The key point is the three activation mechanisms.
+[01:30.00] Plus the two-hit hypothesis and the guardian-of-the-genome role of TP53.
+[01:35.00] First difficulty: dominant activation versus recessive inactivation.
+[01:40.00] One allele is enough for an oncogene, but two for a suppressor.
+[01:45.00] Second: how two hits explain familial versus sporadic retinoblastoma.
+[01:50.00] Third: the order of the Ras-MAPK cascade.
+[01:55.00] Let us start with a clinical question.
+[02:00.00] Consider a clinical observation first.
+[02:05.00] Some children develop bilateral retinoblastoma very early.
+[02:10.00] Some adults develop a single tumor on one side.
+[02:15.00] Both involve RB, so why such different behavior?
+[02:20.00] Knudson explained it in 1974 with the two-hit hypothesis.
+[02:25.00] Familial patients are born with one hit already.
+[02:30.00] They inherit one defective RB allele from a parent.
+[02:35.00] Every somatic cell carries that defect.
+[02:40.00] Only the remaining normal copy must be inactivated, and tumor follows.
+[02:45.00] Hence early onset and frequent bilateral disease.
+[02:50.00] Sporadic patients are born with two normal alleles.
+[02:55.00] Two hits must occur in the same cell.
+[03:00.00] Two somatic mutations landing in one cell is far less likely.
+[03:05.00] Hence later onset and mostly unilateral disease.
+[03:10.00] One hypothesis unifies hereditary and sporadic forms.
+[03:15.00] It also opened the molecular era of oncology.
+[03:20.00] This lecture asks which gene changes a tumor cell carries.
+[03:25.00] And how environmental factors set those changes in motion.
+[03:30.00] Let us first clarify a basic pair of concepts.
+[03:35.00] Oncogenes were first found while studying tumor viruses.
+[03:40.00] The tumor-causing RNA sequence in a viral genome is the viral oncogene.
+[03:45.00] A similar DNA sequence in normal cells is the proto-oncogene.
+[03:50.00] A proto-oncogene does not cause tumors when normal.
+[03:55.00] It encodes proteins that promote cell growth and proliferation.
+[04:00.00] These include growth factors, receptors, signal transducers and transcription factors.
+[04:05.00] Abnormal activation drives malignant transformation.
+[04:10.00] It is then called a cellular oncogene, such as KRAS or CMYC.
+[04:15.00] Its protein product is the oncoprotein.
+[04:20.00] The oncoprotein drives autonomous growth continuously.
+[04:25.00] Tumor suppressor genes act in the opposite direction.
+[04:30.00] Their products are growth-inhibitory signals.
+[04:35.00] Dose matters: both alleles must be inactivated.
+[04:40.00] Only homozygous loss abolishes growth suppression completely.
+[04:45.00] Promoter hypermethylation can also silence expression.
+[04:50.00] So oncogenes are dominant and suppressors are recessive.
+[04:55.00] One is the accelerator, the other the brake; that is our main line.
+[05:00.00] Group the molecular mechanisms into three sets and the frame becomes clear.
+[05:05.00] Set one is oncogene activation, a gain of function.
+[05:10.00] Its genetic nature is dominant.
+[05:15.00] One altered allele is enough to drive proliferation.
+[05:20.00] Three routes: point mutation, gene amplification, chromosomal rearrangement.
+[05:25.00] Set two is tumor suppressor loss, a loss of function.
+[05:30.00] Its genetic nature is recessive.
+[05:35.00] Both alleles must be lost before the brake truly fails.
+[05:40.00] RB and TP53 are the representatives.
+[05:45.00] Set three is defective DNA repair genes.
+[05:50.00] They do not drive proliferation directly; they accelerate mutation accumulation.
+[05:55.00] Xeroderma pigmentosum is the classic example.
+[06:00.00] Patients cannot repair ultraviolet-induced DNA damage.
+[06:05.00] Skin cancer incidence is extremely high.
+[06:10.00] The three sets are not a flat list; they accelerate one another.
+[06:15.00] Repair defects make the first two sets more likely.
+[06:20.00] Once damage accumulates past a threshold, the cell crosses the line.
+[06:25.00] Hold this main line, and the details will find their place.
+[06:30.00] This diagram puts the three activation routes together.
+[06:35.00] The starting point is a proto-oncogene, tightly controlled when normal.
+[06:40.00] The first route is point mutation.
+[06:45.00] RAS codon twelve changes from GGC to GTC.
+[06:50.00] Glycine becomes valine.
+[06:55.00] Mutant Ras cannot hydrolyze GTP to GDP.
+[07:00.00] So it stays locked in the active state.
+[07:05.00] Free of upstream control, it drives proliferation continuously.
+[07:10.00] The second route is gene amplification.
+[07:15.00] Copy number rises and the product is overexpressed.
+[07:20.00] Neuroblastoma shows NMYC amplification.
+[07:25.00] Breast and gastric cancer show HER2 amplification.
+[07:30.00] The third route is chromosomal rearrangement.
+[07:35.00] In Burkitt lymphoma, CMYC moves to the immunoglobulin heavy chain locus on chromosome fourteen.
+[07:40.00] In CML, t(9;22) creates the BCR-ABL1 fusion gene, the Philadelphia chromosome.
+[07:45.00] All three routes end the same way: oncoprotein output of growth signals.
+[07:50.00] The red dashed line below is the suppressor brake.
+[07:55.00] RB and TP53 need both alleles lost before the brake truly fails.
+[08:00.00] Environmental carcinogens fall into three classes: chemical, physical, biologic.
+[08:05.00] Chemical agents are indirect or direct; most are indirect.
+[08:10.00] Indirect carcinogens require metabolic activation in the body.
+[08:15.00] Polycyclic aromatic hydrocarbons occur in petroleum and coal tar; the strongest is 3,4-benzopyrene.
+[08:20.00] It is present in coal smoke, tobacco smoke and smoked or grilled food.
+[08:25.00] Lung cancer tracks smoking and air pollution; gastric cancer tracks smoked food.
+[08:30.00] Aromatic amines such as beta-naphthylamine and benzidine cause bladder cancer in dye and rubber workers.
+[08:35.00] Nitrosamines form in the stomach from nitrite and secondary amines, and relate to esophageal cancer.
+[08:40.00] Aflatoxin B1 occurs in moldy peanuts and corn and is metabolized to an epoxide in the liver.
+[08:45.00] It causes TP53 point mutation, inducing hepatocellular carcinoma, synergistically with HBV.
+[08:50.00] Direct carcinogens are fewer; cyclophosphamide can induce granulocytic leukemia.
+[08:55.00] Ultraviolet light ranks first among physical agents, forming pyrimidine dimers.
+[09:00.00] Cutaneous squamous cell carcinoma, basal cell carcinoma and melanoma are all related.
+[09:05.00] Ionizing radiation causes chromosome breaks, translocations and point mutations.
+[09:10.00] Among biologic agents, HPV-16 and 18 use E6 and E7 to bind p53 and Rb.
+[09:15.00] EBV is linked to Burkitt lymphoma and nasopharyngeal carcinoma.
+[09:20.00] HBV carriers have a two-hundred-fold higher risk of hepatocellular carcinoma.
+[09:25.00] HTLV-1 causes adult T-cell leukemia; Helicobacter pylori causes gastric MALT lymphoma.
+[09:30.00] Molecular changes are not paper concepts.
+[09:35.00] They become assays written into pathology reports.
+[09:40.00] The left column lists detectable molecular markers.
+[09:45.00] CML is defined by the Philadelphia chromosome and the BCR-ABL1 fusion gene.
+[09:50.00] Breast and gastric cancer are read for HER2 amplification.
+[09:55.00] Lung adenocarcinoma is read for ALK; gastrointestinal stromal tumor for KIT.
+[10:00.00] Burkitt lymphoma is read for CMYC translocation.
+[10:05.00] The right column lists modifiable environmental links.
+[10:10.00] For lung cancer, tobacco control and cleaner air.
+[10:15.00] For liver cancer, avoiding mold and controlling HBV.
+[10:20.00] The two act together and drive hepatocellular carcinoma in high-risk areas of China.
+[10:25.00] For cervical cancer, HPV-16 and 18 are the targets.
+[10:30.00] For gastric MALT lymphoma and adenocarcinoma, Helicobacter pylori.
+[10:35.00] One more class of molecular change has entered treatment.
+[10:40.00] PD-1 and PD-L1 are key immune checkpoints.
+[10:45.00] Drugs blocking their interaction are already used in many tumors.
+[10:50.00] So molecular pathology does more than explain causation.
+[10:55.00] It supplies diagnostic markers, prognostic information and therapeutic targets.
+[11:00.00] Finally, the whole picture of carcinogenesis.
+[11:05.00] The textbook uses the colorectal cancer model to show a multi-step process.
+[11:10.00] Station one is normal mucosa.
+[11:15.00] Station two is hyperplasia, with APC mutation.
+[11:20.00] APC promotes beta-catenin degradation; its loss is an early step.
+[11:25.00] Station three is early adenoma, with abnormal DNA methylation.
+[11:30.00] Station four is intermediate adenoma, with RAS mutation.
+[11:35.00] Station five is late adenoma, with DCC loss.
+[11:40.00] Station six is carcinoma, with TP53 mutation.
+[11:45.00] Station seven is metastasis, with further mutations.
+[11:50.00] Seven stations correspond to an ordered chain of gene events.
+[11:55.00] The order is not random.
+[12:00.00] APC comes first, RAS in the middle, TP53 late.
+[12:05.00] This matches the adenoma growing from small to large, from benign to malignant.
+[12:10.00] It also explains why adenomas are removed.
+[12:15.00] The chain is unfinished, and any station along it can still be interrupted.
+[12:20.00] Carcinogenesis is not a single molecular event.
+[12:25.00] It is the accumulation of multiple gene changes.
+[12:30.00] This page gathers the places most easily confused.
+[12:35.00] One iron rule: oncogenes are dominant, suppressors are recessive.
+[12:40.00] The left column holds conceptual traps.
+[12:45.00] First, conflating oncogenes with tumor suppressors.
+[12:50.00] One allele suffices for an oncogene; two must be lost for a suppressor.
+[12:55.00] Second, assuming one suppressor hit is enough.
+[13:00.00] Only homozygous loss abolishes growth inhibition completely.
+[13:05.00] Third, treating a proto-oncogene as a carcinogen.
+[13:10.00] It normally encodes growth regulators and only acts when abnormally activated.
+[13:15.00] Fourth, forgetting p53 location and frequency.
+[13:20.00] 17p13.1, and over fifty percent of human tumors carry TP53 mutation.
+[13:25.00] The right column holds numerical traps.
+[13:30.00] Fifth, misremembering the Ras mutation.
+[13:35.00] Codon twelve GGC to GTC, glycine to valine, with no GTP hydrolysis.
+[13:40.00] Sixth, mixing up HPV types.
+[13:45.00] HPV-6 and 11 cause papillomas; HPV-16 and 18 cause cervical cancer.
+[13:50.00] Seventh, misstating the aflatoxin effect: it is a TP53 point mutation.
+[13:55.00] Eighth, misstating the HBV figure: a two-hundred-fold risk.
+[14:00.00] This lecture can be reduced to four sentences.
+[14:05.00] First, oncogenes are activated dominantly; one route is enough.
+[14:10.00] Point mutation, amplification, rearrangement all converge on oncoproteins.
+[14:15.00] Second, suppressors are inactivated recessively; two hits are needed.
+[14:20.00] RB explains familial versus sporadic disease; TP53 guards the genome.
+[14:25.00] Third, the molecular mechanisms go beyond these two sets.
+[14:30.00] Metabolic reprogramming, apoptosis resistance, telomerase and angiogenesis all belong here.
+[14:35.00] Invasion and metastasis take four steps; immune escape works through checkpoints.
+[14:40.00] Fourth, environmental agents fall into three classes, each with its tumors.
+[14:45.00] Chemical, physical and biologic, each maps onto specific tumor types.
+[14:50.00] Put these back into the colorectal model and you get an accumulating chain.
+[14:55.00] Normal mucosa to metastasis, seven stations, one string of gene events.
+[15:00.00] The limitation to admit is that a model is only a model.
+[15:05.00] The order of events differs among tumor types.
+[15:10.00] The same tumor differs among patients.
+[15:15.00] That is why molecular classification matters.
+[15:20.00] Next we move to organ systems and see how these rules appear there.
+[15:25.00] Thank you.
+[15:30.00] The point is not to memorize every gene name.
+[15:35.00] It is to remember two logics: dominant activation and recessive loss.
+[15:40.00] Then attach environmental factors to that logic.
+[15:45.00] Carcinogenesis becomes an explainable chain.
+[15:50.00] Review against the five questions.
+[15:55.00] Next time we enter organ-specific pathology.

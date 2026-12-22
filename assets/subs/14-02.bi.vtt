@@ -1,0 +1,769 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+各位好，这一讲我们谈神经系统的变性与肿瘤。
+Hello everyone, this lecture turns to degeneration and tumors of the nervous system.
+
+00:00:05.000 --> 00:00:10.000
+三位老人：忘事迷路、手抖慌张、突发偏瘫。
+Three elders: forgetful and lost, trembling and shuffling, suddenly hemiparetic.
+
+00:00:10.000 --> 00:00:15.000
+再加上脑肿瘤，就是各论的四条主线。
+Add brain tumors and we have the four main threads of this chapter.
+
+00:00:15.000 --> 00:00:20.000
+变性看蛋白，血管看时间，肿瘤看位置。
+Degeneration reads proteins, vessels read time, tumors read location.
+
+00:00:20.000 --> 00:00:25.000
+本讲把分子机制、形态变化与临床决策连起来。
+We will link molecular mechanisms, morphology and clinical decisions.
+
+00:00:25.000 --> 00:00:30.000
+先从三个门诊场景进入。
+Let us begin with three outpatient scenes.
+
+00:00:30.000 --> 00:00:35.000
+这份汇报进入神经系统疾病的第二讲。
+This talk opens the second lecture on nervous system disease.
+
+00:00:35.000 --> 00:00:40.000
+上一讲讲基本病变与感染，这一讲转向变性与肿瘤。
+The first covered basic lesions and infection; now we turn to degeneration and tumors.
+
+00:00:40.000 --> 00:00:45.000
+先看三位老人，三种完全不同的脑病。
+Meet three elders with three very different brain diseases.
+
+00:00:45.000 --> 00:00:50.000
+一位忘事迷路，一位手抖慌张，一位突发偏瘫。
+One forgetful and lost, one trembling and shuffling, one suddenly hemiparetic.
+
+00:00:50.000 --> 00:00:55.000
+阿尔茨海默病是最常见的痴呆原因。
+Alzheimer disease is the most common cause of dementia.
+
+00:00:55.000 --> 00:01:00.000
+帕金森病累及黑质多巴胺能神经元。
+Parkinson disease involves nigral dopaminergic neurons.
+
+00:01:00.000 --> 00:01:05.000
+脑梗死与脑出血则是突发的脑血管事件。
+Infarction and hemorrhage are sudden cerebrovascular events.
+
+00:01:05.000 --> 00:01:10.000
+再加上脑肿瘤，构成各论的核心。
+Add brain tumors and the core of this chapter is complete.
+
+00:01:10.000 --> 00:01:15.000
+本讲掌握AD与PD的病理变化与机制。
+We master the pathology and mechanisms of AD and PD.
+
+00:01:15.000 --> 00:01:20.000
+掌握脑缺血、脑出血的常见部位与病变。
+We master the sites and lesions of ischemia and hemorrhage.
+
+00:01:20.000 --> 00:01:25.000
+掌握胶质瘤与脑膜瘤的病理特点。
+We master the features of glioma and meningioma.
+
+00:01:25.000 --> 00:01:30.000
+熟悉多发性硬化的病理特点。
+We become familiar with multiple sclerosis.
+
+00:01:30.000 --> 00:01:35.000
+了解急性播散性脑脊髓炎和脑转移瘤。
+We learn about acute disseminated encephalomyelitis and metastases.
+
+00:01:35.000 --> 00:01:40.000
+重点：老年斑与缠结、黑质脱失与路易小体。
+Key points: plaques and tangles, depigmentation and Lewy bodies.
+
+00:01:40.000 --> 00:01:45.000
+重点还有基底节内囊出血与胶质瘤脑膜瘤鉴别。
+Also basal ganglia hemorrhage and the glioma-meningioma contrast.
+
+00:01:45.000 --> 00:01:50.000
+难点是Aβ级联如何连接分子、形态与临床。
+The difficulty is how the amyloid cascade links molecule, morphology and clinic.
+
+00:01:50.000 --> 00:01:55.000
+另一个难点是脑梗死按时间分期的演变。
+Another is the staged evolution of cerebral infarction.
+
+00:01:55.000 --> 00:02:00.000
+下面先从这三个场景讲起。
+Let us start with the three scenes.
+
+00:02:00.000 --> 00:02:05.000
+第一位老人六十八岁，最近总是忘事。
+The first elder is sixty-eight and has become forgetful.
+
+00:02:05.000 --> 00:02:10.000
+刚说过的话就忘，在熟悉的小区里迷路。
+He loses what was just said and gets lost in his own neighborhood.
+
+00:02:10.000 --> 00:02:15.000
+晚期生活不能自理，这是阿尔茨海默病。
+Late stages leave him dependent; this is Alzheimer disease.
+
+00:02:15.000 --> 00:02:20.000
+第二位老人右手不自主抖动，动作变慢。
+The second elder has an involuntary right-hand tremor and slowed movement.
+
+00:02:20.000 --> 00:02:25.000
+走路慌张前冲，面无表情，这是帕金森病。
+He shuffles forward with a mask-like face; this is Parkinson disease.
+
+00:02:25.000 --> 00:02:30.000
+更多老人是突发一侧肢体偏瘫、言语不清。
+Many more elders present with sudden hemiparesis and slurred speech.
+
+00:02:30.000 --> 00:02:35.000
+那是脑梗死或者脑出血，属于急症。
+That is infarction or hemorrhage, both emergencies.
+
+00:02:35.000 --> 00:02:40.000
+这三类病加上脑肿瘤，构成各论核心。
+These three plus brain tumors form the core of this chapter.
+
+00:02:40.000 --> 00:02:45.000
+它们的共同点是老年高发、致残致死。
+They share elderly onset, disability and death.
+
+00:02:45.000 --> 00:02:50.000
+但机制完全不同，必须分开理解。
+Yet their mechanisms differ completely and must be separated.
+
+00:02:50.000 --> 00:02:55.000
+变性病是特定神经元群的进行性脱失。
+Degenerative disease is progressive loss of specific neuronal groups.
+
+00:02:55.000 --> 00:03:00.000
+脑血管病是血流中断或血管破裂。
+Cerebrovascular disease is interrupted flow or vessel rupture.
+
+00:03:00.000 --> 00:03:05.000
+脱髓鞘病是髓鞘破坏而轴索相对保留。
+Demyelinating disease destroys myelin with relative axonal preservation.
+
+00:03:05.000 --> 00:03:10.000
+肿瘤则要看脑内还是脑外。
+Tumors must first be placed inside or outside the brain.
+
+00:03:10.000 --> 00:03:15.000
+所以本讲用部位加性质两把尺子。
+So we use two rulers: location and nature.
+
+00:03:15.000 --> 00:03:20.000
+先分清病变在哪里，再判断是什么性质。
+First decide where the lesion is, then what it is.
+
+00:03:20.000 --> 00:03:25.000
+这张地图决定了后面的诊断与治疗。
+This map drives all later diagnosis and treatment.
+
+00:03:25.000 --> 00:03:30.000
+我们从变性疾病的共同逻辑开始。
+We begin with the shared logic of degeneration.
+
+00:03:30.000 --> 00:03:35.000
+变性疾病是一类原因不明的疾病。
+Degenerative diseases are disorders of unknown cause.
+
+00:03:35.000 --> 00:03:40.000
+以特定部位神经元进行性变性脱失为特征。
+They feature progressive degeneration and loss of neurons in specific sites.
+
+00:03:40.000 --> 00:03:45.000
+它们的共同逻辑是错误折叠蛋白异常聚集。
+Their shared logic is abnormal aggregation of misfolded proteins.
+
+00:03:45.000 --> 00:03:50.000
+AD是Aβ与tau，PD是α-突触核蛋白。
+AD uses amyloid-beta and tau; PD uses alpha-synuclein.
+
+00:03:50.000 --> 00:03:55.000
+亨廷顿病是突变亨廷顿蛋白。
+Huntington disease uses mutant huntingtin.
+
+00:03:55.000 --> 00:04:00.000
+AD是最常见的痴呆原因，多见于老年人。
+AD is the most common cause of dementia, mostly in the elderly.
+
+00:04:00.000 --> 00:04:05.000
+病理三大特征：老年斑、神经原纤维缠结、神经元脱失。
+Three microscopic hallmarks: plaques, tangles and neuronal loss.
+
+00:04:05.000 --> 00:04:10.000
+大体见大脑萎缩，额叶颞叶最明显。
+Grossly the brain atrophies, most markedly in frontal and temporal lobes.
+
+00:04:10.000 --> 00:04:15.000
+脑室代偿性扩大，形成脑积水。
+Ventricles enlarge compensatorily, producing hydrocephalus.
+
+00:04:15.000 --> 00:04:20.000
+PD主要累及黑质致密部和蓝斑。
+PD mainly involves the substantia nigra pars compacta and locus coeruleus.
+
+00:04:20.000 --> 00:04:25.000
+大体见黑质颜色变浅、苍白。
+Grossly the substantia nigra turns pale and depigmented.
+
+00:04:25.000 --> 00:04:30.000
+镜下多巴胺能神经元大量脱失、色素游离。
+Microscopically dopaminergic neurons are lost and pigment granules scatter.
+
+00:04:30.000 --> 00:04:35.000
+残留神经元胞浆内出现路易小体。
+Residual neurons contain Lewy bodies in their cytoplasm.
+
+00:04:35.000 --> 00:04:40.000
+主要成分是α-突触核蛋白。
+Their main component is alpha-synuclein.
+
+00:04:40.000 --> 00:04:45.000
+所以PD被归入突触核蛋白病家族。
+So PD belongs to the synucleinopathy family.
+
+00:04:45.000 --> 00:04:50.000
+与AD的tau病理形成对照。
+This contrasts with the tau pathology of AD.
+
+00:04:50.000 --> 00:04:55.000
+它们都表现为阶梯式的功能衰退。
+Both produce stepwise functional decline.
+
+00:04:55.000 --> 00:05:00.000
+目前都缺乏根治手段，病理诊断是金标准。
+Neither has a cure; pathological diagnosis remains the gold standard.
+
+00:05:00.000 --> 00:05:05.000
+这一页给出全讲的三条主线。
+This page lays out the three main threads.
+
+00:05:05.000 --> 00:05:10.000
+第一条是变性，核心是选择性脱失。
+The first is degeneration, centered on selective loss.
+
+00:05:10.000 --> 00:05:15.000
+特定神经元群进行性减少，功能阶梯式下降。
+Specific neuronal populations decline progressively, function steps down.
+
+00:05:15.000 --> 00:05:20.000
+第二条是脑血管病，核心是时间。
+The second is cerebrovascular disease, centered on time.
+
+00:05:20.000 --> 00:05:25.000
+脑几乎无能量贮备，血流中断数分钟即坏死。
+The brain stores almost no energy; minutes of arrest cause necrosis.
+
+00:05:25.000 --> 00:05:30.000
+缺血与出血的治疗方向截然相反。
+Ischemia and hemorrhage demand opposite treatments.
+
+00:05:30.000 --> 00:05:35.000
+第三条是肿瘤，核心是位置。
+The third is tumor, centered on location.
+
+00:05:35.000 --> 00:05:40.000
+脑内浸润性生长，脑外则压迫为主。
+Intra-axial tumors infiltrate; extra-axial tumors compress.
+
+00:05:40.000 --> 00:05:45.000
+脱髓鞘病可以看作第四条补充线。
+Demyelinating disease can be seen as a fourth supplementary thread.
+
+00:05:45.000 --> 00:05:50.000
+髓鞘脱失而轴索相对保留，病灶时间和空间多发。
+Myelin is lost while axons are relatively preserved, in time and space.
+
+00:05:50.000 --> 00:05:55.000
+四条线共用部位加性质这把尺。
+All four share the rulers of location and nature.
+
+00:05:55.000 --> 00:06:00.000
+变性看哪群神经元，血管看哪根血管。
+Degeneration asks which neurons; vessels ask which artery.
+
+00:06:00.000 --> 00:06:05.000
+脱髓鞘看白质斑块，肿瘤看脑内还是脑外。
+Demyelination asks which white-matter plaque; tumors ask inside or outside.
+
+00:06:05.000 --> 00:06:10.000
+这样记忆就不会混。
+Memory then stays organized.
+
+00:06:10.000 --> 00:06:15.000
+临床表现也跟着部位走。
+Clinical signs follow the site.
+
+00:06:15.000 --> 00:06:20.000
+记忆减退对应颞叶与海马。
+Memory loss maps to temporal lobe and hippocampus.
+
+00:06:20.000 --> 00:06:25.000
+偏瘫对应内囊与运动通路。
+Hemiparesis maps to internal capsule and motor pathways.
+
+00:06:25.000 --> 00:06:30.000
+下面用AD把分子机制讲透。
+Next we use AD to unpack the molecular mechanism.
+
+00:06:30.000 --> 00:06:35.000
+这一页把AD的Aβ级联画成一条链。
+This page draws the amyloid cascade of AD as a chain.
+
+00:06:35.000 --> 00:06:40.000
+起点是淀粉样前体蛋白，简称APP。
+It starts with amyloid precursor protein, APP.
+
+00:06:40.000 --> 00:06:45.000
+APP基因位于二十一号染色体。
+The APP gene lies on chromosome twenty-one.
+
+00:06:45.000 --> 00:06:50.000
+正常情况下由α-分泌酶剪切，不产生致病片段。
+Normally alpha-secretase cleavage yields no pathogenic fragment.
+
+00:06:50.000 --> 00:06:55.000
+经β和γ分泌酶先后剪切，就释放Aβ肽段。
+Sequential beta- and gamma-secretase cleavage releases amyloid-beta.
+
+00:06:55.000 --> 00:07:00.000
+Aβ在脑内异常聚集成斑块，形成老年斑。
+Aβ abnormally aggregates into plaques, the senile plaques.
+
+00:07:00.000 --> 00:07:05.000
+老年斑中心是Aβ，周围是变性神经突起。
+The plaque center is Aβ, ringed by degenerating neurites.
+
+00:07:05.000 --> 00:07:10.000
+Aβ继而引起tau蛋白过度磷酸化。
+Aβ then drives tau hyperphosphorylation.
+
+00:07:10.000 --> 00:07:15.000
+过度磷酸化的tau聚集形成神经原纤维缠结。
+Hyperphosphorylated tau aggregates into neurofibrillary tangles.
+
+00:07:15.000 --> 00:07:20.000
+缠结是胞浆内的双螺旋丝结构。
+Tangles are paired helical filaments inside the cytoplasm.
+
+00:07:20.000 --> 00:07:25.000
+最后是突触减少与神经元脱失。
+Finally synapses are lost and neurons die.
+
+00:07:25.000 --> 00:07:30.000
+临床上表现为进行性记忆减退与痴呆。
+Clinically this means progressive memory decline and dementia.
+
+00:07:30.000 --> 00:07:35.000
+家族性AD的APP与早老素突变都使Aβ增多。
+Familial APP and presenilin mutations all increase Aβ production.
+
+00:07:35.000 --> 00:07:40.000
+ApoE ε4影响Aβ的清除与聚集，增加风险。
+ApoE epsilon-four alters clearance and aggregation, raising risk.
+
+00:07:40.000 --> 00:07:45.000
+唐氏综合征多一个APP基因，中年后出现AD样改变。
+Down syndrome carries an extra APP gene and develops AD-like change.
+
+00:07:45.000 --> 00:07:50.000
+图中红色虚线就是这两条遗传回路。
+The red dashed loops mark these two genetic circuits.
+
+00:07:50.000 --> 00:07:55.000
+胆碱能神经元受损是记忆减退的重要基础。
+Cholinergic neuronal loss underlies the memory impairment.
+
+00:07:55.000 --> 00:08:00.000
+也是胆碱酯酶抑制剂治疗的病理依据。
+And it is the pathological basis for cholinesterase inhibitors.
+
+00:08:00.000 --> 00:08:05.000
+这一页对照两类最常见的脑肿瘤。
+This page contrasts the two most common brain tumors.
+
+00:08:05.000 --> 00:08:10.000
+胶质瘤来源于胶质细胞，是脑内肿瘤。
+Gliomas arise from glia and are intra-axial.
+
+00:08:10.000 --> 00:08:15.000
+胶质母细胞瘤是成人最常见、恶性度最高的原发脑肿瘤。
+Glioblastoma is the commonest and most malignant primary brain tumor in adults.
+
+00:08:15.000 --> 00:08:20.000
+它境界不清、浸润性生长。
+It is ill-defined and infiltrative.
+
+00:08:20.000 --> 00:08:25.000
+切面多彩多样，出血坏死囊变并存。
+The cut surface is variegated with hemorrhage, necrosis and cysts.
+
+00:08:25.000 --> 00:08:30.000
+镜下特征是假栅栏状坏死。
+Microscopically it shows pseudopalisading necrosis.
+
+00:08:30.000 --> 00:08:35.000
+还有增生的肾小球样微血管。
+And proliferating glomeruloid microvessels.
+
+00:08:35.000 --> 00:08:40.000
+属于四级，预后最差。
+It is grade four with the worst prognosis.
+
+00:08:40.000 --> 00:08:45.000
+脑膜瘤起源于蛛网膜帽细胞。
+Meningioma arises from arachnoid cap cells.
+
+00:08:45.000 --> 00:08:50.000
+多为良性、脑外肿瘤。
+It is mostly benign and extra-axial.
+
+00:08:50.000 --> 00:08:55.000
+大体境界清楚，与硬脑膜紧密粘连。
+Grossly well-circumscribed and firmly attached to the dura.
+
+00:08:55.000 --> 00:09:00.000
+压迫脑实质但不浸润。
+It compresses but does not infiltrate the brain.
+
+00:09:00.000 --> 00:09:05.000
+镜下瘤细胞呈漩涡状排列。
+Microscopically tumor cells form whorls.
+
+00:09:05.000 --> 00:09:10.000
+间质可见砂粒体。
+Psammoma bodies sit in the stroma.
+
+00:09:10.000 --> 00:09:15.000
+免疫组化EMA与Vimentin阳性。
+Immunohistochemistry is positive for EMA and vimentin.
+
+00:09:15.000 --> 00:09:20.000
+外周神经肿瘤记住两个名字。
+For peripheral nerve tumors, remember two names.
+
+00:09:20.000 --> 00:09:25.000
+神经鞘瘤有Antoni A区与B区。
+Schwannoma shows Antoni A and B areas.
+
+00:09:25.000 --> 00:09:30.000
+神经纤维瘤无包膜，多发者见于神经纤维瘤病。
+Neurofibroma is unencapsulated; multiple lesions occur in NF1.
+
+00:09:30.000 --> 00:09:35.000
+把病理接到急诊室，看突发偏瘫。
+Now bring pathology to the emergency room with sudden hemiparesis.
+
+00:09:35.000 --> 00:09:40.000
+第一步永远是区分缺血还是出血。
+The first step is always ischemia versus hemorrhage.
+
+00:09:40.000 --> 00:09:45.000
+脑梗死占多数，治疗是时间窗内溶栓取栓。
+Infarction is the majority, treated by thrombolysis or thrombectomy in the window.
+
+00:09:45.000 --> 00:09:50.000
+脑出血要做的是脱水降颅压，必要时手术。
+Hemorrhage needs osmotic therapy to lower pressure and sometimes surgery.
+
+00:09:50.000 --> 00:09:55.000
+两者方向相反，头颅CT几分钟就能鉴别。
+The directions are opposite; head CT separates them within minutes.
+
+00:09:55.000 --> 00:10:00.000
+脑梗死由动脉粥样硬化血栓形成或栓塞引起。
+Infarction follows atherosclerotic thrombosis or embolism.
+
+00:10:00.000 --> 00:10:05.000
+大脑血流中断三到四分钟，神经元即不可逆损伤。
+Three to four minutes of arrest causes irreversible neuronal injury.
+
+00:10:05.000 --> 00:10:10.000
+病理上先出现红色神经元，再软化液化。
+Pathology begins with red neurons, then softening and liquefaction.
+
+00:10:10.000 --> 00:10:15.000
+最后留下胶质瘢痕或含水囊腔。
+Finally a glial scar or water-filled cyst remains.
+
+00:10:15.000 --> 00:10:20.000
+出血性梗死多见于栓塞后再灌注。
+Hemorrhagic infarction usually follows reperfusion after embolism.
+
+00:10:20.000 --> 00:10:25.000
+脑出血好发于基底节与内囊。
+Hemorrhage favors the basal ganglia and internal capsule.
+
+00:10:25.000 --> 00:10:30.000
+豆纹动脉从大脑中动脉直角发出，易破裂。
+The lenticulostriate artery leaves the middle cerebral artery at a right angle.
+
+00:10:30.000 --> 00:10:35.000
+所以它被称为出血动脉。
+That is why it is called the bleeding artery.
+
+00:10:35.000 --> 00:10:40.000
+出血侧半球肿胀，血液可破入脑室。
+The affected hemisphere swells and blood may enter the ventricles.
+
+00:10:40.000 --> 00:10:45.000
+颅压急剧升高可致脑疝。
+A abrupt pressure rise can cause herniation.
+
+00:10:45.000 --> 00:10:50.000
+内囊出血导致对侧偏瘫。
+Internal capsule hemorrhage produces contralateral hemiparesis.
+
+00:10:50.000 --> 00:10:55.000
+晚期病灶被胶质瘢痕和囊腔取代。
+Later the lesion is replaced by glial scar and cyst.
+
+00:10:55.000 --> 00:11:00.000
+含铁血黄素沉着使病灶呈棕黄色。
+Hemosiderin stains it brown-yellow.
+
+00:11:00.000 --> 00:11:05.000
+这一页把四类疾病的诊断流程串起来。
+This page strings together the diagnostic flow for four diseases.
+
+00:11:05.000 --> 00:11:10.000
+起点是临床综合征。
+It starts with a clinical syndrome.
+
+00:11:10.000 --> 00:11:15.000
+忘事迷路、手抖慌张、突发偏瘫、颅内占位。
+Forgetfulness, tremor, sudden hemiparesis, or an intracranial mass.
+
+00:11:15.000 --> 00:11:20.000
+第二步是影像定位。
+Step two is imaging localization.
+
+00:11:20.000 --> 00:11:25.000
+CT快速区分出血与梗死。
+CT quickly separates hemorrhage from infarction.
+
+00:11:25.000 --> 00:11:30.000
+磁共振看白质斑块、萎缩与肿瘤范围。
+MRI shows white-matter plaques, atrophy and tumor extent.
+
+00:11:30.000 --> 00:11:35.000
+第三步是病理取材。
+Step three is tissue sampling.
+
+00:11:35.000 --> 00:11:40.000
+活检、手术切除标本或尸检。
+Biopsy, resection specimen, or autopsy.
+
+00:11:40.000 --> 00:11:45.000
+第四步是组织学加免疫组化。
+Step four is histology plus immunohistochemistry.
+
+00:11:45.000 --> 00:11:50.000
+AD看老年斑与缠结，PD看黑质与路易小体。
+AD shows plaques and tangles; PD shows nigral loss and Lewy bodies.
+
+00:11:50.000 --> 00:11:55.000
+多发性硬化看脱髓鞘斑块，肿瘤看细胞形态。
+MS shows demyelinating plaques; tumors show cellular morphology.
+
+00:11:55.000 --> 00:12:00.000
+第五步是分子分型。
+Step five is molecular classification.
+
+00:12:00.000 --> 00:12:05.000
+胶质母细胞瘤的分级决定放化疗方案。
+Grading of glioblastoma determines chemoradiation.
+
+00:12:05.000 --> 00:12:10.000
+脑膜瘤要看有无非典型与脑浸润。
+Meningioma is assessed for atypia and brain invasion.
+
+00:12:10.000 --> 00:12:15.000
+第六步落到治疗与预后。
+Step six lands on treatment and prognosis.
+
+00:12:15.000 --> 00:12:20.000
+图中红色回路提示分型不明时要补标记。
+The red loop says add markers when typing is unclear.
+
+00:12:20.000 --> 00:12:25.000
+病理定性与影像定位缺一不可。
+Pathological typing and imaging localization are both indispensable.
+
+00:12:25.000 --> 00:12:30.000
+这就是四类疾病共同的诊断骨架。
+This is the shared diagnostic skeleton for all four.
+
+00:12:30.000 --> 00:12:35.000
+这一页清点八个高频易错点。
+This page audits eight high-frequency pitfalls.
+
+00:12:35.000 --> 00:12:40.000
+铁律：老年斑在细胞外，缠结在细胞内。
+Iron rule: plaques lie outside cells, tangles inside.
+
+00:12:40.000 --> 00:12:45.000
+老年斑是Aβ沉积，缠结是过度磷酸化tau。
+Plaques are Aβ deposits; tangles are hyperphosphorylated tau.
+
+00:12:45.000 --> 00:12:50.000
+两者位置和成分都不能记反。
+Neither position nor composition may be swapped.
+
+00:12:50.000 --> 00:12:55.000
+第二个易错：路易小体的成分不是tau。
+Second pitfall: Lewy bodies are not made of tau.
+
+00:12:55.000 --> 00:13:00.000
+它是α-突触核蛋白，PD属于突触核蛋白病。
+They contain alpha-synuclein; PD is a synucleinopathy.
+
+00:13:00.000 --> 00:13:05.000
+第三，别以为脑内良性肿瘤不要紧。
+Third, do not dismiss a benign intra-axial tumor.
+
+00:13:05.000 --> 00:13:10.000
+颅腔密闭，脑膜瘤增大同样致颅压增高。
+In a sealed skull, an enlarging meningioma still raises pressure.
+
+00:13:10.000 --> 00:13:15.000
+第四，脑梗死与脑出血治疗方向相反。
+Fourth, infarction and hemorrhage demand opposite treatments.
+
+00:13:15.000 --> 00:13:20.000
+不能混为一谈，CT必须先做。
+Never blur them; get a CT first.
+
+00:13:20.000 --> 00:13:25.000
+第五，多发性硬化轴索是相对保留。
+Fifth, multiple sclerosis preserves axons only relatively.
+
+00:13:25.000 --> 00:13:30.000
+不是完全不受累，晚期轴索也会减少。
+They are not spared completely and decline late.
+
+00:13:30.000 --> 00:13:35.000
+第六，脑出血好发部位是基底节内囊。
+Sixth, hypertensive hemorrhage favors the basal ganglia and internal capsule.
+
+00:13:35.000 --> 00:13:40.000
+原因是豆纹动脉直角发出、压力高。
+Because the lenticulostriate artery leaves at a right angle under high pressure.
+
+00:13:40.000 --> 00:13:45.000
+第七，胶质母细胞瘤靠假栅栏状坏死识别。
+Seventh, glioblastoma is recognized by pseudopalisading necrosis.
+
+00:13:45.000 --> 00:13:50.000
+不是靠砂粒体，砂粒体属于脑膜瘤。
+Not by psammoma bodies, which belong to meningioma.
+
+00:13:50.000 --> 00:13:55.000
+第八，转移瘤多位于皮髓质交界、常多发。
+Eighth, metastases sit at the gray-white junction and are often multiple.
+
+00:13:55.000 --> 00:14:00.000
+伴明显瘤周水肿，要与原发胶质瘤鉴别。
+With marked perilesional edema, they mimic primary glioma.
+
+00:14:00.000 --> 00:14:05.000
+收个尾，四条结论。
+Let me close with four conclusions.
+
+00:14:05.000 --> 00:14:10.000
+第一，变性病的共同逻辑是错误折叠蛋白。
+First, degeneration shares the logic of misfolded proteins.
+
+00:14:10.000 --> 00:14:15.000
+AD是Aβ与tau，PD是α-突触核蛋白。
+AD uses Aβ and tau; PD uses alpha-synuclein.
+
+00:14:15.000 --> 00:14:20.000
+选择性脱失带来阶梯式功能衰退。
+Selective loss produces stepwise functional decline.
+
+00:14:20.000 --> 00:14:25.000
+第二，脑血管病是按分钟计的疾病。
+Second, cerebrovascular disease is measured in minutes.
+
+00:14:25.000 --> 00:14:30.000
+缺血与出血治疗相反，CT先分流。
+Ischemia and hemorrhage diverge in treatment; CT triages first.
+
+00:14:30.000 --> 00:14:35.000
+脑出血好发基底节内囊，祸首是豆纹动脉。
+Hemorrhage favors the basal ganglia, driven by the lenticulostriate artery.
+
+00:14:35.000 --> 00:14:40.000
+第三，脱髓鞘是髓鞘脱失、轴索相对保留。
+Third, demyelination loses myelin with relative axonal sparing.
+
+00:14:40.000 --> 00:14:45.000
+时间与空间多发，是多发性硬化的临床标签。
+Dissemination in time and space labels multiple sclerosis.
+
+00:14:45.000 --> 00:14:50.000
+第四，脑肿瘤先分脑内脑外。
+Fourth, brain tumors are first split inside versus outside.
+
+00:14:50.000 --> 00:14:55.000
+胶质瘤浸润伴假栅栏状坏死，脑膜瘤附硬膜伴砂粒体。
+Gliomas infiltrate with pseudopalisading necrosis; meningiomas attach to dura with psammoma bodies.
+
+00:14:55.000 --> 00:15:00.000
+也要承认局限。
+Limitations must also be admitted.
+
+00:15:00.000 --> 00:15:05.000
+变性病目前缺乏根治手段。
+Degenerative disease still lacks a cure.
+
+00:15:05.000 --> 00:15:10.000
+胶质母细胞瘤易复发，预后仍差。
+Glioblastoma recurs and remains grim.
+
+00:15:10.000 --> 00:15:15.000
+下一步有五站。
+The road ahead has five stations.
+
+00:15:15.000 --> 00:15:20.000
+先记AD与PD的形态。
+First memorize AD and PD morphology.
+
+00:15:20.000 --> 00:15:25.000
+再吃透梗死与出血的分流。
+Then master the infarction-hemorrhage triage.
+
+00:15:25.000 --> 00:15:30.000
+最后进入骨关节与软组织疾病。
+Finally enter bone, joint and soft tissue disease.
+
+00:15:30.000 --> 00:15:35.000
+简单收束这一讲。
+Let me wrap up this lecture briefly.
+
+00:15:35.000 --> 00:15:40.000
+错误折叠蛋白与血管闭塞，是两条主线。
+Misfolded proteins and vascular occlusion are the two main threads.
+
+00:15:40.000 --> 00:15:45.000
+变性、血管、脱髓鞘、肿瘤，各有自己的尺子。
+Degeneration, vessels, demyelination and tumors each keep their own ruler.
+
+00:15:45.000 --> 00:15:50.000
+记住AD的Aβ与tau，PD的α-突触核蛋白。
+Remember Aβ and tau for AD, alpha-synuclein for PD.
+
+00:15:50.000 --> 00:15:55.000
+下一讲进入骨关节和软组织疾病。
+Next lecture enters bone, joint and soft tissue disease.
+
+00:15:55.000 --> 00:15:59.000
+谢谢大家，欢迎批评指正。
+Thank you, and I welcome your comments.

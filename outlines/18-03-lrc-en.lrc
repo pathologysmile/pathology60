@@ -1,0 +1,195 @@
+[ti:原位杂交、聚合酶链反应、流式细胞术与图像采集分析]
+[by:WorkBuddy]
+
+[00:00.00] Hello everyone, this lecture turns morphology into signal.
+[00:05.00] See the molecule, amplify the signal, count the cells.
+[00:10.00] Three capabilities, delivered by four techniques.
+[00:15.00] In situ hybridization tells us where the molecule is.
+[00:20.00] PCR amplifies a short stretch of nucleic acid until it is detectable.
+[00:25.00] Flow cytometry and image analysis turn cells into numbers.
+[00:30.00] This lecture turns morphology into signal.
+[00:35.00] See the molecule, amplify the signal, count the cells.
+[00:40.00] Three capabilities, four techniques.
+[00:45.00] In situ hybridization tells us where the molecule sits.
+[00:50.00] PCR amplifies a short DNA stretch until it can be detected.
+[00:55.00] Flow cytometry counts cells one by one.
+[01:00.00] Image analysis turns a whole slide into data.
+[01:05.00] The lecture covers Chapter Nineteen, sections six to nine.
+[01:10.00] Master the principles of ISH, FISH and PCR.
+[01:15.00] Plus cell cycle and immunophenotyping by flow cytometry.
+[01:20.00] Be familiar with digital pathology and whole slide imaging.
+[01:25.00] Key points are HER2, ALK and 1p/19q interpretation.
+[01:30.00] The difficulty is reading FISH signals.
+[01:35.00] Fusion versus break-apart changes the whole conclusion.
+[01:40.00] Also histograms and scatter plots in flow cytometry.
+[01:45.00] And the link between DNA ploidy and malignancy.
+[01:50.00] One sentence to hold on to.
+[01:55.00] Turn what is seen into what can be measured.
+[02:00.00] Start with a breast cancer pathology report.
+[02:05.00] Immunohistochemistry reports HER2 as two plus.
+[02:10.00] A further line reads: FISH shows gene amplification.
+[02:15.00] The patient is therefore eligible for trastuzumab.
+[02:20.00] Why repeat the test when two plus is already reported?
+[02:25.00] Because two plus is an equivocal result.
+[02:30.00] Three plus is directly positive.
+[02:35.00] One plus or zero is negative.
+[02:40.00] Only the two-plus cases need FISH confirmation.
+[02:45.00] This is the screen-then-confirm strategy.
+[02:50.00] The second question: how does FISH see amplification?
+[02:55.00] A red probe marks the HER2 gene.
+[03:00.00] A green probe marks the chromosome seventeen centromere.
+[03:05.00] Normal cells show a red to green ratio near one to one.
+[03:10.00] With amplification red far outnumbers green.
+[03:15.00] Or clustered red signals appear.
+[03:20.00] A ratio above two point zero defines amplification.
+[03:25.00] One ratio decides one drug.
+[03:30.00] Hybridisation rests on complementary base pairing.
+[03:35.00] Adenine pairs with thymine, guanine with cytosine.
+[03:40.00] A probe is a nucleic acid of known sequence.
+[03:45.00] Once labelled, wherever it binds the signal appears.
+[03:50.00] That is exactly what in situ means.
+[03:55.00] It localises and preserves morphology at the same time.
+[04:00.00] This is its greatest difference from PCR.
+[04:05.00] PCR extracts the nucleic acid and morphology is lost.
+[04:10.00] There are two families of labelling.
+[04:15.00] Radioactive labels are highly sensitive but hazardous.
+[04:20.00] Non-radioactive labels include biotin and digoxigenin.
+[04:25.00] They are read by enzyme chromogen or directly by fluorescence.
+[04:30.00] With fluorescence the method becomes FISH.
+[04:35.00] FISH is fast, safe and multicolour.
+[04:40.00] So it became the clinical workhorse.
+[04:45.00] One line: wherever the probe finds its target, the signal glows.
+[04:50.00] Position itself is diagnostic information.
+[04:55.00] That is the weight of in situ hybridisation.
+[05:00.00] Four techniques actually answer four questions.
+[05:05.00] First: where is the molecule?
+[05:10.00] ISH and FISH answer that.
+[05:15.00] Second: is this sequence present, and how much?
+[05:20.00] PCR and qPCR answer that.
+[05:25.00] Third: what are these cells, individually?
+[05:30.00] Flow cytometry answers that.
+[05:35.00] Fourth: can a whole slide be quantified?
+[05:40.00] Image acquisition and analysis answer that.
+[05:45.00] Four questions, from localisation to quantification.
+[05:50.00] Three sit at the molecular level, one at the image level.
+[05:55.00] All share one aim: turn description into data.
+[06:00.00] In situ gives position, amplification gives presence.
+[06:05.00] Flow gives proportions, imaging gives area and counts.
+[06:10.00] They are often combined.
+[06:15.00] Take lymphoma: morphology plus flow plus PCR clonality.
+[06:20.00] One rule: ask what question must be answered.
+[06:25.00] Then choose the technique, never the reverse.
+[06:30.00] This slide draws PCR as a loop.
+[06:35.00] It begins with double-stranded template DNA.
+[06:40.00] Step one is denaturation at ninety-five degrees.
+[06:45.00] Hydrogen bonds break and the strands separate.
+[06:50.00] Step two is annealing at fifty-five to sixty-five degrees.
+[06:55.00] Primers find their complementary sequence and bind.
+[07:00.00] Step three is extension at seventy-two degrees.
+[07:05.00] Taq polymerase builds a new strand from the primer.
+[07:10.00] Three steps make one cycle and the DNA doubles.
+[07:15.00] Thirty to forty cycles amplify it millions of fold.
+[07:20.00] The red dashed line returns to denaturation for the next round.
+[07:25.00] Each cycle multiplies by two, hence exponential amplification.
+[07:30.00] The advantage of exponential growth is sensitivity.
+[07:35.00] The disadvantage is that contamination is amplified too.
+[07:40.00] So PCR laboratories fear aerosols above all.
+[07:45.00] Separate work areas and positive and negative controls are mandatory.
+[07:50.00] One line: PCR is a photocopier and an amplifier.
+[07:55.00] It turns the trace into the measurable.
+[08:00.00] This table compares five techniques one by one.
+[08:05.00] Four columns: technique, principle, readout, application.
+[08:10.00] FISH hybridises fluorescent probes in situ.
+[08:15.00] It reads signal number and position.
+[08:20.00] It serves HER2, ALK, 1p/19q and EBER testing.
+[08:25.00] PCR runs denaturation, annealing and extension cycles.
+[08:30.00] It reads whether a specific fragment is present.
+[08:35.00] It serves pathogens, mutations and gene rearrangements.
+[08:40.00] qPCR monitors fluorescence in real time.
+[08:45.00] It reads the starting template quantity.
+[08:50.00] It serves viral load and gene expression.
+[08:55.00] Flow cytometry detects single cells by laser.
+[09:00.00] It reads size, granularity and fluorescence.
+[09:05.00] It serves cell cycle, ploidy and immunophenotype.
+[09:10.00] WSI scans a whole slide into a digital image.
+[09:15.00] It reads quantifiable images.
+[09:20.00] It serves remote consultation and AI support.
+[09:25.00] Five techniques, five questions.
+[09:30.00] A readout is not a number but a diagnostic language.
+[09:35.00] A HER2 red to green ratio of one is normal.
+[09:40.00] A ratio above two, or clustered red, means amplification.
+[09:45.00] Amplification suggests trastuzumab may work.
+[09:50.00] Normal ALK shows fused red and green signals.
+[09:55.00] On translocation the colours separate: a break-apart signal.
+[10:00.00] A positive break-apart allows crizotinib.
+[10:05.00] 1p/19q co-deletion points to oligodendroglioma.
+[10:10.00] It also predicts chemosensitivity.
+[10:15.00] The flow cytometric CD4 count is an immune index in AIDS.
+[10:20.00] Below the threshold, antiviral therapy should start.
+[10:25.00] On the histogram G0/G1 forms the diploid main peak.
+[10:30.00] S phase lies between diploid and tetraploid.
+[10:35.00] G2/M is tetraploid.
+[10:40.00] An aneuploid peak suggests tumour.
+[10:45.00] A high S-phase fraction tightens the prognosis.
+[10:50.00] One principle: read the controls before the sample.
+[10:55.00] A readout without controls does not count.
+[11:00.00] Molecular testing is also a chain.
+[11:05.00] Step one is morphological triage with HE and immunohistochemistry.
+[11:10.00] Step two chooses the method: in situ, amplification or phenotyping.
+[11:15.00] Step three is sampling and nucleic acid extraction.
+[11:20.00] In situ hybridisation needs no extraction and keeps morphology.
+[11:25.00] PCR must extract, and must avoid degradation.
+[11:30.00] Step four is hybridisation or amplification.
+[11:35.00] Step five reads the signal, counts cells and separates fusion from break-apart.
+[11:40.00] Reading needs controls and attention to background.
+[11:45.00] Step six reports the method and the result.
+[11:50.00] The red dashed line is orthogonal verification when results are uncertain.
+[11:55.00] Two-plus IHC goes to FISH confirmation.
+[12:00.00] ALK-positive immunohistochemistry also goes to FISH.
+[12:05.00] This is orthogonal validation.
+[12:10.00] Only agreement between methods makes the conclusion solid.
+[12:15.00] The order cannot be shuffled without wasting the work.
+[12:20.00] One chain, six steps.
+[12:25.00] Each step removes noise from the conclusion.
+[12:30.00] This slide lists eight points most easily confused.
+[12:35.00] First, ISH detects nucleic acid while IHC detects protein.
+[12:40.00] The principles differ and must not be conflated.
+[12:45.00] Second, HER2 two plus requires FISH.
+[12:50.00] It cannot be reported positive directly.
+[12:55.00] Third, normal ALK is fused and translocation is break-apart.
+[13:00.00] Reverse the direction and the conclusion reverses.
+[13:05.00] Fourth, PCR amplifies a fragment, not the whole gene.
+[13:10.00] Fifth, PCR fears contamination above all.
+[13:15.00] Controls and separated work areas are essential.
+[13:20.00] Sixth, flow cytometry analyses single-cell suspensions.
+[13:25.00] It has no tissue architecture and cannot replace a section.
+[13:30.00] Seventh, G2/M is tetraploid and S phase lies between.
+[13:35.00] Eighth, a diploid result does not exclude malignancy.
+[13:40.00] Aneuploidy suggests tumour, but the converse fails.
+[13:45.00] Remember these eight and interpretation stays safe.
+[13:50.00] The first three appear in almost every examination.
+[13:55.00] They are worth more than memorised definitions.
+[14:00.00] Let us close on the main thread of this lecture.
+[14:05.00] First, four techniques answer four questions.
+[14:10.00] In situ gives position, amplification gives presence.
+[14:15.00] Flow gives proportions, imaging gives quantification.
+[14:20.00] Second, in situ and extraction are two different roads.
+[14:25.00] In situ preserves morphology, extraction seeks purity.
+[14:30.00] So ISH and PCR cannot replace each other.
+[14:35.00] Third, interpretation depends on controls.
+[14:40.00] FISH and PCR without controls are not results.
+[14:45.00] Flow cytometry without isotype controls is guesswork.
+[14:50.00] Fourth, molecular findings must return to morphology.
+[14:55.00] Amplification must be tied to cells to mean anything.
+[15:00.00] That is where molecular pathology meets the clinic.
+[15:05.00] But the limits must be admitted.
+[15:10.00] In situ sensitivity depends on fixation quality.
+[15:15.00] PCR is prone to contamination, flow cytometry loses architecture.
+[15:20.00] So methods must confirm one another.
+[15:25.00] Next lecture opens the genomic panorama.
+[15:30.00] Recap: localisation, presence, phenotyping, quantification.
+[15:35.00] Wherever the probe finds its target, the signal glows.
+[15:40.00] PCR runs three temperatures and doubles each cycle.
+[15:45.00] Flow cytometry reads cycle, ploidy and phenotype.
+[15:50.00] After class, rehearse the HER2 and ALK interpretation criteria.
+[15:55.00] Next time: CGH, microarrays, sequencing and omics.
