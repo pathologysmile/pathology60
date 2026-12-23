@@ -551,3 +551,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .main{margin:0}
   .shell{display:block}
 }
+
+
+/* —— 解析层（动作1 回灌）：答案下面接“为什么对 / 为什么不是别项” —— */
+.explain{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line,#E4EAE9);font-size:14px;line-height:1.75;color:var(--ink,#133432)}
+.explain b{color:var(--primary,#0F766E);font-weight:600;margin-right:6px}
+.ex-why{margin-bottom:8px}
+.ex-h{margin:10px 0 4px}
+.ex-list{margin:0;padding-left:0;list-style:none}
+.ex-list li{margin:4px 0;display:flex;gap:8px;align-items:flex-start;color:var(--ink-soft,#608582)}
+.ex-k{flex:0 0 22px;height:22px;line-height:22px;text-align:center;border-radius:6px;font-style:normal;
+  background:var(--danger-bg,#FDECEA);color:var(--danger,#B42318);font-weight:600;font-size:12px}

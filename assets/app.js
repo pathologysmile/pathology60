@@ -287,10 +287,22 @@
     }
 
     function reveal(q, correct) {
-      var head = correct === true ? "回答正确" : correct === false ? "回答错误 · 正确答案 " + q.ans : "参考答案";
-      elAns.innerHTML = '<span class="lab">' + head + "</span>" +
-        esc(state.lang === "en" ? (q.ansTextEn || q.ansText || "") : (q.ansText || "")) +
-        (state.lang === "zh" && q.ansTextEn ? '<div class="en">' + esc(q.ansTextEn) + "</div>" : "");
+      var isTF = q.type === "判断题";
+      var head = correct === true ? "回答正确" : correct === false ? (isTF ? "回答错误" : "回答错误 · 正确答案 " + q.ans) : (isTF ? "参考答案" : "参考答案 · " + q.ans);
+      var html = '<span class="lab">' + head + "</span>" +
+        esc(state.lang === "en" ? (q.ansTextEn || q.ansText || "") : (q.ansText || ""));
+      if (state.lang !== "en" && (q.why || (q.wrong && Object.keys(q.wrong).length))) {
+        var wr = q.wrong || {}, ks = Object.keys(wr).sort();
+        html += '<div class="explain">';
+        if (q.why) html += '<div class="ex-why"><b>为什么对</b>' + esc(q.why) + "</div>";
+        if (ks.length) {
+          html += '<div class="ex-h"><b>' + (isTF ? "另一侧为什么不成立" : "为什么不是别项") + '</b></div><ul class="ex-list">';
+          ks.forEach(function (k) { html += "<li>" + (isTF ? "" : '<i class="ex-k">' + esc(k) + "</i>") + esc(wr[k]) + "</li>"; });
+          html += "</ul>";
+        }
+        html += "</div>";
+      }
+      elAns.innerHTML = html;
       elAns.classList.add("on");
     }
 
